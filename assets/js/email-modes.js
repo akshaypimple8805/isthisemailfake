@@ -1048,9 +1048,12 @@
       var mailto = "mailto:marathijosh143@gmail.com?subject=" + encodeURIComponent(subject) + "&body=" + encodeURIComponent(body);
 
       if (statusMsg) {
-        statusMsg.textContent = "Prepared email draft for marathijosh143@gmail.com. If your mail app does not open, send directly to marathijosh143@gmail.com.";
+        clearNode(statusMsg);
+        statusMsg.appendChild(document.createTextNode("Message validated locally for marathijosh143@gmail.com. "));
+        var link = el("a", "", "Open in Email App");
+        link.href = mailto;
+        statusMsg.appendChild(link);
       }
-      window.location.href = mailto;
     });
   }
 

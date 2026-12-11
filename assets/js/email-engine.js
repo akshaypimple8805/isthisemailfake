@@ -1004,9 +1004,15 @@
         if (scoreBarVal) scoreBarVal.textContent = "0 / 100";
         if (scoreBarFill) { scoreBarFill.style.width = "0%"; scoreBarFill.className = "score-fill"; }
         if (kpiScoreVal) kpiScoreVal.textContent = "--";
+        if (kpiScoreSub) kpiScoreSub.textContent = "Awaiting analysis";
         if (kpiIdVal) kpiIdVal.textContent = "--";
+        if (kpiIdSub) kpiIdSub.textContent = "Sender vs Display Name";
         if (kpiAuthVal) kpiAuthVal.textContent = "--";
+        if (kpiAuthSub) kpiAuthSub.textContent = "SPF / DKIM / DMARC / DoH";
         if (kpiLinksVal) kpiLinksVal.textContent = "--";
+        if (kpiLinksSub) kpiLinksSub.textContent = "URLs & trigger phrases";
+        lastReportText = "";
+        if (reportPre) reportPre.textContent = "";
         setKpiState(kpiScoreCard, "");
         setKpiState(kpiIdCard, "");
         setKpiState(kpiAuthCard, "");
