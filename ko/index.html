@@ -335,7 +335,7 @@
             </thead>
             <tbody>
               <tr><td><strong>표시 이름 vs From 헤더</strong></td><td>브랜드 일치 및 Reply-To 도메인 동일성</td><td>표시 브랜드가 공식 기업 도메인과 일치하고 Reply-To 호스트가 일치함</td><td>PayPal 또는 CEO 이름과 @gmail.com 또는 무료 웹메일 Reply-To가 결합됨</td></tr>
-              <tr><td><strong>도메인 철자 및 Punycode</strong></td><td>ASCII 대체 문자 (1/l, 0/o, rn/m) 및 xn, IDN 레이블</td><td>정확히 등록 가능한 도메인(paypal.com, google.com, chase.com)</td><td>paypa1-secure.com, goog1e.xyz 또는 키릴 문자 а/о/е와 같은 유사 도메인</td></tr>
+              <tr><td><strong>도메인 철자 및 Punycode</strong></td><td>ASCII 대체 문자 (1/l, 0/o, rn/m) 및 xn-- IDN 레이블</td><td>정확히 등록 가능한 도메인(paypal.com, google.com, chase.com)</td><td>paypa1-secure.com, goog1e.xyz 또는 키릴 문자 а/о/е와 같은 유사 도메인</td></tr>
               <tr><td><strong>헤더 인증(RFC 8601)</strong></td><td>Authentication-Results SPF, DKIM d= 태그 및 DMARC 평결</td><td>spf=pass, dkim=pass From과 정렬, dmarc=pass (p=reject)</td><td>spf=fail, softfail, dkim=none 또는 DMARC 정렬 불일치</td></tr>
               <tr><td><strong>실시간 발신자 DNS(DoH 1.1.1.1)</strong></td><td>게시된 MX 교환 서버, v=spf1 TXT 및 _dmarc TXT 정책</td><td>활성 MX 서버, 엄격한 SPF(-all) 및 적용된 DMARC</td><td>NXDOMAIN 비활성 도메인, MX 레코드 없음 또는 DMARC 보호 누락</td></tr>
               <tr><td><strong>삽입된 링크 및 리디렉션</strong></td><td>표시 앵커 텍스트와 원본 href 호스트, IP 리터럴, 단축 URL</td><td>브랜드 기본 도메인을 직접 가리키는 HTTPS 링크</td><td>앵커는 paypal.com을 표시하지만 href는 원시 IP 또는 bit.ly 덫을 가리킴</td></tr>
@@ -350,7 +350,7 @@
 
         <h3>사례 연구: 가짜 PayPal 청구서 및 동형 문자 위장 분석</h3>
         <p>개인 및 비즈니스 수신함 모두를 노리는 가장 흔한 사기 중 하나를 생각해 보십시오: 승인되지 않은 계정 활동을 주장하는 긴급 청구 통지입니다. 위 콘솔에서 PayPal Spoof 테스트 프리셋을 클릭하여 분석기가 다층 사칭 시도를 밀리초 단위로 분석하는 과정을 확인하십시오. 표면적으로 수신함에는 표시 이름 &quot;PayPal Account Security&quot;와 24시간 내에 계정이 제한된다는 경고가 포함된 긴급 제목 줄이 표시됩니다. 많은 모바일 메일 앱은 친숙한 레이블 뒤에 실제 이메일 주소를 숨겨서, 서두르는 독자가 메시지를 한눈에 신뢰하도록 속입니다.</p>
-        <p>콘솔이 메타데이터를 검사할 때 다섯 가지 명확한 법의학적 결함이 즉시 드러납니다. 첫째, 발신자 도메인은 paypa1-secure-billing.com으로, 소문자 l 대신 숫자 1을 사용하여 한눈에 속일 수 있습니다. 유니코드 변형에서는 xn,pypal-1qa.com 같은 퓨니코드 라벨이나 아 (U+0430) 및 오 (U+043E) 같은 키릴 문자 유사 문자를 사용하여 산세리프 글꼴에서 라틴 문자와 동일하게 보이게 합니다. 둘째, Reply-To 헤더는 응답을 @paypal.com이 아닌 무료 @gmail.com 수신함으로 리디렉션하며, 위조 도메인에 수신 라우팅이 없는 자격 증명 및 청구서 사기꾼의 전형적인 특징입니다. 셋째, 실시간 1.1.1.1 DNS 확인은 일회용 유사 도메인에서 약하거나 존재하지 않는 인증 정책을 드러냅니다. 넷째, 메시지 본문은 paypal.com이라는 깨끗해 보이는 링크 텍스트 아래에 원시 IP 주소 URL (http://198.51.100.42/webscr/login?redirect=https://paypal.com)을 숨깁니다. 마지막으로, 본문은 &quot;24시간 이내&quot;, &quot;무단 로그인&quot;, &quot;보안 코드 입력&quot;과 같은 고압적 강압 문구를 쌓아 충동적인 클릭을 유도합니다. 결합된 이러한 신호는 복합 위험 점수를 LIKELY FAKE / PHISHING 위험 영역으로 밀어 올립니다.</p>
+        <p>콘솔이 메타데이터를 검사할 때 다섯 가지 명확한 법의학적 결함이 즉시 드러납니다. 첫째, 발신자 도메인은 paypa1-secure-billing.com으로, 소문자 l 대신 숫자 1을 사용하여 한눈에 속일 수 있습니다. 유니코드 변형에서는 xn--pypal-1qa.com 같은 퓨니코드 라벨이나 아 (U+0430) 및 오 (U+043E) 같은 키릴 문자 유사 문자를 사용하여 산세리프 글꼴에서 라틴 문자와 동일하게 보이게 합니다. 둘째, Reply-To 헤더는 응답을 @paypal.com이 아닌 무료 @gmail.com 수신함으로 리디렉션하며, 위조 도메인에 수신 라우팅이 없는 자격 증명 및 청구서 사기꾼의 전형적인 특징입니다. 셋째, 실시간 1.1.1.1 DNS 확인은 일회용 유사 도메인에서 약하거나 존재하지 않는 인증 정책을 드러냅니다. 넷째, 메시지 본문은 paypal.com이라는 깨끗해 보이는 링크 텍스트 아래에 원시 IP 주소 URL (http://198.51.100.42/webscr/login?redirect=https://paypal.com)을 숨깁니다. 마지막으로, 본문은 &quot;24시간 이내&quot;, &quot;무단 로그인&quot;, &quot;보안 코드 입력&quot;과 같은 고압적 강압 문구를 쌓아 충동적인 클릭을 유도합니다. 결합된 이러한 신호는 복합 위험 점수를 LIKELY FAKE / PHISHING 위험 영역으로 밀어 올립니다.</p>
 
         <h3>SPF, DKIM, DMARC 및 Return-Path 정렬 이해</h3>
         <p>처음에는 원시 이메일 헤더를 읽는 것이 부담스럽게 느껴질 수 있지만, 세 가지 암호화 및 DNS 표준이 거의 모든 스푸핑 공격을 설명합니다. 발신자 정책 프레임워크(SPF)는 도메인 소유자가 게시하는 TXT 레코드로, 해당 도메인을 대신하여 메일을 보낼 수 있는 메일 서버 IP 주소를 나열합니다. 도메인키 식별 메일(DKIM)은 메시지 본문과 주요 헤더가 전송 중 조작되지 않았음을 확인하는 암호화 서명(DKIM-Signature 및 d= 서명 도메인 포함)을 첨부합니다. 도메인 기반 메시지 인증, 보고 및 준수(DMARC)는 수신자에게 표시되는 표시 From 도메인과 SPF 또는 DKIM 중 하나가 일치하도록 요구하여 두 검사를 연결하며, 수신 메일 서버에 실패 시 거부, 격리 또는 단순 모니터링 여부를 지시합니다.</p>
@@ -369,7 +369,7 @@
         <h2>주요 포렌식 기능</h2>
         <div class="grid-2">
           <div><h3>제로 업로드 브라우저 프라이버시</h3><p>로컬 JavaScript 내에서 헤더, 본문 텍스트 및 링크를 서버 저장 또는 전달 없이 엄격하게 파싱합니다.</p></div>
-          <div><h3>Punycode 및 동형 문자 탐지</h3><p>xn, 국제화된 스푸핑, 키릴 문자 유사 문자, paypa1 또는 rnicrosoft와 같은 숫자 치환을 탐지합니다.</p></div>
+          <div><h3>Punycode 및 동형 문자 탐지</h3><p>xn-- 국제화된 스푸핑, 키릴 문자 유사 문자, paypa1 또는 rnicrosoft와 같은 숫자 치환을 탐지합니다.</p></div>
           <div><h3>실시간 1.1.1.1 DoH DNS 감사</h3><p>어떤 발신자 도메인에 대해서도 반초 이내에 실시간 MX, SPF 및 DMARC 정책을 조회합니다.</p></div>
           <div><h3>복사 가능한 트리아지 증거</h3><p>IT 보안 팀, 은행 또는 사기 신고 데스크와 공유할 수 있는 깨끗한 구조화된 보고서를 생성합니다.</p></div>
         </div>

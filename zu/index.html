@@ -335,7 +335,7 @@
             </thead>
             <tbody>
               <tr><td><strong>Isikhulu ye-Name ukuqeqeshwa kwe-From Header</strong></td><td>Ukuqeqeshwa kwemali ye-Brand ukuqeqesha kwe-Reply-To domain</td><td>Isikhulu ye-Brand eqeqeshe ukuqeqesha kwe-dominholi ye-corporate ukuqeqesha kwe-host ye-Reply-To</td><td>Isikhulu ye-PayPal ukuqeqesha noma isikhulu ye-CEO eqeqesha kwe-@gmail.com ukuqeqesha kwe-Reply-To ye-mail webmail elinobuchwepheshe</td></tr>
-              <tr><td><strong>Ukuqeqesha kwe-Dominholi ukuqeqesha kwe-Punycode</strong></td><td>ASCII substitutions (1/l, 0/o, rn/m) and xn, IDN labels</td><td>Isibhamu esifanele esifanele (paypal.com, google.com, chase.com)</td><td>Isibhamu esifanele esifanele paypa1-secure.com, goog1e.xyz, amaCyrillic а/о/е</td></tr>
+              <tr><td><strong>Ukuqeqesha kwe-Dominholi ukuqeqesha kwe-Punycode</strong></td><td>ASCII substitutions (1/l, 0/o, rn/m) and xn-- IDN labels</td><td>Isibhamu esifanele esifanele (paypal.com, google.com, chase.com)</td><td>Isibhamu esifanele esifanele paypa1-secure.com, goog1e.xyz, amaCyrillic а/о/е</td></tr>
               <tr><td><strong>Ibhali ye-Authentication (RFC 8601)</strong></td><td>Authentication-Results SPF, DKIM d= tag, nendawo ye-DMARC i-verdict</td><td>spf=pass, dkim=pass ehambisana ne-From, dmarc=pass (p=reject)</td><td>spf=fail, softfail, dkim=none, noma DMARC alignment mismatch</td></tr>
               <tr><td><strong>Izwe LaseDNS Lasekhona (DoH 1.1.1.1)Izwe LaseDNS Lasekhona (DoH 1.1.1.1)</strong></td><td>Izichwe eziphelele zika-MX, v=spf1 TXT, futhi _dmarc TXT iphawudi.</td><td>Izixhobo ze-MX ezisebenzayo, i-SPF esikade (-all), nendlela ye-DMARC eyenziwe ngokomthetho.</td><td>NXDOMAIN idomeyni edlibileyo, i-MX records ezingaki, noma i-DMARC iphikiswano ingakufiki</td></tr>
               <tr><td><strong>Izinkomba ezingezinsizwa nezokubhekisa</strong></td><td>Izinsuku zokubuka ngaphakathi nge-URL yasekhohlo, i-IP literals, izisho eziphansile</td><td>Isikhashana seHTTPS esibhekiswe ngokuhlelo kwi-brandi elihle</td><td>Isicelo esibhekiswe paypal.com ngokuhlelo kwi-IP raw yokuqeqeshwe noma i-URL elibhekiswe ngokuhlelo</td></tr>
@@ -369,7 +369,7 @@
         <h2>Amakhono Okubaluleka Okubalulekayo</h2>
         <div class="grid-2">
           <div><h3>Ukuhlola kwiBrowser ngokungahlahlwa ngokuthengwa kwi-Data</h3><p>Iphatha, umbhalo webody, neziqulathu ngokuphelele ngeJavaScript yasekhaya ngaphandle kokunqunywa kwekhomphutha noma ukuthumela.</p></div>
-          <div><h3>Ukugcina nokuchazwa kwe-Punycode nokuchazwa kwe-Homograph</h3><p>Icinde imiyezikhi xn, ezifakazi zokuziphatha, izikhathi ze-Cyrillic ezibonanakala njengazo, noluhlobo lwezinombro njengalokhu paypa1 noma rnicrosoft.</p></div>
+          <div><h3>Ukugcina nokuchazwa kwe-Punycode nokuchazwa kwe-Homograph</h3><p>Icinde imiyezikhi xn-- ezifakazi zokuziphatha, izikhathi ze-Cyrillic ezibonanakala njengazo, noluhlobo lwezinombro njengalokhu paypa1 noma rnicrosoft.</p></div>
           <div><h3>Ukuqala kwe-1.1.1.1 DoH DNS Audit</h3><p>Iqoqela i-MX, i-SPF, ne-DMARC i-policy yonke idomain yosuthi ngaphakathi kwezinkooko ezihlanzi ezingaphansi kwezinkooko ezihlanzi.</p></div>
           <div><h3>Izindlela ezingahlanganyeki zokubamba imibono yezimpilo ezifakazi</h3><p>Iqoqo elihle elimisekelo elizokushaywa kwezokusebenza kwezempilo, izinhlelo zezimali, noma izindlela zokubonakala izifazwe.</p></div>
         </div>
