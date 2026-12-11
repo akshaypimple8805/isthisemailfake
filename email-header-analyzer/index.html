@@ -1,0 +1,135 @@
+<!doctype html>
+<html lang="en" dir="ltr" data-theme="day">
+<head>
+  <meta charset="utf-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <meta name="google-site-verification" content="oMStCj0zk7dWoqtt4HiTJuTRxqi1zZ3og45bGlebfhA">
+  <title>Email Header Analyzer Online: Private RFC 822 &amp; SPF/DKIM Parser</title>
+  <meta name="description" content="Analyze raw email headers in your browser with zero server uploads. Inspect Received relay hops, Return-Path alignment, SPF, DKIM, and DMARC stamps privately.">
+  <link rel="canonical" href="https://isthisemailfake.maharashtraboardsolutions.net/email-header-analyzer/">
+  <meta property="og:type" content="website">
+  <meta property="og:title" content="Email Header Analyzer Online: Private RFC 822 &amp; SPF/DKIM Parser">
+  <meta property="og:description" content="Analyze raw email headers in your browser with zero server uploads. Inspect Received relay hops, Return-Path alignment, SPF, DKIM, and DMARC stamps privately.">
+  <meta property="og:url" content="https://isthisemailfake.maharashtraboardsolutions.net/email-header-analyzer/">
+  <meta property="og:image" content="https://isthisemailfake.maharashtraboardsolutions.net/assets/og-image.png">
+  <meta name="twitter:card" content="summary_large_image">
+  <link rel="icon" type="image/svg+xml" href="/assets/favicon.svg">
+  <link rel="manifest" href="/manifest.webmanifest">
+  <meta name="theme-color" content="#312e81">
+  <link rel="stylesheet" href="/assets/css/styles.css">
+  <script>window.EMAIL_UI = {"themeLight": "Switch to light mode", "themeDark": "Switch to dark mode", "copied": "Copied!", "readyTitle": "Paste an Email, Header, or Choose a Preset", "readyDetail": "Runs 100% inside your browser. Zero uploads to any server.", "verdictLegit": "LIKELY LEGITIMATE", "detailLegit": "Sender domain, DNS posture, links, and message wording show low phishing risk.", "verdictFake": "LIKELY FAKE / PHISHING", "detailFake": "Multiple high-severity spoofing, homograph, link mismatch, or authentication failures detected.", "verdictSuspicious": "SUSPICIOUS / CAUTION", "detailSuspicious": "Caution advised: review sender alignment, missing DNS policies, or urgency cues before clicking."};</script>
+  <script type="application/ld+json">{"@context": "https://schema.org", "@graph": [{"@type": "WebSite", "@id": "https://isthisemailfake.maharashtraboardsolutions.net/#website", "name": "IsThisEmailFake", "url": "https://isthisemailfake.maharashtraboardsolutions.net/", "inLanguage": "en"}, {"@type": "WebPage", "@id": "https://isthisemailfake.maharashtraboardsolutions.net/email-header-analyzer/#webpage", "url": "https://isthisemailfake.maharashtraboardsolutions.net/email-header-analyzer/", "name": "Email Header Analyzer Online: Private RFC 822 & SPF/DKIM Parser", "inLanguage": "en", "isPartOf": {"@id": "https://isthisemailfake.maharashtraboardsolutions.net/#website"}, "datePublished": "2026-12-11", "dateModified": "2026-12-11", "description": "Analyze raw email headers in your browser with zero server uploads. Inspect Received relay hops, Return-Path alignment, SPF, DKIM, and DMARC stamps privately."}, {"@type": "BreadcrumbList", "@id": "https://isthisemailfake.maharashtraboardsolutions.net/email-header-analyzer/#breadcrumb", "itemListElement": [{"@type": "ListItem", "position": 1, "name": "Home", "item": "https://isthisemailfake.maharashtraboardsolutions.net/"}, {"@type": "ListItem", "position": 2, "name": "Email Header Analyzer: Private Client-Side Trace & Auth Audit", "item": "https://isthisemailfake.maharashtraboardsolutions.net/email-header-analyzer/"}]}, {"@type": "WebApplication", "@id": "https://isthisemailfake.maharashtraboardsolutions.net/email-header-analyzer/#app", "name": "Email Header Analyzer: Private Client-Side Trace & Auth Audit", "url": "https://isthisemailfake.maharashtraboardsolutions.net/email-header-analyzer/", "inLanguage": "en", "applicationCategory": "SecurityApplication", "operatingSystem": "All", "offers": {"@type": "Offer", "price": "0", "priceCurrency": "USD"}, "description": "Analyze raw email headers in your browser with zero server uploads. Inspect Received relay hops, Return-Path alignment, SPF, DKIM, and DMARC stamps privately."}, {"@type": "FAQPage", "@id": "https://isthisemailfake.maharashtraboardsolutions.net/email-header-analyzer/#faq", "mainEntity": [{"@type": "Question", "name": "How do I analyze an email header for phishing?", "acceptedAnswer": {"@type": "Answer", "text": "Paste the full Show Original or Message Source block above and inspect the four authentication cards (SPF, DKIM, DMARC, Identity) alongside the bottom-to-top Received relay hops."}}, {"@type": "Question", "name": "Why is bottom-to-top order used for Received email headers?", "acceptedAnswer": {"@type": "Answer", "text": "Each mail server prepends a new Received line at the top as the message travels. The lowest Received entry represents the earliest originating server, which is hardest for an attacker to forge."}}, {"@type": "Question", "name": "Does this header analyzer store my pasted emails?", "acceptedAnswer": {"@type": "Answer", "text": "No. Header unfolding, IP extraction, and authentication parsing execute strictly inside your browser tab with zero server POST requests."}}]}]}</script>
+</head>
+<body>
+  <header class="topbar">
+    <div class="topbar-inner">
+      <a href="/" class="brand"><svg class="brand-icon" viewBox="0 0 64 64" fill="none" aria-hidden="true"><rect width="64" height="64" rx="16" fill="#312e81"/><path d="M32 10L50 17V31C50 42.5 42.2 50.8 32 54C21.8 50.8 14 42.5 14 31V17L32 10Z" fill="#4338ca" stroke="#faf9f5" stroke-width="2.5"/><rect x="20" y="23" width="24" height="17" rx="3" fill="#faf9f5"/><path d="M21 24.5L32 33L43 24.5" stroke="#312e81" stroke-width="2.6" stroke-linecap="round" stroke-linejoin="round"/><circle cx="44" cy="42" r="8" fill="#047857" stroke="#faf9f5" stroke-width="2"/><path d="M40.5 42L43 44.5L47.8 39.5" stroke="#ffffff" stroke-width="2.2" stroke-linecap="round" stroke-linejoin="round"/></svg><span>IsThisEmailFake</span></a>
+      <nav id="mainNav" class="nav-links" aria-label="Primary navigation">
+        <a href="/">Home</a>
+        <a href="/tools/">Tools</a>
+        <a href="/email-header-analyzer/" aria-current="page">Headers</a>
+        <a href="/phishing-link-checker/">Link Check</a>
+        <a href="/contact/">Contact</a>
+      </nav>
+      <div class="topbar-controls">
+        
+        <button type="button" id="themeBtn" class="icon-btn" aria-label="Switch to dark mode"><svg id="sunIcon" width="18" height="18" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" hidden aria-hidden="true"><circle cx="12" cy="12" r="4"/><path d="M12 2v2m0 16v2M4.93 4.93l1.41 1.41m11.32 11.32l1.41 1.41M2 12h2m16 0h2M4.93 19.07l1.41-1.41m11.32-11.32l1.41-1.41"/></svg><svg id="moonIcon" width="18" height="18" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="M21 12.79A9 9 0 1 1 11.21 3 7 7 0 0 0 21 12.79z"/></svg></button>
+        <button type="button" id="navToggle" class="icon-btn nav-toggle" aria-expanded="false" aria-controls="mainNav" aria-label="Toggle menu">&#9776;</button>
+      </div>
+    </div>
+  </header>
+  <main class="container">
+    <header class="hero-compact">
+      <h1>Email Header Analyzer: Private Client-Side Trace &amp; Auth Audit</h1>
+      <p class="hero-sub">Paste Gmail Show Original or Outlook message headers to reconstruct Received hops and verify SPF, DKIM, and DMARC alignment locally.</p>
+    </header>
+      <nav class="mode-pills" aria-label="Email forensic tools">
+        <a href="/" class="pill-link">Fake Email Checker</a>
+        <a href="/email-header-analyzer/" class="pill-link active" aria-current="page">Email Header Analyzer</a>
+        <a href="/phishing-link-checker/" class="pill-link">Phishing Link Checker</a>
+        <a href="/sender-domain-spf-dmarc-check/" class="pill-link">SPF &amp; DMARC Lookup</a>
+        <a href="/disposable-email-checker/" class="pill-link">Disposable Email Check</a>
+        <a href="/fake-email-examples/" class="pill-link">Fake Email Examples</a>
+        <a href="/spam-score-checker/" class="pill-link">Spam Score Checker</a>
+      </nav>
+    <section id="headerAnalyzerApp" class="email-console">
+      <div class="ctrl-box">
+        <label for="haRawHeaders">Raw Email Headers (.eml / Show Original)</label>
+        <textarea id="haRawHeaders" class="text-area" rows="7" placeholder="Paste full email headers including Received:, Authentication-Results:, Return-Path:, From:, and DKIM-Signature:..."></textarea>
+      </div>
+      <div class="action-row" style="margin-top:12px;">
+        <button type="button" id="haAnalyzeBtn" class="btn btn-primary">Analyze Headers</button>
+        <button type="button" id="haSampleBtn" class="btn btn-secondary">Load Spoofed Sample</button>
+        <button type="button" id="haClearBtn" class="btn btn-secondary">Clear</button>
+        <button type="button" id="haCopyBtn" class="btn btn-secondary">Copy Summary</button>
+      </div>
+      <div class="verdict-row">
+        <div class="verdict-left">
+          <span id="haSummaryOrb" class="status-orb" aria-hidden="true"></span>
+          <div>
+            <h2 id="haSummaryTitle" class="verdict-title">Paste Raw Email Headers (.eml / Show Original)</h2>
+            <p id="haSummaryDetail" class="verdict-detail">Extracts SPF, DKIM, and DMARC stamps, Return-Path alignment, and Received server hops locally.</p>
+          </div>
+        </div>
+      </div>
+      <div id="haAuthGrid" class="kpi-grid"></div>
+      <div class="forensic-box" style="margin-top:16px;">
+        <h3>Received Relay Hops (Origin to Receiving MX)</h3>
+        <div class="table-wrap">
+          <table>
+            <thead>
+              <tr><th>Hop</th><th>From Host</th><th>By Host</th><th>Origin IP</th><th>Timestamp</th></tr>
+            </thead>
+            <tbody id="haHopsBody"></tbody>
+          </table>
+        </div>
+      </div>
+      <div class="forensic-box" style="margin-top:14px;">
+        <h3>Extracted Identity &amp; Envelope Headers</h3>
+        <div id="haMetaBox"></div>
+      </div>
+    </section>
+    <div class="ad-reserve" aria-label="Advertisement slot reserve"><span>Ad-Safe Forensic Workspace</span></div>
+    <article class="content-card">
+      <h2>How to Read Email Headers for Spoofing and Phishing Without Uploading PII</h2>
+      <p>Legacy tools like MxToolbox ask you to submit full raw email headers over HTTP to a remote server. Because raw headers contain your personal email address, private subject lines, and internal mail server names, uploading them creates unnecessary privacy exposure. Our browser-native email header analyzer unfolds multi-line RFC 822 headers locally inside JavaScript and surfaces every spoofing clue immediately.</p>
+      <div class="table-wrap">
+        <table>
+          <thead><tr><th>Header Field</th><th>What It Reveals</th><th>Legitimate Signal</th><th>Phishing / Spoof Signal</th></tr></thead>
+          <tbody>
+            <tr><td><strong>Authentication-Results</strong></td><td>Receiving MX verdict on SPF, DKIM, DMARC</td><td><code>spf=pass dkim=pass dmarc=pass</code></td><td><code>spf=fail</code>, <code>softfail</code>, or <code>dmarc=fail</code></td></tr>
+            <tr><td><strong>Return-Path vs From</strong></td><td>Envelope bounce domain vs visible sender</td><td>Aligned or ESP signed via matching DKIM</td><td>Unrelated throwaway or .xyz domain without DKIM</td></tr>
+            <tr><td><strong>Received (Bottom to Top)</strong></td><td>Exact SMTP relay path and originating IP</td><td>Matches official brand mail servers</td><td>Unknown residential or mismatched offshore host</td></tr>
+            <tr><td><strong>Reply-To</strong></td><td>Destination when user hits Reply</td><td>Same domain as From header</td><td>Routes to free @gmail.com or @proton.me inbox</td></tr>
+          </tbody>
+        </table>
+      </div>
+      <h3>Where to Copy Full Headers in Gmail, Outlook, and Apple Mail</h3>
+      <p>In Gmail on desktop, open the email, click the three-dot menu beside the reply button, and select <strong>Show original</strong>, then click Copy to clipboard. In New Outlook or Outlook on the web, open the three-dot Actions menu, select <strong>View</strong>, and choose <strong>View message source</strong>. In Apple Mail on macOS, choose <strong>View</strong>, then <strong>Message</strong>, and click <strong>Raw Source</strong>.</p>
+    </article>
+    <article id="faq" class="faq-card">
+      <h2>Frequently Asked Questions</h2>
+        <div class="faq-item"><h3>How do I analyze an email header for phishing?</h3><p>Paste the full Show Original or Message Source block above and inspect the four authentication cards (SPF, DKIM, DMARC, Identity) alongside the bottom-to-top Received relay hops.</p></div>
+        <div class="faq-item"><h3>Why is bottom-to-top order used for Received email headers?</h3><p>Each mail server prepends a new Received line at the top as the message travels. The lowest Received entry represents the earliest originating server, which is hardest for an attacker to forge.</p></div>
+        <div class="faq-item"><h3>Does this header analyzer store my pasted emails?</h3><p>No. Header unfolding, IP extraction, and authentication parsing execute strictly inside your browser tab with zero server POST requests.</p></div>
+    </article>
+  </main>
+  <footer class="footer">
+    <div class="footer-inner">
+      <div class="footer-links">
+        <a href="/">Home</a>
+        <a href="/tools/">All Tools</a>
+        <a href="/about/">About Us</a>
+        <a href="/contact/">Contact Us</a>
+        <a href="/privacy-policy/">Privacy Policy</a>
+        <a href="/disclaimer/">Disclaimer</a>
+        <a href="/terms/">Terms &amp; Conditions</a>
+      </div>
+      <div>&copy; 2026 IsThisEmailFake. Developed by <a href="https://akshaypimple8805.github.io/" target="_blank" rel="noopener">Akshay Pimple</a>. Support: <a href="mailto:marathijosh143@gmail.com">marathijosh143@gmail.com</a>.</div>
+    </div>
+  </footer>
+  <script src="/assets/js/i18n-ui.js" defer></script>
+  <script src="/assets/js/email-engine.js" defer></script>
+  <script src="/assets/js/email-modes.js" defer></script>
+</body>
+</html>

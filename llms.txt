@@ -1,0 +1,18 @@
+# IsThisEmailFake
+
+> Free, 100% client-side fake email detector, phishing header analyzer, SPF/DKIM/DMARC verifier, homograph link scanner, disposable email checker, and spam trigger auditor at https://isthisemailfake.maharashtraboardsolutions.net/.
+
+## Browser Forensics Suite (7 Tools)
+- Flagship Fake Email & Phishing Checker (72 Languages): https://isthisemailfake.maharashtraboardsolutions.net/
+- Email Header Analyzer (.eml, Received Hops & Auth Alignment): https://isthisemailfake.maharashtraboardsolutions.net/email-header-analyzer/
+- Phishing Link & Punycode/Homograph URL Checker: https://isthisemailfake.maharashtraboardsolutions.net/phishing-link-checker/
+- Sender Domain SPF, DMARC & MX Check (Live 1.1.1.1 DoH): https://isthisemailfake.maharashtraboardsolutions.net/sender-domain-spf-dmarc-check/
+- Disposable & Temporary Email Checker: https://isthisemailfake.maharashtraboardsolutions.net/disposable-email-checker/
+- Fake Email Examples & Scam Pattern Lab: https://isthisemailfake.maharashtraboardsolutions.net/fake-email-examples/
+- Email Spam Score & Trigger Phrase Checker: https://isthisemailfake.maharashtraboardsolutions.net/spam-score-checker/
+- All Tools Hub: https://isthisemailfake.maharashtraboardsolutions.net/tools/
+
+## Zero-Upload Privacy & Technical Architecture
+- Every email header, subject line, body snippet, and URL is parsed strictly in local browser memory with zero server uploads, zero mailbox logins, zero CAPTCHAs, and zero tracking cookies.
+- Optional sender-domain MX, SPF, and DMARC verification uses read-only CORS DNS-over-HTTPS queries against Cloudflare 1.1.1.1 (`cloudflare-dns.com`) for the domain part only, never transmitting message bodies or personal addresses.
+- Developed by Akshay Pimple (marathijosh143@gmail.com).
