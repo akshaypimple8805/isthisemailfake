@@ -1,0 +1,431 @@
+<!doctype html>
+<html lang="he" dir="rtl" data-theme="day">
+<head>
+  <meta charset="utf-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <meta name="google-site-verification" content="oMStCj0zk7dWoqtt4HiTJuTRxqi1zZ3og45bGlebfhA">
+  <title>האם האימייל מזויף? בודק פישינג, הונאה וכותרות מיידי</title>
+  <meta name="description" content="בדיקה מיידית אם אימייל מזויף, מזויף או הונאת דיוג בתוך הדפדפן. בדיקת כותרות שולח, SPF/DMARC, דומים של Punycode וקישורים מסוכנים ללא העלאה לשרת.">
+  <link rel="canonical" href="https://isthisemailfake.maharashtraboardsolutions.net/he/">
+  <link rel="alternate" hreflang="x-default" href="https://isthisemailfake.maharashtraboardsolutions.net/">
+  <link rel="alternate" hreflang="en" href="https://isthisemailfake.maharashtraboardsolutions.net/">
+  <link rel="alternate" hreflang="es" href="https://isthisemailfake.maharashtraboardsolutions.net/es/">
+  <link rel="alternate" hreflang="pt" href="https://isthisemailfake.maharashtraboardsolutions.net/pt/">
+  <link rel="alternate" hreflang="fr" href="https://isthisemailfake.maharashtraboardsolutions.net/fr/">
+  <link rel="alternate" hreflang="de" href="https://isthisemailfake.maharashtraboardsolutions.net/de/">
+  <link rel="alternate" hreflang="it" href="https://isthisemailfake.maharashtraboardsolutions.net/it/">
+  <link rel="alternate" hreflang="nl" href="https://isthisemailfake.maharashtraboardsolutions.net/nl/">
+  <link rel="alternate" hreflang="pl" href="https://isthisemailfake.maharashtraboardsolutions.net/pl/">
+  <link rel="alternate" hreflang="ro" href="https://isthisemailfake.maharashtraboardsolutions.net/ro/">
+  <link rel="alternate" hreflang="cs" href="https://isthisemailfake.maharashtraboardsolutions.net/cs/">
+  <link rel="alternate" hreflang="hu" href="https://isthisemailfake.maharashtraboardsolutions.net/hu/">
+  <link rel="alternate" hreflang="el" href="https://isthisemailfake.maharashtraboardsolutions.net/el/">
+  <link rel="alternate" hreflang="sv" href="https://isthisemailfake.maharashtraboardsolutions.net/sv/">
+  <link rel="alternate" hreflang="da" href="https://isthisemailfake.maharashtraboardsolutions.net/da/">
+  <link rel="alternate" hreflang="fi" href="https://isthisemailfake.maharashtraboardsolutions.net/fi/">
+  <link rel="alternate" hreflang="no" href="https://isthisemailfake.maharashtraboardsolutions.net/no/">
+  <link rel="alternate" hreflang="sk" href="https://isthisemailfake.maharashtraboardsolutions.net/sk/">
+  <link rel="alternate" hreflang="bg" href="https://isthisemailfake.maharashtraboardsolutions.net/bg/">
+  <link rel="alternate" hreflang="hr" href="https://isthisemailfake.maharashtraboardsolutions.net/hr/">
+  <link rel="alternate" hreflang="sr" href="https://isthisemailfake.maharashtraboardsolutions.net/sr/">
+  <link rel="alternate" hreflang="uk" href="https://isthisemailfake.maharashtraboardsolutions.net/uk/">
+  <link rel="alternate" hreflang="ru" href="https://isthisemailfake.maharashtraboardsolutions.net/ru/">
+  <link rel="alternate" hreflang="zh" href="https://isthisemailfake.maharashtraboardsolutions.net/zh/">
+  <link rel="alternate" hreflang="ja" href="https://isthisemailfake.maharashtraboardsolutions.net/ja/">
+  <link rel="alternate" hreflang="ko" href="https://isthisemailfake.maharashtraboardsolutions.net/ko/">
+  <link rel="alternate" hreflang="vi" href="https://isthisemailfake.maharashtraboardsolutions.net/vi/">
+  <link rel="alternate" hreflang="th" href="https://isthisemailfake.maharashtraboardsolutions.net/th/">
+  <link rel="alternate" hreflang="id" href="https://isthisemailfake.maharashtraboardsolutions.net/id/">
+  <link rel="alternate" hreflang="ms" href="https://isthisemailfake.maharashtraboardsolutions.net/ms/">
+  <link rel="alternate" hreflang="tl" href="https://isthisemailfake.maharashtraboardsolutions.net/tl/">
+  <link rel="alternate" hreflang="ar" href="https://isthisemailfake.maharashtraboardsolutions.net/ar/">
+  <link rel="alternate" hreflang="fa" href="https://isthisemailfake.maharashtraboardsolutions.net/fa/">
+  <link rel="alternate" hreflang="tr" href="https://isthisemailfake.maharashtraboardsolutions.net/tr/">
+  <link rel="alternate" hreflang="he" href="https://isthisemailfake.maharashtraboardsolutions.net/he/">
+  <link rel="alternate" hreflang="ku" href="https://isthisemailfake.maharashtraboardsolutions.net/ku/">
+  <link rel="alternate" hreflang="sw" href="https://isthisemailfake.maharashtraboardsolutions.net/sw/">
+  <link rel="alternate" hreflang="af" href="https://isthisemailfake.maharashtraboardsolutions.net/af/">
+  <link rel="alternate" hreflang="am" href="https://isthisemailfake.maharashtraboardsolutions.net/am/">
+  <link rel="alternate" hreflang="az" href="https://isthisemailfake.maharashtraboardsolutions.net/az/">
+  <link rel="alternate" hreflang="sl" href="https://isthisemailfake.maharashtraboardsolutions.net/sl/">
+  <link rel="alternate" hreflang="lt" href="https://isthisemailfake.maharashtraboardsolutions.net/lt/">
+  <link rel="alternate" hreflang="lv" href="https://isthisemailfake.maharashtraboardsolutions.net/lv/">
+  <link rel="alternate" hreflang="et" href="https://isthisemailfake.maharashtraboardsolutions.net/et/">
+  <link rel="alternate" hreflang="ur" href="https://isthisemailfake.maharashtraboardsolutions.net/ur/">
+  <link rel="alternate" hreflang="bn" href="https://isthisemailfake.maharashtraboardsolutions.net/bn/">
+  <link rel="alternate" hreflang="my" href="https://isthisemailfake.maharashtraboardsolutions.net/my/">
+  <link rel="alternate" hreflang="km" href="https://isthisemailfake.maharashtraboardsolutions.net/km/">
+  <link rel="alternate" hreflang="lo" href="https://isthisemailfake.maharashtraboardsolutions.net/lo/">
+  <link rel="alternate" hreflang="kk" href="https://isthisemailfake.maharashtraboardsolutions.net/kk/">
+  <link rel="alternate" hreflang="uz" href="https://isthisemailfake.maharashtraboardsolutions.net/uz/">
+  <link rel="alternate" hreflang="ps" href="https://isthisemailfake.maharashtraboardsolutions.net/ps/">
+  <link rel="alternate" hreflang="si" href="https://isthisemailfake.maharashtraboardsolutions.net/si/">
+  <link rel="alternate" hreflang="zu" href="https://isthisemailfake.maharashtraboardsolutions.net/zu/">
+  <link rel="alternate" hreflang="yo" href="https://isthisemailfake.maharashtraboardsolutions.net/yo/">
+  <link rel="alternate" hreflang="ha" href="https://isthisemailfake.maharashtraboardsolutions.net/ha/">
+  <link rel="alternate" hreflang="ig" href="https://isthisemailfake.maharashtraboardsolutions.net/ig/">
+  <link rel="alternate" hreflang="so" href="https://isthisemailfake.maharashtraboardsolutions.net/so/">
+  <link rel="alternate" hreflang="is" href="https://isthisemailfake.maharashtraboardsolutions.net/is/">
+  <link rel="alternate" hreflang="ca" href="https://isthisemailfake.maharashtraboardsolutions.net/ca/">
+  <link rel="alternate" hreflang="eu" href="https://isthisemailfake.maharashtraboardsolutions.net/eu/">
+  <link rel="alternate" hreflang="gl" href="https://isthisemailfake.maharashtraboardsolutions.net/gl/">
+  <link rel="alternate" hreflang="cy" href="https://isthisemailfake.maharashtraboardsolutions.net/cy/">
+  <link rel="alternate" hreflang="ga" href="https://isthisemailfake.maharashtraboardsolutions.net/ga/">
+  <link rel="alternate" hreflang="ka" href="https://isthisemailfake.maharashtraboardsolutions.net/ka/">
+  <link rel="alternate" hreflang="hy" href="https://isthisemailfake.maharashtraboardsolutions.net/hy/">
+  <link rel="alternate" hreflang="mn" href="https://isthisemailfake.maharashtraboardsolutions.net/mn/">
+  <link rel="alternate" hreflang="bs" href="https://isthisemailfake.maharashtraboardsolutions.net/bs/">
+  <link rel="alternate" hreflang="mk" href="https://isthisemailfake.maharashtraboardsolutions.net/mk/">
+  <link rel="alternate" hreflang="sq" href="https://isthisemailfake.maharashtraboardsolutions.net/sq/">
+  <link rel="alternate" hreflang="be" href="https://isthisemailfake.maharashtraboardsolutions.net/be/">
+  <link rel="alternate" hreflang="xh" href="https://isthisemailfake.maharashtraboardsolutions.net/xh/">
+  <link rel="alternate" hreflang="rw" href="https://isthisemailfake.maharashtraboardsolutions.net/rw/">
+  <meta property="og:type" content="website">
+  <meta property="og:title" content="האם האימייל מזויף? בודק פישינג, הונאה וכותרות מיידי">
+  <meta property="og:description" content="בדיקה מיידית אם אימייל מזויף, מזויף או הונאת דיוג בתוך הדפדפן. בדיקת כותרות שולח, SPF/DMARC, דומים של Punycode וקישורים מסוכנים ללא העלאה לשרת.">
+  <meta property="og:url" content="https://isthisemailfake.maharashtraboardsolutions.net/he/">
+  <meta property="og:image" content="https://isthisemailfake.maharashtraboardsolutions.net/assets/og-image.png">
+  <meta name="twitter:card" content="summary_large_image">
+  <link rel="icon" type="image/svg+xml" href="/assets/favicon.svg">
+  <link rel="manifest" href="/manifest.webmanifest">
+  <meta name="theme-color" content="#312e81">
+  <link rel="stylesheet" href="/assets/css/styles.css">
+  <script>window.EMAIL_UI = {"themeLight": "עבור למצב בהיר", "themeDark": "עבור למצב כהה", "copied": "הועתק!", "readyTitle": "הדבק אימייל, כותרת, או בחר בהגדרה מוגדרת מראש", "readyDetail": "רץ ב-100% בתוך הדפדפן שלך. אפס העלאות לכל שרת.", "verdictLegit": "סביר כי לגיטימי", "detailLegit": "דומיין השולח, מצב DNS, קישורים וניסוח ההודעה מציגים סיכון נמוך להונאות דיוג.", "verdictFake": "סביר כי מזויף / דיוג", "detailFake": "נמצאו כמה כשלים ברמת חומרה גבוהה של זיוף, הומוגרף, אי התאמת קישורים או כשלים באימות.", "verdictSuspicious": "חשוד / זהירות", "detailSuspicious": "מומלץ לנקוט משנה זהירות: בדוק יישור שולח, מדיניות DNS חסרה או רמזי דחיפות לפני הלחיצה."};</script>
+  <script type="application/ld+json">{"@context": "https://schema.org", "@graph": [{"@type": "WebSite", "@id": "https://isthisemailfake.maharashtraboardsolutions.net/#website", "name": "IsThisEmailFake", "url": "https://isthisemailfake.maharashtraboardsolutions.net/", "inLanguage": "he"}, {"@type": "ImageObject", "@id": "https://isthisemailfake.maharashtraboardsolutions.net/#ogimage", "url": "https://isthisemailfake.maharashtraboardsolutions.net/assets/og-image.png", "width": 1200, "height": 630}, {"@type": "WebPage", "@id": "https://isthisemailfake.maharashtraboardsolutions.net/he/#webpage", "url": "https://isthisemailfake.maharashtraboardsolutions.net/he/", "name": "האם האימייל מזויף? בודק פישינג, הונאה וכותרות מיידי", "inLanguage": "he", "isPartOf": {"@id": "https://isthisemailfake.maharashtraboardsolutions.net/#website"}, "primaryImageOfPage": {"@id": "https://isthisemailfake.maharashtraboardsolutions.net/#ogimage"}, "datePublished": "2026-12-11", "dateModified": "2026-12-11", "description": "בדיקה מיידית אם אימייל מזויף, מזויף או הונאת דיוג בתוך הדפדפן. בדיקת כותרות שולח, SPF/DMARC, דומים של Punycode וקישורים מסוכנים ללא העלאה לשרת."}, {"@type": "BreadcrumbList", "@id": "https://isthisemailfake.maharashtraboardsolutions.net/he/#breadcrumb", "itemListElement": [{"@type": "ListItem", "position": 1, "name": "דף הבית", "item": "https://isthisemailfake.maharashtraboardsolutions.net/he/"}]}, {"@type": "WebApplication", "@id": "https://isthisemailfake.maharashtraboardsolutions.net/he/#app", "name": "האם האימייל מזויף? מנתח פישינג והונאה בצד הלקוח", "url": "https://isthisemailfake.maharashtraboardsolutions.net/he/", "inLanguage": "he", "applicationCategory": "SecurityApplication", "operatingSystem": "All", "featureList": ["100% client-side fake email and phishing analyzer", "RFC 822 header, SPF, DKIM, and DMARC parser", "Punycode (xn--) and Cyrillic homograph spoofing detector", "Live Cloudflare 1.1.1.1 DoH sender domain DNS check"], "offers": {"@type": "Offer", "price": "0", "priceCurrency": "USD"}, "description": "בדיקה מיידית אם אימייל מזויף, מזויף או הונאת דיוג בתוך הדפדפן. בדיקת כותרות שולח, SPF/DMARC, דומים של Punycode וקישורים מסוכנים ללא העלאה לשרת."}, {"@type": "HowTo", "@id": "https://isthisemailfake.maharashtraboardsolutions.net/he/#howto", "name": "כיצד לבדוק אם אימייל מזויף או אמיתי בשלושה שלבים", "step": [{"@type": "HowToStep", "position": 1, "name": "1", "text": "הדבק את שם התצוגה של השולח, כתובת From, Reply-To, נושא וגוף ההודעה בבדיקה מהירה, או עבר להדבקת כותרת גולמית / .eml עבור כותרות מקור מלאות של Gmail או Outlook."}, {"@type": "HowToStep", "position": 2, "name": "2", "text": "לחץ על ניתוח אימייל כדי לבדוק במקביל יישור זהות, הומוגרפי Punycode, תוצאות אימות Authentication-Results, רשומות SPF/DMARC DNS חיות של 1.1.1.1 ויעדי קישורים שחולצו."}, {"@type": "HowToStep", "position": 3, "name": "3", "text": "סקור את ציון הסיכון בטווח 0 עד 100 ואת דגלי האזהרה המפורטים, ולאחר מכן העתק את דוח הפורנזיקה להסלמה ל־IT או דווח על דיוג מאושר מבלי ללחוץ לעולם על קישורים חשודים."}]}, {"@type": "FAQPage", "@id": "https://isthisemailfake.maharashtraboardsolutions.net/he/#faq", "mainEntity": [{"@type": "Question", "name": "כיצד אוכל לדעת אם אימייל הוא מזויף או לגיטימי?", "acceptedAnswer": {"@type": "Answer", "text": "בדקו חמישה פרטים לפני לחיצה על משהו: ודאו כי דומיין השולח בפועל אחרי סימן ה-@ תואם לאתר הרשמי של החברה ולא לכתובת דומה כמו paypa1.com או כתובת @gmail.com, בדקו אם Reply-To מפנה למקום אחר, רחפו עם העכבר או הדביקו קישורים בבודק קישורים כדי לאשר את היעד האמיתי, חפשו אישורי SPF/DKIM/DMARC בכותרות הגולמיות, והתייחסו לאיומי חסימה ל-24 שעות או בקשות ל-OTP כדגלי אזהרה משמעותיים."}}, {"@type": "Question", "name": "האם אפשר להונות אותך רק על ידי פתיחת אימייל?", "acceptedAnswer": {"@type": "Answer", "text": "פתיחה פשוטה של הודעת דוא\"ל רגילה ב-Gmail, Outlook או Apple Mail מודרניים בדרך כלל אינה מדביקה את המכשיר שלך מעצמה. הונאות מצליחות כאשר אתה לוחץ על קישור מזויף כדי להזין סיסמאות או מספרי כרטיסים, פותח קבצים מצורפים זדוניים כגון קובצי .html או מסמכי מאקרו, טוען פיקסולי מעקב מרחוק המאשרים את הכתובת הפעילה שלך, או מתקשר למספר שיחת חינם מזויף להונאה המופיע בתוך ההודעה."}}, {"@type": "Question", "name": "איך אני יודע אם אימייל מ-PayPal או מ-Google הוא אמיתי?", "acceptedAnswer": {"@type": "Answer", "text": "אימיילים אותנטיים של PayPal מגיעים אך ורק מכתובת @paypal.com (או תת-דומיינים אזוריים מאומתים) ולעולם לא מבקשים ממך לאשר סיסמאות או כרטיסי אשראי באמצעות קישור חיצוני, בעוד שהודעות אבטחה אמיתיות של Google מגיעות מכתובת @google.com או @accounts.google.com ולא מדומייני .xyz או מפורטלי תנאי שימוש מזויפים. הדבק את ההודעה או את הכותרות בקונסולה שלנו כדי לאמת באופן אוטומטי את איות הדומיין, את יישור DKIM ואת יעדי הקישורים."}}, {"@type": "Question", "name": "האם ניתן לזייף כותרות אימייל, והאם אימייל מזויף פירושו שנפרצתי?", "acceptedAnswer": {"@type": "Answer", "text": "כן, כותרות תצוגת From בסיסיות ושדות מעטפה לא מאומתים ניתן לזייף אם לדומיין אין אכיפה קפדנית של SPF ו-DMARC p=reject, אך קבלת אימייל מזויף אינה אומרת שתיבת הדואר שלך נפרצה. התוקפים זייפו רק את תווית השולח כדי להתחזות למותג או אפילו לכתובת שלך; בדיקת קפיצות מעבר Received ותוצאות Authentication-Results חושפת את כתובת ה-IP האמיתית של השרת המקור."}}, {"@type": "Question", "name": "איך אני בודק רשומות SPF, DKIM ו-DMARC לדומיין השולח?", "acceptedAnswer": {"@type": "Answer", "text": "הזן כל דומיין או כתובת דוא״ל במחפש דומיין שולח SPF ו-DMARC או במנתח הראשי שלנו. הכלי מבצע שאילתות DNS-over-HTTPS חיות נגד Cloudflare 1.1.1.1 כדי לבדוק שרתי דואר MX שפורסמו, מחרזות הרשאה v=spf1, מדיניות _dmarc (p=reject, quarantine, או none), ורשומות בוחר DKIM נפוצות תוך שניות."}}, {"@type": "Question", "name": "מהי כתובת אימייל חד-פעמית או זמנית, ואפשר לאתר אותה?", "acceptedAnswer": {"@type": "Answer", "text": "כתובת דואר אלקטרוני חד-פעמית או \"שרפה\" היא תיבת דואר זמנית קצרת טווח שנוצרת בדומיינים כגון mailinator.com, guerrillamail.com או 10minutemail.com כדי לקבל הרשמות חד-פעמיות מבלי לחשוף כתובת אמיתית. בודק הדואר החד-פעמי שלנו מסמן באופן מיידי יותר מ-300 דומייני שרפה ורימייטרים פרטיים, אם כי רוב ספקי הדואר הזמני מוחקים הודעות אוטומטית ואין אפשרות לאתר אותן באופן אמין בחזרה לאדם מסוים ללא רישומים של הספק או של רשויות אכיפת החוק."}}, {"@type": "Question", "name": "איך IsThisEmailFake מגן על הפרטיות שלי בהשוואה ל-MxToolbox או ל-Mail-Tester?", "acceptedAnswer": {"@type": "Answer", "text": "כלים בצד השרת דורשים העלאת כותרות דוא\"ל גולמיים או העברת הודעות חשודות לתיבת דואר חיצונית, דבר שחושף PII פיננסי, אישי או ארגוני רגיש ומשנה את הניתוב המקורי של SPF/Return-Path. IsThisEmailFake מנתח כותרות, טקסט גוף והיפר-קישורים אך ורק בתוך לשונית הדפדפן שלך, ושולח רק חיפושי DNS ברמת דומיין ל-1.1.1.1."}}, {"@type": "Question", "name": "איך אני מדווח על כתובת אימייל של הונאה או דיוג?", "acceptedAnswer": {"@type": "Answer", "text": "אל תשיבו לשולח או תלחצו על קישורי הסרה בהודעות דיוג חשודות. קודם כל השתמשו בדיווח דיוג או בדיווח דואר זבל בתוך Gmail או Outlook, העבירו את ההודעה המקורית כקובץ מצורף לכתובת הטיפול בהתעללות של החברה שמזוהתה (כגון phishing@paypal.com), והגישו דיווח הונאה רשמי לנציבות הסחר הפדרלית של ארה״ב ב-ReportFraud.ftc.gov, למרכז הסייבר הלאומי של בריטניה ב-report@phishing.gov.uk, או לפורטל הפשיעה בסייבר הלאומי שלכם."}}]}]}</script>
+</head>
+<body>
+  <header class="topbar">
+    <div class="topbar-inner">
+      <a href="/he/" class="brand"><svg class="brand-icon" viewBox="0 0 64 64" fill="none" aria-hidden="true"><rect width="64" height="64" rx="16" fill="#312e81"/><path d="M32 10L50 17V31C50 42.5 42.2 50.8 32 54C21.8 50.8 14 42.5 14 31V17L32 10Z" fill="#4338ca" stroke="#faf9f5" stroke-width="2.5"/><rect x="20" y="23" width="24" height="17" rx="3" fill="#faf9f5"/><path d="M21 24.5L32 33L43 24.5" stroke="#312e81" stroke-width="2.6" stroke-linecap="round" stroke-linejoin="round"/><circle cx="44" cy="42" r="8" fill="#047857" stroke="#faf9f5" stroke-width="2"/><path d="M40.5 42L43 44.5L47.8 39.5" stroke="#ffffff" stroke-width="2.2" stroke-linecap="round" stroke-linejoin="round"/></svg><span>IsThisEmailFake</span></a>
+      <nav id="mainNav" class="nav-links" aria-label="Primary navigation">
+        <a href="/he/" aria-current="page">דף הבית</a>
+        <a href="/tools/">כלים</a>
+        <a href="/email-header-analyzer/">כותרות</a>
+        <a href="/phishing-link-checker/">בדיקת קישורים</a>
+        <a href="/contact/">צור קשר</a>
+      </nav>
+      <div class="topbar-controls">
+        <label class="sr-only" for="langSelect">שפה</label><select id="langSelect" class="lang-select" aria-label="שפה"><option value="en">English</option>
+            <option value="es">Español</option>
+            <option value="pt">Português</option>
+            <option value="fr">Français</option>
+            <option value="de">Deutsch</option>
+            <option value="it">Italiano</option>
+            <option value="nl">Nederlands</option>
+            <option value="pl">Polski</option>
+            <option value="ro">Română</option>
+            <option value="cs">Čeština</option>
+            <option value="hu">Magyar</option>
+            <option value="el">Ελληνικά</option>
+            <option value="sv">Svenska</option>
+            <option value="da">Dansk</option>
+            <option value="fi">Suomi</option>
+            <option value="no">Norsk</option>
+            <option value="sk">Slovenčina</option>
+            <option value="bg">Български</option>
+            <option value="hr">Hrvatski</option>
+            <option value="sr">Српски</option>
+            <option value="uk">Українська</option>
+            <option value="ru">Русский</option>
+            <option value="zh">中文</option>
+            <option value="ja">日本語</option>
+            <option value="ko">한국어</option>
+            <option value="vi">Tiếng Việt</option>
+            <option value="th">ภาษาไทย</option>
+            <option value="id">Bahasa Indonesia</option>
+            <option value="ms">Bahasa Melayu</option>
+            <option value="tl">Filipino</option>
+            <option value="ar">العربية</option>
+            <option value="fa">فارسی</option>
+            <option value="tr">Türkçe</option>
+            <option value="he" selected>עברית</option>
+            <option value="ku">Kurdî</option>
+            <option value="sw">Kiswahili</option>
+            <option value="af">Afrikaans</option>
+            <option value="am">አማርኛ</option>
+            <option value="az">Azərbaycanca</option>
+            <option value="sl">Slovenščina</option>
+            <option value="lt">Lietuvių</option>
+            <option value="lv">Latviešu</option>
+            <option value="et">Eesti</option>
+            <option value="ur">اردو</option>
+            <option value="bn">বাংলা</option>
+            <option value="my">မြန်မာ</option>
+            <option value="km">ខ្មែរ</option>
+            <option value="lo">ລາວ</option>
+            <option value="kk">Қазақша</option>
+            <option value="uz">Oʻzbekcha</option>
+            <option value="ps">پښتو</option>
+            <option value="si">සිංහල</option>
+            <option value="zu">isiZulu</option>
+            <option value="yo">Yorùbá</option>
+            <option value="ha">Hausa</option>
+            <option value="ig">Igbo</option>
+            <option value="so">Soomaali</option>
+            <option value="is">Íslenska</option>
+            <option value="ca">Català</option>
+            <option value="eu">Euskara</option>
+            <option value="gl">Galego</option>
+            <option value="cy">Cymraeg</option>
+            <option value="ga">Gaeilge</option>
+            <option value="ka">ქართული</option>
+            <option value="hy">Հայերեն</option>
+            <option value="mn">Монгол</option>
+            <option value="bs">Bosanski</option>
+            <option value="mk">Македонски</option>
+            <option value="sq">Shqip</option>
+            <option value="be">Беларуская</option>
+            <option value="xh">isiXhosa</option>
+            <option value="rw">Kinyarwanda</option></select>
+        <button type="button" id="themeBtn" class="icon-btn" aria-label="עבור למצב כהה"><svg id="sunIcon" width="18" height="18" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" hidden aria-hidden="true"><circle cx="12" cy="12" r="4"/><path d="M12 2v2m0 16v2M4.93 4.93l1.41 1.41m11.32 11.32l1.41 1.41M2 12h2m16 0h2M4.93 19.07l1.41-1.41m11.32-11.32l1.41-1.41"/></svg><svg id="moonIcon" width="18" height="18" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="M21 12.79A9 9 0 1 1 11.21 3 7 7 0 0 0 21 12.79z"/></svg></button>
+        <button type="button" id="navToggle" class="icon-btn nav-toggle" aria-expanded="false" aria-controls="mainNav" aria-label="Toggle menu">&#9776;</button>
+      </div>
+    </div>
+  </header>
+  <main class="container">
+    <header class="hero-compact">
+      <h1>האם האימייל מזויף? מנתח פישינג והונאה בצד הלקוח</h1>
+      <p class="hero-sub">אימות זהות שולח, כותרות SPF/DKIM/DMARC, הומגרפים של Punycode וקישורים נסתרים באופן מקומי בדפדפן שלך ללא העלאת אימיילים פרטיים.</p>
+    </header>
+      <nav class="mode-pills" aria-label="Email forensic tools">
+        <a href="/" class="pill-link active" aria-current="page">בודק אימייל מזויף</a>
+        <a href="/email-header-analyzer/" class="pill-link">מנתח כותרות אימייל</a>
+        <a href="/phishing-link-checker/" class="pill-link">בודק קישורי פישינג</a>
+        <a href="/sender-domain-spf-dmarc-check/" class="pill-link">חיפוש SPF ו-DMARC</a>
+        <a href="/disposable-email-checker/" class="pill-link">בדיקת דואר זמני</a>
+        <a href="/fake-email-examples/" class="pill-link">דוגמאות לדוא&quot;ל מזויף</a>
+        <a href="/spam-score-checker/" class="pill-link">בודק ציון ספאם</a>
+      </nav>
+      <section id="emailConsole" class="email-console" aria-live="polite">
+        <div class="console-toolbar">
+          <div class="mode-tabs" role="tablist" aria-label="מצב קלט ניתוח">
+            <button type="button" id="quickModeBtn" class="tab-btn active" role="tab" aria-selected="true" aria-controls="quickModePanel">בדיקה מהירה</button>
+            <button type="button" id="rawModeBtn" class="tab-btn" role="tab" aria-selected="false" aria-controls="rawModePanel">הדבקת כותרת גולמית / קובץ .eml</button>
+          </div>
+          <div class="preset-bar">
+            <span class="preset-label">הגדרת בדיקה:</span>
+            <button type="button" id="presetPaypalBtn" class="preset-btn">זיוף PayPal</button>
+            <button type="button" id="presetGoogleBtn" class="preset-btn">תנאי שימוש מזויפים של Google</button>
+            <button type="button" id="presetLegitBtn" class="preset-btn">קבלה לגיטימית</button>
+          </div>
+        </div>
+
+        <div id="quickModePanel">
+          <div class="ctrl-grid">
+            <div class="ctrl-box">
+              <label for="efDisplayName">שם תצוגה</label>
+              <input id="efDisplayName" type="text" class="text-input" placeholder="לדוגמה: אבטחת חשבון PayPal">
+            </div>
+            <div class="ctrl-box">
+              <label for="efFromEmail">כתובת דוא&quot;ל שולח</label>
+              <input id="efFromEmail" type="text" class="text-input" placeholder="לדוגמה: service@paypa1-secure-billing.com">
+            </div>
+            <div class="ctrl-box">
+              <label for="efReplyTo">כתובת מענה (אופציונלי)</label>
+              <input id="efReplyTo" type="text" class="text-input" placeholder="לדוגמה: support-desk@gmail.com">
+            </div>
+          </div>
+          <div class="ctrl-box" style="margin-bottom:10px;">
+            <label for="efSubject">שורת נושא בדוא&quot;ל</label>
+            <input id="efSubject" type="text" class="text-input" placeholder="לדוגמה: דחוף: החשבון שלך מוגבל תוך 24 שעות">
+          </div>
+          <div class="ctrl-box">
+            <label for="efBody">טקסט גוף הדוא&quot;ל או קישורי HTML</label>
+            <textarea id="efBody" class="text-area" rows="4" placeholder="הדבק כאן עותק של דוא&quot;ל חשוד, קישורי תשלום או קטעי עוגן HTML..."></textarea>
+          </div>
+        </div>
+
+        <div id="rawModePanel" hidden>
+          <div class="ctrl-box">
+            <label for="efRawInput">כותרות דוא&quot;ל מלאות או מקור .eml (הצג מקור)</label>
+            <textarea id="efRawInput" class="text-area" rows="7" placeholder="הדבק כאן Authentication-Results, קפיצות Received, From, Return-Path, DKIM-Signature, וגוף ההודעה..."></textarea>
+          </div>
+        </div>
+
+        <div class="action-row" style="margin-top:12px;">
+          <button type="button" id="efAnalyzeBtn" class="btn btn-primary">ניתוח דוא&quot;ל</button>
+          <button type="button" id="efClearBtn" class="btn btn-secondary">נקה</button>
+          <button type="button" id="efCopyReportBtn" class="btn btn-secondary">העתק דוח פורנזי</button>
+        </div>
+
+        <div class="verdict-row">
+          <div class="verdict-left">
+            <span id="efVerdictOrb" class="status-orb" aria-hidden="true"></span>
+            <div>
+              <h2 id="efVerdictTitle" class="verdict-title">הדבק אימייל, כותרת, או בחר בהגדרה מוגדרת מראש</h2>
+              <p id="efVerdictDetail" class="verdict-detail">רץ ב-100% בתוך הדפדפן שלך. אפס העלאות לכל שרת.</p>
+            </div>
+          </div>
+        </div>
+
+        <div class="score-meter">
+          <div class="score-meter-head">
+            <span>ציון סיכום סיכון דיוג משולב</span>
+            <span id="efRiskScoreVal">0 / 100</span>
+          </div>
+          <div class="score-bar" aria-hidden="true">
+            <div id="efRiskBarFill" class="score-fill"></div>
+          </div>
+        </div>
+
+        <div class="kpi-grid">
+          <div id="efKpiScoreCard" class="kpi-card">
+            <div class="kpi-label">ציון סיכון</div>
+            <div id="efKpiScoreVal" class="kpi-val">Ready</div>
+            <div id="efKpiScoreSub" class="kpi-sub">0 to 100 scale</div>
+          </div>
+          <div id="efKpiIdentityCard" class="kpi-card">
+            <div class="kpi-label">זהות שולח</div>
+            <div id="efKpiIdentityVal" class="kpi-val">Ready</div>
+            <div id="efKpiIdentitySub" class="kpi-sub">Display vs From</div>
+          </div>
+          <div id="efKpiAuthCard" class="kpi-card">
+            <div class="kpi-label">אימות כותרות ו-DNS</div>
+            <div id="efKpiAuthVal" class="kpi-val">Ready</div>
+            <div id="efKpiAuthSub" class="kpi-sub">SPF, DKIM, DMARC</div>
+          </div>
+          <div id="efKpiLinksCard" class="kpi-card">
+            <div class="kpi-label">קישורים ורמזי דיוג</div>
+            <div id="efKpiLinksVal" class="kpi-val">Ready</div>
+            <div id="efKpiLinksSub" class="kpi-sub">URLs and phrasing</div>
+          </div>
+        </div>
+
+        <div class="forensic-panels">
+          <div class="forensic-box">
+            <h3>אותות פורנזיים ודגלי אזהרה</h3>
+            <div id="efFindingsList" class="finding-list"></div>
+          </div>
+          <div class="forensic-box">
+            <h3>DNS חי של תחום שולח ב-1.1.1.1</h3>
+            <div id="efDnsCheckBox"></div>
+            <h3 style="margin-top:16px;">בדיקת קישורים שחולצו</h3>
+            <div id="efLinksBox" class="link-list"></div>
+          </div>
+        </div>
+
+        <div class="forensic-box" style="margin-top:14px;">
+          <h3>סיכום מיון להעתקה</h3>
+          <pre id="efReportPre" class="code-box">הפעל ניתוח או לחץ על בדיקה מוגדרת מראש למעלה כדי ליצור דוח פורנזי הניתן להעתקה.</pre>
+        </div>
+
+        <p class="privacy-sla">רץ ב-100% בתוך לשונית הדפדפן שלך באמצעות ניתוח מקומי וחיפושי דומיין בלבד דרך Cloudflare 1.1.1.1 DoH. אפס העלאות קובצי .eml, אפס רישום שרתים, אפס CAPTCHAs.</p>
+      </section>
+      <div class="ad-reserve" aria-label="Advertisement slot reserve"><span>Ad-Safe Forensic Workspace</span></div>
+
+      <section class="content-card">
+        <p>כאשר הודעה דחופה טוענת כי חשבון הבנק שלך נחסם, חשבונית PayPal דורשת תשלום מיידי, או הודעת תנאי שימוש של Google מאיימת בסיום עקב הפרת זכויות יוצרים, הקלדה של האם המייל הזה מזויף או חיפוש אחר בודק מייל הונאות מובילים לעתים קרובות ישירות למאמתי משלוחים כפולים B2B. רוב תוצאות החיפוש המובילות בודקות רק אם תיבת דואר קיימת לצורך פניות מכירה, או דורשות ממך להעלות קובצי .eml גולמיים ולהעביר התכתבות בנקאית או רפואית פרטית לשרתים של צד שלישי. IsThisEmailFake הופך את המודל השבור הזה על ידי ביצוע ניתוח פורנזיקה מלא של מייל דיוג בתוך לשונית הדפדפן שלך עם אפס העלאות לשרת, אפס כתובות העברה ואפס חומות CAPTCHA.</p>
+      </section>
+
+      <article class="content-card">
+        <h2>איך עובדות דיוג בצד הדפדפן וחקירת דוא&quot;ל מזויף</h2>
+        <p>זיהוי אימייל מזויף דורש בדיקה מעבר לשגיאות כתיבה. ערכות דיוג מודרניות עוברות בדיקות דקדוק בקלות תוך הסוואת דומיינים דומים, ניצול שדות Reply-To של דואר אינטרנט חינמי, ועטיפת פורטלי כניסה מאחורי תוויות עוגן מטעות.</p>
+
+        <h3>מטריצת חקירת דוא&quot;ל בשש שכבות (ישות, תכונה, ערך, ראיה)</h3>
+        <p>במקום לנחש מרמז שטחי אחד, מנתח ההודעות שלנו מעריך בזהות השולח, טריקים של הומוגרפים ב-Unicode, חותמות אימות בכותרות, רשומות DNS חיות, שלמות קישורים ומפעילי כפייה פסיכולוגיים במקביל. טבלת הייחוס שלהלן מתארת כל ישות, תכונה, ערך לגיטימי וחתימת ראיית דיוג:</p>
+        <div class="table-wrap">
+          <table>
+            <thead>
+              <tr>
+                <th>ישות חקירתית</th>
+                <th>תכונה נבדקת</th>
+                <th>ערך לגיטימי</th>
+                <th>ראיה מזויפת / דיוג</th>
+              </tr>
+            </thead>
+            <tbody>
+              <tr><td><strong>שם תצוגה לעומת כותרת From</strong></td><td>התאמת מותג ושוויון דומיין Reply-To</td><td>מותג התצוגה תואם את הדומיין התאגידי הרשמי ואת מארח Reply-To</td><td>שם PayPal או מנכ&quot;ל משודך ל-gmail.com או Reply-To של דואר אינטרנט חינם</td></tr>
+              <tr><td><strong>איות דומיין ו-Punycode</strong></td><td>החלפות ASCII (1/l, 0/o, rn/m) ותוויות IDN מסוג xn,</td><td>דומיין רשום מדויק (paypal.com, google.com, chase.com)</td><td>חיקויים דומים כמו paypa1-secure.com, goog1e.xyz, או אותיות קיריליות а/о/е</td></tr>
+              <tr><td><strong>אימות כותרת (RFC 8601)</strong></td><td>Authentication-Results SPF, DKIM תג d=, ופסק דין DMARC</td><td>spf=pass, dkim=pass מיושר עם From, dmarc=pass (p=reject)</td><td>spf=fail, softfail, dkim=none, או חוסר התאמה ביישור DMARC</td></tr>
+              <tr><td><strong>DNS שולח חי (DoH 1.1.1.1)</strong></td><td>מחליפי MX שפורסמו, רשומת TXT v=spf1, ומדיניות TXT של _dmarc</td><td>שרתי MX פעילים, SPF מחמיר (-all), ו-DMARC נאכף</td><td>דומיין מת NXDOMAIN, אפס רשומות MX, או היעדר הגנת DMARC</td></tr>
+              <tr><td><strong>קישורים משובצים והפניות</strong></td><td>טקסט עוגן גלוי מול מארח href גולמי, כתובות IP מקוריות, מקצרים</td><td>קישור HTTPS המצביע ישירות על הדומיין הראשי של המותג</td><td>עוגן מציג paypal.com בעוד href מצביע על כתובת IP גולשת או מלכודת bit.ly</td></tr>
+              <tr><td><strong>כפייה והנדסה חברתית</strong></td><td>טיימרים להשעיית חשבון, בקשות OTP או משפט זרע, פיתויי כרטיסי מתנה</td><td>קבלות ניטרליות או תזכורות לכניסה לפורטל ללא בקשות סודיות</td><td>איומי חסימה ל-24 שעות, הפרות TOS מזויפות או מלכודות חזרה במספר 1-800</td></tr>
+            </tbody>
+          </table>
+        </div>
+
+        <h3>מדוע בודקי אימייל להעלאה לשרת ומאמתי B2B נכשלים עם צרכנים</h3>
+        <p>מגלשי כותרות מסורתיים כגון MxToolbox דורשים פרסום כותרות דוא&quot;ל גולשות דרך HTTP לשרת מרוחק, ופורטלי דיוג לצרכנים רבים מבקשים ממשתמשים להעביר הודעות חשודות לתיבת דואר חיצונית. העברת דוא&quot;ל מסירה או כותבת מחדש את Return-Path המקורי ותוצאות ה-SPF, והופכת אבחון אותנטי לרעש בעת חשיפת חשבוניות רגישות, אסימוני איפוס סיסמה, כתובות בית וחוזים ארגוניים לרשומות שמירה חיצוניות. במקביל, מאמתי רשימות שיווק כגון Hunter או Verifalia מטילים מכסות יומיות, מציגים שערי אימות ובוחנים רק קיום תיבת דואר SMTP במקום האם שולח מתחזה ל-Microsoft, Amazon או למנהל השכר שלך.</p>
+        <p>על ידי ביצוע פירוק כותרות RFC 822, ניקוד מרחק מותג לפי Levenshtein, בדיקת כתיב Unicode וניתוח עוגני HTML באופן מלא בתוך JavaScript מקומי, IsThisEmailFake אינו משאיר עקבות של ההתכתבות הפרטית שלך. בקשת הרשת היוצאת היחידה שנשלחת אי פעם היא שאילתה מינימלית של DNS-over-HTTPS ל-Cloudflare 1.1.1.1 עבור רשומות MX, TXT ו-DMARC ציבוריות של דומיין השולח, לעולם לא גוף ההודעה, כתובת הנמען או שורת הנושא.</p>
+
+        <h3>דוגמה מנוסחת: פירוק חשבונית PayPal מזויפה וזיוף הומוגרף</h3>
+        <p>אחת ההונאות הנפוצות ביותר הפוגעות בתיבות דואר פרטיות ועסקיות כאחת היא התראה דחופה על חיוב הטוענת לפעילות לא מורשית בחשבון. לחץ על preset הבדיקה של PayPal מזויף בקונסול למעלה כדי לצפות כיתר האנליזר שלנו מפרק ניסיון התחזות רב-שכבתי במילישניות. על פני השטח, תיבת הדואר מציגה את שם התצוגה &quot;PayPal Account Security&quot; עם שורת נושא דחופה המזהירה כי החשבון שלך יוגבל תוך 24 שעות. יישומי דואר ניידים רבים מסתירים את כתובת הדוא&quot;ל האמיתית מאחורי התווית הידידותית הזו, וגורמים לקוראים ממהרים לסמוך על ההודעה במבט ראשון.</p>
+        <p>כאשר הקונסולה בודקת את המטא-נתונים, חמישה כשלים פורנזיים בולטים עולים מיד. ראשית, דומיין השולח הוא paypa1-secure-billing.com, המחליף את הספרה 1 באות הלטינית הקטנה l כדי לעבור מבט חטוף. בגרסאות יוניקוד, תוקפים הולכים אפילו רחוק יותר עם תוויות Punycode כגון xn,pypal-1qa.com או תווים דומים בקירילית כגון а (U+0430) ו-о (U+043E) הנראים זהים לאותיות לטיניות בגופני sans-serif. שנית, כותרת Reply-To מפנה תשובות לתיבת דואר חינמית ב-@gmail.com במקום ל-@paypal.com, סימן היכר קלאסי של נוכלי סיסמאות וחשבוניות שאין להם ניתוב נכנס בדומיין המזויף. שלישית, בדיקות DNS חיות ב-1.1.1.1 חושפות מדיניות אימות חלשה או לא קיימת בדומיין הדומה הזמני. רביעית, גוף ההודעה מסתיר כתובת URL של כתובת IP גולמית (http://198.51.100.42/webscr/login?redirect=https://paypal.com) מתחת לטקסט קישור נקי למראה הקורא paypal.com. לבסוף, הטקסט מעמיס ביטוי כפייה בלחץ גבוה כגון &quot;within 24 hours&quot;, &quot;unauthorized login&quot; ו- &quot;enter your security code&quot; כדי לאלץ הקלקה אימפולסיבית. בשילוב, אותות אלה דוחפים את ציון הסיכון המצטבר לאזור האדום של LIKELY FAKE / PHISHING.</p>
+
+        <h3>הבנת SPF, DKIM, DMARC ויישור Return-Path</h3>
+        <p>קריאת כותרות דוא&quot;ל גולמי נראית מאיימת בהתחלה, אך שלושה תקני קריפטוגרפיה ו-DNS מסבירים כמעט כל מתקפת זיוף. Sender Policy Framework (SPF) הוא רשומת TXT שמפרסמת בעלת הדומיין ומציינת אילו כתובות IP של שרתי דואר מורשות לשלוח דואר בשמה. DomainKeys Identified Mail (DKIM) מצרף חתימה קריפטוגרפית (DKIM-Signature עם תחום חותם d=) המאמתת כי גוף ההודעה וכותרות מפתח לא שונו במהלך ההעברה. Domain-based Message Authentication, Reporting, and Conformance (DMARC) מקשרת בין שתי הבדיקות על ידי דרישה כי SPF או DKIM יתיישרו עם תחום ה-From הגלוי המוצג לנמען, ואומרת לשרתי דואר מקבלים האם לדחות, להסתיר בהסגר או רק לפקח על כישלונות.</p>
+        <p>ניוזלטרים לגיטימיים ופלטפורמות חיוב משתמשים לעתים קרובות בתשתית משלוח של צד שלישי כגון SendGrid, Amazon SES או Postmark, דבר הגורם לכך שהמעטפה הנסתרת Return-Path תהיה שונה מכתובת ה-From הגלויה. אי התאמה לבדה היא תקינה כאשר DKIM עובר בהצלחה עם חתימת d= התואמת את דומיין המותג הגלוי ו-DMARC מוערך כ-pass. בניגוד לכך, כאשר תוקף מזייף From: orders@amazon.com ללא מפתח פרטי של DKIM של אמזון או כתובות IP יוצאות מורשות, Authentication-Results רושם spf=fail ו-dmarc=fail, ומאפשר למחלץ כותרות הדוא&quot;ל שלנו לסמן את הזיוף באופן חד משמעי.</p>
+
+        <h3>זיהוי מתקפות BEC, זיופי שם תצוגה וטריקים של דואר אינטרנט חינמי</h3>
+        <p>לא כל ניסיון דיוג מסתמך על רשומות DNS שבורות. בהונאות פשרת דוא&quot;ל עסקי (BEC) והונאות כרטיסי מתנה למנהלים, תוקפים נרשמים לחשבון @gmail.com או @outlook.com נקי לחלוטין שעובר באופן טבעי את בדיקות ה-SPF וה-DKIM של גוגל או מיקרוסופט, ולאחר מכן משנים את שם התצוגה הגלוי כך שיתאים למנכ&quot;ל החברה שלכם, למנהלת משאבי האנוש או לספק השכר שלכם. מכיוון שלקוחות דוא&quot;ל ניידים מסתירים לעתים קרובות את כתובת הדוא&quot;ל הבסיסית ומציגים רק את השם הידידותי, עובדים ממהרים טועים לחשוב כי ההודעה היא בקשה פנימית. IsThisEmailFake מזהה טקטיקה זו מיד על ידי השוואת רמזי מותג ומנהלים בתוך שם התצוגה מול ספקי דוא&quot;ל חינמיים וסימון אי-התאמות של Reply-To בהן תשובות מופנות בשקט לתיבת זנב הנשלטת על ידי התוקף.</p>
+        <p>ניתן גם לשלב בדיקה זו עם הכלים הייעודיים שלנו בכל פעם שאיום ספציפי בולט. אם העתקת את מקור ההודעה המלא דרך Gmail &quot;הצג מקור&quot; או Outlook &quot;הצג מקור הודעה&quot;, פתח את מנתח כותרות הדוא&quot;ל שלנו כדי לשחזר כל קפיצת מסר Received מתחתית למעלה ולבדוק יישור כותרות. כאשר הודעת טקסט או דוא&quot;ל מכילה קישור חשוד אחד, בדוק אותו בבטחה בתוך בודק קישורי דיוג כדי לחשוף Punycode, הסתרת מידע משתמש עם @, מקצרי כתובות URL וחוסר התאמה בין עוגן ליעד, מבלי לבקר בדף היעד. צריך לאמת אם תחום ספק אכן אוכף כללי מניעת זיוף או לבדוק אם כתובת דוא&quot;ל אמיתית ברמת התחום? הפעל בדיקת DoH חיה של Cloudflare 1.1.1.1 ב-Sender Domain SPF &amp; DMARC Lookup, סנן הרשמות חד-פעמיות ב-Disposable Email Checker, בדוק תוכן שיווקי ב-Spam Score Checker, או למד דוגמאות חיות של פיתיונות paypa1, Google TOS, Microsoft 365 MFA ו-DHL במכתבי מכס במעבדת דוגמאות הדוא&quot;ל המזויף שלנו.</p>
+
+        <h3>מה לעשות לאחר אימות אימייל מזויף או הונאה</h3>
+        <p>לאחר שבודק הודעות הדיוג שלנו מאשר זיוף, הונאת הומוגרף או דיוג פרטי התחברות, הימנעו מהשבה לשולח או מלחיצה על כפתורי ביטול הרשמה, אשר רק מאשרים כי תיבת הדואר שלכם נמצאת במעקב פעיל. סמנו את ההודעה כהודעת דיוג בתוך Gmail, Outlook או Apple Mail כדי שמסנני הספק יחסמו את התשתית המקורית עבור נמענים אחרים. אם כבר לחצתם על קישור חשוד או הקלדתם סיסמה, שנו את סיסמת החשבון באופן מיידי מלשונית דפדפן נפרדת ונקייה, בטלו פגישות פעילות, הפעלו אימות רב-גורמי באמצעות חומרה או אפליקציית מאמת, והתריעו לבנק שלכם אם הוזנו פרטי תשלום. לבסוף, שמרו את דוח הפורנזיקה הניתן להעתקה והגישו דוח רשמי למרכז הטיפול בהתעללות של החברה המתחזה, לוועדה הפדרלית לסחר של ארה״ב בכתובת ReportFraud.ftc.gov, או לרשות הסייבר המקומית שלכם.</p>
+        <p>אפליקציות דואר ניידות ראויות לזהירות נוספת מכיוון שמסכים צרים לעתים קרובות מצמצמים את כותרות השולח המלאות לשם תצוגה ידידותי בלבד. לפני שסומכים על התראת תשלום בלתי צפויה, החזקת משלוח חבילה או הודעת מס ב-iOS או Android, הקש על שם השולח כדי לחשוף את כתובת הדוא&quot;ל המלאה, בדוק את הדומיין לאחר סימן ה-@ עבור חילופי ספרות עדינים או סיומות .xyz ו-.top לא מוכרות, ואמת כל טענה על ידי ניווט ידני לאתר הרשמי או לאפליקציית הבנק בלשונית דפדפן נפרדת.</p>
+      </article>
+
+      <section class="content-card">
+        <h2>יכולות פורנזיות עיקריות</h2>
+        <div class="grid-2">
+          <div><h3>פרטיות דפדפן ללא העלאה</h3><p>מפענח כותרות, טקסט גוף והודעות וקישורים אך ורק בתוך JavaScript מקומי עם אפס אחסון או העברה לשרת.</p></div>
+          <div><h3>זיהוי Punycode והומוגרפים</h3><p>מזהה זיופים בין-לאומיים מסוג xn,, דמויות קיריליות דומות והחלפות ספרות כמו paypa1 או rnicrosoft.</p></div>
+          <div><h3>ביקורת DNS חיה ב-DoH של 1.1.1.1</h3><p>שולח שאילתות בזמן אמת לרשומות MX, SPF ו-DMARC עבור כל דומיין שולח בפחות מחצי שנייה.</p></div>
+          <div><h3>ראיות מיון ניתנות להעתקה</h3><p>מייצר דוח מובנה ונקי המוכן לשיתוף עם צוותי אבטחת מידע בארגון, בנקים או שולחנות דיווח על הונאות.</p></div>
+        </div>
+      </section>
+
+      <section class="content-card">
+        <h2>כיצד לבדוק אם אימייל מזויף או אמיתי בשלושה שלבים</h2>
+        <ol>
+          <li>הדבק את שם התצוגה של השולח, כתובת From, Reply-To, נושא וגוף ההודעה בבדיקה מהירה, או עבר להדבקת כותרת גולמית / .eml עבור כותרות מקור מלאות של Gmail או Outlook.</li>
+          <li>לחץ על ניתוח אימייל כדי לבדוק במקביל יישור זהות, הומוגרפי Punycode, תוצאות אימות Authentication-Results, רשומות SPF/DMARC DNS חיות של 1.1.1.1 ויעדי קישורים שחולצו.</li>
+          <li>סקור את ציון הסיכון בטווח 0 עד 100 ואת דגלי האזהרה המפורטים, ולאחר מכן העתק את דוח הפורנזיקה להסלמה ל־IT או דווח על דיוג מאושר מבלי ללחוץ לעולם על קישורים חשודים.</li>
+        </ol>
+      </section>
+
+      <section class="content-card">
+        <h2>מדוע מנתחי אבטחה ומשתמשים רגילים בוחרים ב־IsThisEmailFake</h2>
+        <ul>
+          <li>אפס העלאות קבצי .eml, אפס מגבלות יומיות של חמש בדיקות, ואפס מכשולי Turnstile בעת בדיקת הודעות דחופות.</li>
+          <li>משלב אימות DNS וכותרות טכני עם הסברים קריאים לאנוש על זיוף שם תצוגה, אי־התאמה של עוגן והנדסה חברתית.</li>
+          <li>פותח על ידי Akshay Pimple ככלי אבטחה מהיר, נגיש, ב־72 שפות, המיועד הן למיונן שולחני והן לבדיקת דואר אינטרנט במכשירים ניידים.</li>
+        </ul>
+        <div class="trust-strip">
+          <div class="trust-item">נכתב ומתוחזק על ידי Akshay Pimple, מפתח כלי מערכות ואבטחה</div>
+          <div class="trust-item">נבדק ועודכן לאחרונה: 11 בדצמבר 2026</div>
+          <div class="trust-item">ניתוח צד־לקוח שקוף של RFC 822 ו־DoH 1.1.1.1 עם אפס רישום אימייל</div>
+        </div>
+      </section>
+
+      <article id="faq" class="faq-card">
+        <h2>שאלות נפוצות על אימיילים מזויפים ובדיקות דיוג</h2>
+        <div class="faq-item"><h3>כיצד אוכל לדעת אם אימייל הוא מזויף או לגיטימי?</h3><p>בדקו חמישה פרטים לפני לחיצה על משהו: ודאו כי דומיין השולח בפועל אחרי סימן ה-@ תואם לאתר הרשמי של החברה ולא לכתובת דומה כמו paypa1.com או כתובת @gmail.com, בדקו אם Reply-To מפנה למקום אחר, רחפו עם העכבר או הדביקו קישורים בבודק קישורים כדי לאשר את היעד האמיתי, חפשו אישורי SPF/DKIM/DMARC בכותרות הגולמיות, והתייחסו לאיומי חסימה ל-24 שעות או בקשות ל-OTP כדגלי אזהרה משמעותיים.</p></div>
+        <div class="faq-item"><h3>האם אפשר להונות אותך רק על ידי פתיחת אימייל?</h3><p>פתיחה פשוטה של הודעת דוא&quot;ל רגילה ב-Gmail, Outlook או Apple Mail מודרניים בדרך כלל אינה מדביקה את המכשיר שלך מעצמה. הונאות מצליחות כאשר אתה לוחץ על קישור מזויף כדי להזין סיסמאות או מספרי כרטיסים, פותח קבצים מצורפים זדוניים כגון קובצי .html או מסמכי מאקרו, טוען פיקסולי מעקב מרחוק המאשרים את הכתובת הפעילה שלך, או מתקשר למספר שיחת חינם מזויף להונאה המופיע בתוך ההודעה.</p></div>
+        <div class="faq-item"><h3>איך אני יודע אם אימייל מ-PayPal או מ-Google הוא אמיתי?</h3><p>אימיילים אותנטיים של PayPal מגיעים אך ורק מכתובת @paypal.com (או תת-דומיינים אזוריים מאומתים) ולעולם לא מבקשים ממך לאשר סיסמאות או כרטיסי אשראי באמצעות קישור חיצוני, בעוד שהודעות אבטחה אמיתיות של Google מגיעות מכתובת @google.com או @accounts.google.com ולא מדומייני .xyz או מפורטלי תנאי שימוש מזויפים. הדבק את ההודעה או את הכותרות בקונסולה שלנו כדי לאמת באופן אוטומטי את איות הדומיין, את יישור DKIM ואת יעדי הקישורים.</p></div>
+        <div class="faq-item"><h3>האם ניתן לזייף כותרות אימייל, והאם אימייל מזויף פירושו שנפרצתי?</h3><p>כן, כותרות תצוגת From בסיסיות ושדות מעטפה לא מאומתים ניתן לזייף אם לדומיין אין אכיפה קפדנית של SPF ו-DMARC p=reject, אך קבלת אימייל מזויף אינה אומרת שתיבת הדואר שלך נפרצה. התוקפים זייפו רק את תווית השולח כדי להתחזות למותג או אפילו לכתובת שלך; בדיקת קפיצות מעבר Received ותוצאות Authentication-Results חושפת את כתובת ה-IP האמיתית של השרת המקור.</p></div>
+        <div class="faq-item"><h3>איך אני בודק רשומות SPF, DKIM ו-DMARC לדומיין השולח?</h3><p>הזן כל דומיין או כתובת דוא״ל במחפש דומיין שולח SPF ו-DMARC או במנתח הראשי שלנו. הכלי מבצע שאילתות DNS-over-HTTPS חיות נגד Cloudflare 1.1.1.1 כדי לבדוק שרתי דואר MX שפורסמו, מחרזות הרשאה v=spf1, מדיניות _dmarc (p=reject, quarantine, או none), ורשומות בוחר DKIM נפוצות תוך שניות.</p></div>
+        <div class="faq-item"><h3>מהי כתובת אימייל חד-פעמית או זמנית, ואפשר לאתר אותה?</h3><p>כתובת דואר אלקטרוני חד-פעמית או &quot;שרפה&quot; היא תיבת דואר זמנית קצרת טווח שנוצרת בדומיינים כגון mailinator.com, guerrillamail.com או 10minutemail.com כדי לקבל הרשמות חד-פעמיות מבלי לחשוף כתובת אמיתית. בודק הדואר החד-פעמי שלנו מסמן באופן מיידי יותר מ-300 דומייני שרפה ורימייטרים פרטיים, אם כי רוב ספקי הדואר הזמני מוחקים הודעות אוטומטית ואין אפשרות לאתר אותן באופן אמין בחזרה לאדם מסוים ללא רישומים של הספק או של רשויות אכיפת החוק.</p></div>
+        <div class="faq-item"><h3>איך IsThisEmailFake מגן על הפרטיות שלי בהשוואה ל-MxToolbox או ל-Mail-Tester?</h3><p>כלים בצד השרת דורשים העלאת כותרות דוא&quot;ל גולמיים או העברת הודעות חשודות לתיבת דואר חיצונית, דבר שחושף PII פיננסי, אישי או ארגוני רגיש ומשנה את הניתוב המקורי של SPF/Return-Path. IsThisEmailFake מנתח כותרות, טקסט גוף והיפר-קישורים אך ורק בתוך לשונית הדפדפן שלך, ושולח רק חיפושי DNS ברמת דומיין ל-1.1.1.1.</p></div>
+        <div class="faq-item"><h3>איך אני מדווח על כתובת אימייל של הונאה או דיוג?</h3><p>אל תשיבו לשולח או תלחצו על קישורי הסרה בהודעות דיוג חשודות. קודם כל השתמשו בדיווח דיוג או בדיווח דואר זבל בתוך Gmail או Outlook, העבירו את ההודעה המקורית כקובץ מצורף לכתובת הטיפול בהתעללות של החברה שמזוהתה (כגון phishing@paypal.com), והגישו דיווח הונאה רשמי לנציבות הסחר הפדרלית של ארה״ב ב-ReportFraud.ftc.gov, למרכז הסייבר הלאומי של בריטניה ב-report@phishing.gov.uk, או לפורטל הפשיעה בסייבר הלאומי שלכם.</p></div>
+      </article>
+  </main>
+  <footer class="footer">
+    <div class="footer-inner">
+      <div class="footer-links">
+        <a href="/">Home</a>
+        <a href="/tools/">All Tools</a>
+        <a href="/about/">About Us</a>
+        <a href="/contact/">Contact Us</a>
+        <a href="/privacy-policy/">Privacy Policy</a>
+        <a href="/disclaimer/">Disclaimer</a>
+        <a href="/terms/">Terms &amp; Conditions</a>
+      </div>
+      <div>&copy; 2026 IsThisEmailFake. Developed by <a href="https://akshaypimple8805.github.io/" target="_blank" rel="noopener">Akshay Pimple</a>. Support: <a href="mailto:marathijosh143@gmail.com">marathijosh143@gmail.com</a>.</div>
+    </div>
+  </footer>
+  <script src="/assets/js/i18n-ui.js" defer></script>
+  <script src="/assets/js/email-engine.js" defer></script>
+  <script src="/assets/js/email-modes.js" defer></script>
+</body>
+</html>

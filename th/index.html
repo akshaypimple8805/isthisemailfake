@@ -1,0 +1,431 @@
+<!doctype html>
+<html lang="th" dir="ltr" data-theme="day">
+<head>
+  <meta charset="utf-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <meta name="google-site-verification" content="oMStCj0zk7dWoqtt4HiTJuTRxqi1zZ3og45bGlebfhA">
+  <title>Is This Email Fake? ตรวจจับฟิชชิง สแคม และตรวจสอบหัวข้ออีเมลทันที</title>
+  <meta name="description" content="ตรวจสอบได้ทันทีว่าอีเมลเป็นของปลอม ปลอมแปลง หรือเป็นการหลอกลวงฟิชชิงภายในเบราว์เซอร์ของคุณ ตรวจสอบส่วนหัวผู้ส่ง SPF/DMARC โดเมน Punycode ที่คล้ายคลึง และลิงก์ที่เสี่ยง โดยไม่ต้องอัปโหลดไปยังเซิร์ฟเวอร์">
+  <link rel="canonical" href="https://isthisemailfake.maharashtraboardsolutions.net/th/">
+  <link rel="alternate" hreflang="x-default" href="https://isthisemailfake.maharashtraboardsolutions.net/">
+  <link rel="alternate" hreflang="en" href="https://isthisemailfake.maharashtraboardsolutions.net/">
+  <link rel="alternate" hreflang="es" href="https://isthisemailfake.maharashtraboardsolutions.net/es/">
+  <link rel="alternate" hreflang="pt" href="https://isthisemailfake.maharashtraboardsolutions.net/pt/">
+  <link rel="alternate" hreflang="fr" href="https://isthisemailfake.maharashtraboardsolutions.net/fr/">
+  <link rel="alternate" hreflang="de" href="https://isthisemailfake.maharashtraboardsolutions.net/de/">
+  <link rel="alternate" hreflang="it" href="https://isthisemailfake.maharashtraboardsolutions.net/it/">
+  <link rel="alternate" hreflang="nl" href="https://isthisemailfake.maharashtraboardsolutions.net/nl/">
+  <link rel="alternate" hreflang="pl" href="https://isthisemailfake.maharashtraboardsolutions.net/pl/">
+  <link rel="alternate" hreflang="ro" href="https://isthisemailfake.maharashtraboardsolutions.net/ro/">
+  <link rel="alternate" hreflang="cs" href="https://isthisemailfake.maharashtraboardsolutions.net/cs/">
+  <link rel="alternate" hreflang="hu" href="https://isthisemailfake.maharashtraboardsolutions.net/hu/">
+  <link rel="alternate" hreflang="el" href="https://isthisemailfake.maharashtraboardsolutions.net/el/">
+  <link rel="alternate" hreflang="sv" href="https://isthisemailfake.maharashtraboardsolutions.net/sv/">
+  <link rel="alternate" hreflang="da" href="https://isthisemailfake.maharashtraboardsolutions.net/da/">
+  <link rel="alternate" hreflang="fi" href="https://isthisemailfake.maharashtraboardsolutions.net/fi/">
+  <link rel="alternate" hreflang="no" href="https://isthisemailfake.maharashtraboardsolutions.net/no/">
+  <link rel="alternate" hreflang="sk" href="https://isthisemailfake.maharashtraboardsolutions.net/sk/">
+  <link rel="alternate" hreflang="bg" href="https://isthisemailfake.maharashtraboardsolutions.net/bg/">
+  <link rel="alternate" hreflang="hr" href="https://isthisemailfake.maharashtraboardsolutions.net/hr/">
+  <link rel="alternate" hreflang="sr" href="https://isthisemailfake.maharashtraboardsolutions.net/sr/">
+  <link rel="alternate" hreflang="uk" href="https://isthisemailfake.maharashtraboardsolutions.net/uk/">
+  <link rel="alternate" hreflang="ru" href="https://isthisemailfake.maharashtraboardsolutions.net/ru/">
+  <link rel="alternate" hreflang="zh" href="https://isthisemailfake.maharashtraboardsolutions.net/zh/">
+  <link rel="alternate" hreflang="ja" href="https://isthisemailfake.maharashtraboardsolutions.net/ja/">
+  <link rel="alternate" hreflang="ko" href="https://isthisemailfake.maharashtraboardsolutions.net/ko/">
+  <link rel="alternate" hreflang="vi" href="https://isthisemailfake.maharashtraboardsolutions.net/vi/">
+  <link rel="alternate" hreflang="th" href="https://isthisemailfake.maharashtraboardsolutions.net/th/">
+  <link rel="alternate" hreflang="id" href="https://isthisemailfake.maharashtraboardsolutions.net/id/">
+  <link rel="alternate" hreflang="ms" href="https://isthisemailfake.maharashtraboardsolutions.net/ms/">
+  <link rel="alternate" hreflang="tl" href="https://isthisemailfake.maharashtraboardsolutions.net/tl/">
+  <link rel="alternate" hreflang="ar" href="https://isthisemailfake.maharashtraboardsolutions.net/ar/">
+  <link rel="alternate" hreflang="fa" href="https://isthisemailfake.maharashtraboardsolutions.net/fa/">
+  <link rel="alternate" hreflang="tr" href="https://isthisemailfake.maharashtraboardsolutions.net/tr/">
+  <link rel="alternate" hreflang="he" href="https://isthisemailfake.maharashtraboardsolutions.net/he/">
+  <link rel="alternate" hreflang="ku" href="https://isthisemailfake.maharashtraboardsolutions.net/ku/">
+  <link rel="alternate" hreflang="sw" href="https://isthisemailfake.maharashtraboardsolutions.net/sw/">
+  <link rel="alternate" hreflang="af" href="https://isthisemailfake.maharashtraboardsolutions.net/af/">
+  <link rel="alternate" hreflang="am" href="https://isthisemailfake.maharashtraboardsolutions.net/am/">
+  <link rel="alternate" hreflang="az" href="https://isthisemailfake.maharashtraboardsolutions.net/az/">
+  <link rel="alternate" hreflang="sl" href="https://isthisemailfake.maharashtraboardsolutions.net/sl/">
+  <link rel="alternate" hreflang="lt" href="https://isthisemailfake.maharashtraboardsolutions.net/lt/">
+  <link rel="alternate" hreflang="lv" href="https://isthisemailfake.maharashtraboardsolutions.net/lv/">
+  <link rel="alternate" hreflang="et" href="https://isthisemailfake.maharashtraboardsolutions.net/et/">
+  <link rel="alternate" hreflang="ur" href="https://isthisemailfake.maharashtraboardsolutions.net/ur/">
+  <link rel="alternate" hreflang="bn" href="https://isthisemailfake.maharashtraboardsolutions.net/bn/">
+  <link rel="alternate" hreflang="my" href="https://isthisemailfake.maharashtraboardsolutions.net/my/">
+  <link rel="alternate" hreflang="km" href="https://isthisemailfake.maharashtraboardsolutions.net/km/">
+  <link rel="alternate" hreflang="lo" href="https://isthisemailfake.maharashtraboardsolutions.net/lo/">
+  <link rel="alternate" hreflang="kk" href="https://isthisemailfake.maharashtraboardsolutions.net/kk/">
+  <link rel="alternate" hreflang="uz" href="https://isthisemailfake.maharashtraboardsolutions.net/uz/">
+  <link rel="alternate" hreflang="ps" href="https://isthisemailfake.maharashtraboardsolutions.net/ps/">
+  <link rel="alternate" hreflang="si" href="https://isthisemailfake.maharashtraboardsolutions.net/si/">
+  <link rel="alternate" hreflang="zu" href="https://isthisemailfake.maharashtraboardsolutions.net/zu/">
+  <link rel="alternate" hreflang="yo" href="https://isthisemailfake.maharashtraboardsolutions.net/yo/">
+  <link rel="alternate" hreflang="ha" href="https://isthisemailfake.maharashtraboardsolutions.net/ha/">
+  <link rel="alternate" hreflang="ig" href="https://isthisemailfake.maharashtraboardsolutions.net/ig/">
+  <link rel="alternate" hreflang="so" href="https://isthisemailfake.maharashtraboardsolutions.net/so/">
+  <link rel="alternate" hreflang="is" href="https://isthisemailfake.maharashtraboardsolutions.net/is/">
+  <link rel="alternate" hreflang="ca" href="https://isthisemailfake.maharashtraboardsolutions.net/ca/">
+  <link rel="alternate" hreflang="eu" href="https://isthisemailfake.maharashtraboardsolutions.net/eu/">
+  <link rel="alternate" hreflang="gl" href="https://isthisemailfake.maharashtraboardsolutions.net/gl/">
+  <link rel="alternate" hreflang="cy" href="https://isthisemailfake.maharashtraboardsolutions.net/cy/">
+  <link rel="alternate" hreflang="ga" href="https://isthisemailfake.maharashtraboardsolutions.net/ga/">
+  <link rel="alternate" hreflang="ka" href="https://isthisemailfake.maharashtraboardsolutions.net/ka/">
+  <link rel="alternate" hreflang="hy" href="https://isthisemailfake.maharashtraboardsolutions.net/hy/">
+  <link rel="alternate" hreflang="mn" href="https://isthisemailfake.maharashtraboardsolutions.net/mn/">
+  <link rel="alternate" hreflang="bs" href="https://isthisemailfake.maharashtraboardsolutions.net/bs/">
+  <link rel="alternate" hreflang="mk" href="https://isthisemailfake.maharashtraboardsolutions.net/mk/">
+  <link rel="alternate" hreflang="sq" href="https://isthisemailfake.maharashtraboardsolutions.net/sq/">
+  <link rel="alternate" hreflang="be" href="https://isthisemailfake.maharashtraboardsolutions.net/be/">
+  <link rel="alternate" hreflang="xh" href="https://isthisemailfake.maharashtraboardsolutions.net/xh/">
+  <link rel="alternate" hreflang="rw" href="https://isthisemailfake.maharashtraboardsolutions.net/rw/">
+  <meta property="og:type" content="website">
+  <meta property="og:title" content="Is This Email Fake? ตรวจจับฟิชชิง สแคม และตรวจสอบหัวข้ออีเมลทันที">
+  <meta property="og:description" content="ตรวจสอบได้ทันทีว่าอีเมลเป็นของปลอม ปลอมแปลง หรือเป็นการหลอกลวงฟิชชิงภายในเบราว์เซอร์ของคุณ ตรวจสอบส่วนหัวผู้ส่ง SPF/DMARC โดเมน Punycode ที่คล้ายคลึง และลิงก์ที่เสี่ยง โดยไม่ต้องอัปโหลดไปยังเซิร์ฟเวอร์">
+  <meta property="og:url" content="https://isthisemailfake.maharashtraboardsolutions.net/th/">
+  <meta property="og:image" content="https://isthisemailfake.maharashtraboardsolutions.net/assets/og-image.png">
+  <meta name="twitter:card" content="summary_large_image">
+  <link rel="icon" type="image/svg+xml" href="/assets/favicon.svg">
+  <link rel="manifest" href="/manifest.webmanifest">
+  <meta name="theme-color" content="#312e81">
+  <link rel="stylesheet" href="/assets/css/styles.css">
+  <script>window.EMAIL_UI = {"themeLight": "เปลี่ยนเป็นโหมดสว่าง", "themeDark": "เปลี่ยนเป็นโหมดมืด", "copied": "คัดลอกแล้ว!", "readyTitle": "วางอีเมล หัวข้อข้อความ หรือเลือกชุดตัวอย่าง", "readyDetail": "ทำงาน 100% ภายในเบราว์เซอร์ของคุณ ไม่มีการอัปโหลดไปยังเซิร์ฟเวอร์ใดๆ", "verdictLegit": "น่าจะถูกต้องตามกฎหมาย", "detailLegit": "โดเมนผู้ส่ง ท่าที DNS ลิงก์ และข้อความในอีเมลแสดงความเสี่ยงการฟิชชิงต่ำ", "verdictFake": "น่าจะปลอม / ฟิชชิง", "detailFake": "ตรวจพบการปลอมแปลงระดับสูงหลายรายการ โฮโมกราฟ การไม่ตรงกันของลิงก์ หรือความล้มเหลวในการตรวจสอบสิทธิ์", "verdictSuspicious": "น่าสงสัย / ต้องระมัดระวัง", "detailSuspicious": "ควรใช้ความระมัดระวัง: ตรวจสอบความสอดคล้องของผู้ส่ง นโยบาย DNS ที่ขาดหายไป หรือสัญญาณเร่งด่วนก่อนคลิก"};</script>
+  <script type="application/ld+json">{"@context": "https://schema.org", "@graph": [{"@type": "WebSite", "@id": "https://isthisemailfake.maharashtraboardsolutions.net/#website", "name": "IsThisEmailFake", "url": "https://isthisemailfake.maharashtraboardsolutions.net/", "inLanguage": "th"}, {"@type": "ImageObject", "@id": "https://isthisemailfake.maharashtraboardsolutions.net/#ogimage", "url": "https://isthisemailfake.maharashtraboardsolutions.net/assets/og-image.png", "width": 1200, "height": 630}, {"@type": "WebPage", "@id": "https://isthisemailfake.maharashtraboardsolutions.net/th/#webpage", "url": "https://isthisemailfake.maharashtraboardsolutions.net/th/", "name": "Is This Email Fake? ตรวจจับฟิชชิง สแคม และตรวจสอบหัวข้ออีเมลทันที", "inLanguage": "th", "isPartOf": {"@id": "https://isthisemailfake.maharashtraboardsolutions.net/#website"}, "primaryImageOfPage": {"@id": "https://isthisemailfake.maharashtraboardsolutions.net/#ogimage"}, "datePublished": "2026-12-11", "dateModified": "2026-12-11", "description": "ตรวจสอบได้ทันทีว่าอีเมลเป็นของปลอม ปลอมแปลง หรือเป็นการหลอกลวงฟิชชิงภายในเบราว์เซอร์ของคุณ ตรวจสอบส่วนหัวผู้ส่ง SPF/DMARC โดเมน Punycode ที่คล้ายคลึง และลิงก์ที่เสี่ยง โดยไม่ต้องอัปโหลดไปยังเซิร์ฟเวอร์"}, {"@type": "BreadcrumbList", "@id": "https://isthisemailfake.maharashtraboardsolutions.net/th/#breadcrumb", "itemListElement": [{"@type": "ListItem", "position": 1, "name": "หน้าแรก", "item": "https://isthisemailfake.maharashtraboardsolutions.net/th/"}]}, {"@type": "WebApplication", "@id": "https://isthisemailfake.maharashtraboardsolutions.net/th/#app", "name": "Is This Email Fake? เครื่องมือวิเคราะห์ฟิชชิงและสแคมฝั่งไคลเอ็นต์", "url": "https://isthisemailfake.maharashtraboardsolutions.net/th/", "inLanguage": "th", "applicationCategory": "SecurityApplication", "operatingSystem": "All", "featureList": ["100% client-side fake email and phishing analyzer", "RFC 822 header, SPF, DKIM, and DMARC parser", "Punycode (xn--) and Cyrillic homograph spoofing detector", "Live Cloudflare 1.1.1.1 DoH sender domain DNS check"], "offers": {"@type": "Offer", "price": "0", "priceCurrency": "USD"}, "description": "ตรวจสอบได้ทันทีว่าอีเมลเป็นของปลอม ปลอมแปลง หรือเป็นการหลอกลวงฟิชชิงภายในเบราว์เซอร์ของคุณ ตรวจสอบส่วนหัวผู้ส่ง SPF/DMARC โดเมน Punycode ที่คล้ายคลึง และลิงก์ที่เสี่ยง โดยไม่ต้องอัปโหลดไปยังเซิร์ฟเวอร์"}, {"@type": "HowTo", "@id": "https://isthisemailfake.maharashtraboardsolutions.net/th/#howto", "name": "วิธีตรวจสอบว่าอีเมลปลอมหรือจริงในสามขั้นตอน", "step": [{"@type": "HowToStep", "position": 1, "name": "1", "text": "วางชื่อผู้แสดงของผู้ส่ง อีเมล From, Reply-To หัวเรื่อง และข้อความเนื้อหาลงใน Quick Check หรือเปลี่ยนไปใช้ Raw Header / .eml Paste สำหรับส่วนหัวต้นฉบับของ Gmail หรือ Outlook แบบเต็ม"}, {"@type": "HowToStep", "position": 2, "name": "2", "text": "คลิก Analyze Email เพื่อตรวจสอบความสอดคล้องของตัวตน Homograph แบบ Punycode Authentication-Results บันทึก DNS SPF/DMARC แบบเรียลไทม์จาก 1.1.1.1 และปลายทางลิงก์ที่แยกออกมาพร้อมกัน"}, {"@type": "HowToStep", "position": 3, "name": "3", "text": "ตรวจสอบคะแนนความเสี่ยง 0 ถึง 100 และธงแดงรายการ แล้วคัดลอกรายงานนิติวิทยาศาสตร์เพื่อส่งต่อให้แผนกไอที หรือรายงานการโจมตีฟิชชิงที่ยืนยันแล้ว โดยไม่คลิกลิงก์น่าสงสัยเด็ดขาด"}]}, {"@type": "FAQPage", "@id": "https://isthisemailfake.maharashtraboardsolutions.net/th/#faq", "mainEntity": [{"@type": "Question", "name": "ฉันจะบอกได้อย่างไรว่าอีเมลเป็นอีเมลปลอมหรือถูกต้องตามกฎหมาย", "acceptedAnswer": {"@type": "Answer", "text": "ตรวจสอบรายละเอียดห้าประการก่อนคลิกสิ่งใด: ยืนยันว่าชื่อโดเมนจริงในส่วน From หลังเครื่องหมาย @ ตรงกับเว็บไซต์ทางการของบริษัท ไม่ใช่ชื่อที่คล้ายกันเช่น paypa1.com หรืออีเมล @gmail.com ตรวจสอบว่า Reply-T ส่งไปที่อื่นหรือไม่ วางลิงก์หรือนำลิงก์ไปวางในเครื่องมือตรวจสอบลิงก์เพื่อยืนยันโฮสต์ปลายทางจริง มองหาผลการตรวจสอบ SPF/DKIM/DMARC ในส่วนหัวดิบ และถือว่าขู่ว่าจะล็อกบัญชีภายใน 24 ชั่วโมงหรือขอ OTP เป็นสัญญาณอันตรายสำคัญ"}}, {"@type": "Question", "name": "คุณจะถูกหลอกลวงได้เพียงแค่เปิดอีเมลหรือไม่?", "acceptedAnswer": {"@type": "Answer", "text": "การเปิดอีเมลธรรมดาใน Gmail, Outlook หรือ Apple Mail สมัยใหม่โดยทั่วไปจะไม่ทำให้อุปกรณ์ของคุณติดเชื้อเพียงแค่เปิดดู การหลอกลวงจะสำเร็จเมื่อคุณคลิกลิงก์ปลอมเพื่อกรอกรหัสผ่านหรือหมายเลขบัตร เปิดไฟล์แนบที่เป็นอันตราย เช่น เอกสาร .html หรือเอกสารที่มีมาโคร โหลดพิกเซลติดตามระยะไกลที่ยืนยันว่าอีเมลของคุณใช้งานอยู่ หรือโทรหาเบอร์โทรศัพท์ฟรีปลอมที่ระบุไว้ภายในข้อความ"}}, {"@type": "Question", "name": "ฉันจะบอกได้อย่างไรว่าอีเมลจาก PayPal หรือ Google เป็นของจริง?", "acceptedAnswer": {"@type": "Answer", "text": "อีเมล PayPal ที่แท้จริงมาจาก @paypal.com (หรือโดเมนย่อยภูมิภาคที่ยืนยันแล้ว) เท่านั้น และจะไม่ขอให้คุณยืนยันรหัสผ่านหรือบัตรเครดิตผ่านลิงก์ภายนอก ในขณะที่การแจ้งเตือนด้านความปลอดภัยของ Google ที่แท้จริงมาจาก @google.com หรือ @accounts.google.com แทนที่จะเป็นโดเมน .xyz หรือพอร์ทัลการแจ้งเตือนข้อกำหนดการใช้งานปลอม วางข้อความหรือส่วนหัวลงในคอนโซลของเราเพื่อตรวจสอบการสะกดโดเมน การจัดเรียง DKIM และปลายทางลิงก์โดยอัตโนมัติ"}}, {"@type": "Question", "name": "หัวข้ออีเมลสามารถปลอมแปลงได้หรือไม่ และอีเมลที่ปลอมแปลงหมายความว่าฉันถูกแฮกหรือไม่?", "acceptedAnswer": {"@type": "Answer", "text": "ใช่ หัวข้อ From แบบแสดงผลพื้นฐานและฟิลด์ซองจดหมายที่ไม่ผ่านการตรวจสอบสิทธิ์สามารถปลอมแปลงได้หากโดเมนไม่มีการบังคับใช้ SPF และ DMARC p=reject อย่างเคร่งครัด แต่การได้รับอีเมลปลอมไม่ได้หมายความว่ากล่องจดหมายของคุณถูกแฮ็ก ผู้โจมตีเพียงปลอมแปลงป้ายกำกับผู้ส่งเพื่อแอบอ้างเป็นแบรนด์หรือแม้แต่ที่อยู่อีเมลของคุณเอง การตรวจสอบจุดต่อส่ง Received และ Authentication-Results จะแสดงที่อยู่ IP ของเซิร์ฟเวอร์ต้นทางที่แท้จริง"}}, {"@type": "Question", "name": "ฉันจะตรวจสอบบันทึก SPF, DKIM และ DMARC ของโดเมนผู้ส่งได้อย่างไร?", "acceptedAnswer": {"@type": "Answer", "text": "ใส่โดเมนหรือที่อยู่อีเมลใดๆ ลงใน Sender Domain SPF & DMARC Lookup หรือเครื่องมือวิเคราะห์หลักของเรา เครื่องมือจะรันคำขอ DNS-over-HTTPS แบบเรียลไทม์กับ Cloudflare 1.1.1.1 เพื่อตรวจสอบเซิร์ฟเวอร์อีเมล MX ที่เผยแพร่ สตริงการให้สิทธิ์ v=spf1 นโยบาย _dmarc (p=reject, quarantine, หรือ none) และบันทึกตัวเลือก DKIM ที่พบบ่อยภายในไม่กี่วินาที"}}, {"@type": "Question", "name": "ที่อยู่อีเมลแบบใช้แล้วทิ้งหรือเบิร์นเนอร์คืออะไร และสามารถติดตามได้หรือไม่?", "acceptedAnswer": {"@type": "Answer", "text": "อีเมลแบบใช้แล้วทิ้งหรือเบิร์นเนอร์คือกล่องจดหมายชั่วคราวอายุสั้นที่สร้างบนโดเมนเช่น mailinator.com, guerrillamail.com หรือ 10minutemail.com เพื่อรับการสมัครใช้งานครั้งเดียวโดยไม่เปิดเผยที่อยู่อีเมลจริง ตัวตรวจสอบอีเมลแบบใช้แล้วทิ้งของเราจะตรวจจับโดเมนเบิร์นเนอร์และรีเลย์ส่วนบุคคล 300+ แห่งได้ทันที แม้ว่าผู้ให้บริการชั่วคราวส่วนใหญ่จะลบข้อความโดยอัตโนมัติและไม่สามารถติดตามย้อนกลับไปยังบุคคลได้อย่างน่าเชื่อถือหากไม่มีบันทึกจากผู้ให้บริการหรือหน่วยงานบังคับใช้กฎหมาย"}}, {"@type": "Question", "name": "IsThisEmailFake ปกป้องความเป็นส่วนตัวของฉันเมื่อเทียบกับ MxToolbox หรือ Mail-Tester อย่างไร?", "acceptedAnswer": {"@type": "Answer", "text": "เครื่องมือฝั่งเซิร์ฟเวอร์จำเป็นต้องอัปโหลดส่วนหัวอีเมลดิบหรือส่งต่อข้อความที่น่าสงสัยไปยังกล่องจดหมายภายนอก ซึ่งเปิดเผยข้อมูล PII ด้านการเงิน ส่วนตัว หรือองค์กรที่ละเอียดอ่อน และเปลี่ยนเส้นทาง SPF/Return-Path เดิม IsThisEmailFake วิเคราะห์ส่วนหัว ข้อความเนื้อหา และไฮเปอร์ลิงก์อย่างเคร่งครัดภายในแท็บเบราว์เซอร์ของคุณ โดยส่งเฉพาะการค้นหา DNS ระดับโดเมนไปยัง 1.1.1.1"}}, {"@type": "Question", "name": "ฉันจะรายงานที่อยู่อีเมลหลอกลวงหรือฟิชชิงได้อย่างไร?", "acceptedAnswer": {"@type": "Answer", "text": "อย่าตอบกลับผู้ส่งหรือคลิกลิงก์ยกเลิกการสมัครในอีเมลที่สงสัยว่าเป็นฟิชชิง ก่อนอื่นให้ใช้ Report Phishing หรือ Report Spam ใน Gmail หรือ Outlook ส่งต่อข้อความต้นฉบับเป็นไฟล์แนบไปยังฝ่ายรับเรื่องการละเมิดของบริษัทที่ถูกปลอมแปลง (เช่น phishing@paypal.com) และแจ้งความฉ้อโกงอย่างเป็นทางการกับคณะกรรมการการค้าแห่งสหรัฐอเมริกาที่ ReportFraud.ftc.gov, ศูนย์ความมั่นคงไซเบอร์แห่งสหราชอาณาจักรที่ report@phishing.gov.uk หรือพอร์ทัลอาชญากรรมไซเบอร์แห่งชาติของคุณ"}}]}]}</script>
+</head>
+<body>
+  <header class="topbar">
+    <div class="topbar-inner">
+      <a href="/th/" class="brand"><svg class="brand-icon" viewBox="0 0 64 64" fill="none" aria-hidden="true"><rect width="64" height="64" rx="16" fill="#312e81"/><path d="M32 10L50 17V31C50 42.5 42.2 50.8 32 54C21.8 50.8 14 42.5 14 31V17L32 10Z" fill="#4338ca" stroke="#faf9f5" stroke-width="2.5"/><rect x="20" y="23" width="24" height="17" rx="3" fill="#faf9f5"/><path d="M21 24.5L32 33L43 24.5" stroke="#312e81" stroke-width="2.6" stroke-linecap="round" stroke-linejoin="round"/><circle cx="44" cy="42" r="8" fill="#047857" stroke="#faf9f5" stroke-width="2"/><path d="M40.5 42L43 44.5L47.8 39.5" stroke="#ffffff" stroke-width="2.2" stroke-linecap="round" stroke-linejoin="round"/></svg><span>IsThisEmailFake</span></a>
+      <nav id="mainNav" class="nav-links" aria-label="Primary navigation">
+        <a href="/th/" aria-current="page">หน้าแรก</a>
+        <a href="/tools/">เครื่องมือ</a>
+        <a href="/email-header-analyzer/">หัวข้อ</a>
+        <a href="/phishing-link-checker/">ตรวจสอบลิงก์</a>
+        <a href="/contact/">ติดต่อ</a>
+      </nav>
+      <div class="topbar-controls">
+        <label class="sr-only" for="langSelect">ภาษา</label><select id="langSelect" class="lang-select" aria-label="ภาษา"><option value="en">English</option>
+            <option value="es">Español</option>
+            <option value="pt">Português</option>
+            <option value="fr">Français</option>
+            <option value="de">Deutsch</option>
+            <option value="it">Italiano</option>
+            <option value="nl">Nederlands</option>
+            <option value="pl">Polski</option>
+            <option value="ro">Română</option>
+            <option value="cs">Čeština</option>
+            <option value="hu">Magyar</option>
+            <option value="el">Ελληνικά</option>
+            <option value="sv">Svenska</option>
+            <option value="da">Dansk</option>
+            <option value="fi">Suomi</option>
+            <option value="no">Norsk</option>
+            <option value="sk">Slovenčina</option>
+            <option value="bg">Български</option>
+            <option value="hr">Hrvatski</option>
+            <option value="sr">Српски</option>
+            <option value="uk">Українська</option>
+            <option value="ru">Русский</option>
+            <option value="zh">中文</option>
+            <option value="ja">日本語</option>
+            <option value="ko">한국어</option>
+            <option value="vi">Tiếng Việt</option>
+            <option value="th" selected>ภาษาไทย</option>
+            <option value="id">Bahasa Indonesia</option>
+            <option value="ms">Bahasa Melayu</option>
+            <option value="tl">Filipino</option>
+            <option value="ar">العربية</option>
+            <option value="fa">فارسی</option>
+            <option value="tr">Türkçe</option>
+            <option value="he">עברית</option>
+            <option value="ku">Kurdî</option>
+            <option value="sw">Kiswahili</option>
+            <option value="af">Afrikaans</option>
+            <option value="am">አማርኛ</option>
+            <option value="az">Azərbaycanca</option>
+            <option value="sl">Slovenščina</option>
+            <option value="lt">Lietuvių</option>
+            <option value="lv">Latviešu</option>
+            <option value="et">Eesti</option>
+            <option value="ur">اردو</option>
+            <option value="bn">বাংলা</option>
+            <option value="my">မြန်မာ</option>
+            <option value="km">ខ្មែរ</option>
+            <option value="lo">ລາວ</option>
+            <option value="kk">Қазақша</option>
+            <option value="uz">Oʻzbekcha</option>
+            <option value="ps">پښتو</option>
+            <option value="si">සිංහල</option>
+            <option value="zu">isiZulu</option>
+            <option value="yo">Yorùbá</option>
+            <option value="ha">Hausa</option>
+            <option value="ig">Igbo</option>
+            <option value="so">Soomaali</option>
+            <option value="is">Íslenska</option>
+            <option value="ca">Català</option>
+            <option value="eu">Euskara</option>
+            <option value="gl">Galego</option>
+            <option value="cy">Cymraeg</option>
+            <option value="ga">Gaeilge</option>
+            <option value="ka">ქართული</option>
+            <option value="hy">Հայերեն</option>
+            <option value="mn">Монгол</option>
+            <option value="bs">Bosanski</option>
+            <option value="mk">Македонски</option>
+            <option value="sq">Shqip</option>
+            <option value="be">Беларуская</option>
+            <option value="xh">isiXhosa</option>
+            <option value="rw">Kinyarwanda</option></select>
+        <button type="button" id="themeBtn" class="icon-btn" aria-label="เปลี่ยนเป็นโหมดมืด"><svg id="sunIcon" width="18" height="18" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" hidden aria-hidden="true"><circle cx="12" cy="12" r="4"/><path d="M12 2v2m0 16v2M4.93 4.93l1.41 1.41m11.32 11.32l1.41 1.41M2 12h2m16 0h2M4.93 19.07l1.41-1.41m11.32-11.32l1.41-1.41"/></svg><svg id="moonIcon" width="18" height="18" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="M21 12.79A9 9 0 1 1 11.21 3 7 7 0 0 0 21 12.79z"/></svg></button>
+        <button type="button" id="navToggle" class="icon-btn nav-toggle" aria-expanded="false" aria-controls="mainNav" aria-label="Toggle menu">&#9776;</button>
+      </div>
+    </div>
+  </header>
+  <main class="container">
+    <header class="hero-compact">
+      <h1>Is This Email Fake? เครื่องมือวิเคราะห์ฟิชชิงและสแคมฝั่งไคลเอ็นต์</h1>
+      <p class="hero-sub">ยืนยันตัวตนผู้ส่ง หัวข้อ SPF/DKIM/DMARC โฮโมกราฟ Punycode และลิงก์ที่ซ่อนอยู่ในเบราว์เซอร์ของคุณโดยไม่ต้องอัปโหลดอีเมลส่วนตัว</p>
+    </header>
+      <nav class="mode-pills" aria-label="Email forensic tools">
+        <a href="/" class="pill-link active" aria-current="page">ตรวจสอบอีเมลปลอม</a>
+        <a href="/email-header-analyzer/" class="pill-link">เครื่องมือวิเคราะห์หัวข้ออีเมล</a>
+        <a href="/phishing-link-checker/" class="pill-link">ตรวจสอบลิงก์ฟิชชิง</a>
+        <a href="/sender-domain-spf-dmarc-check/" class="pill-link">การตรวจสอบ SPF และ DMARC</a>
+        <a href="/disposable-email-checker/" class="pill-link">ตรวจสอบอีเมลใช้แล้วทิ้ง</a>
+        <a href="/fake-email-examples/" class="pill-link">ตัวอย่างอีเมลปลอม</a>
+        <a href="/spam-score-checker/" class="pill-link">ตรวจสอบคะแนนสแปม</a>
+      </nav>
+      <section id="emailConsole" class="email-console" aria-live="polite">
+        <div class="console-toolbar">
+          <div class="mode-tabs" role="tablist" aria-label="โหมดการป้อนข้อมูลการวิเคราะห์">
+            <button type="button" id="quickModeBtn" class="tab-btn active" role="tab" aria-selected="true" aria-controls="quickModePanel">ตรวจสอบด่วน</button>
+            <button type="button" id="rawModeBtn" class="tab-btn" role="tab" aria-selected="false" aria-controls="rawModePanel">วางส่วนหัวดิบ / .eml</button>
+          </div>
+          <div class="preset-bar">
+            <span class="preset-label">ชุดทดสอบ:</span>
+            <button type="button" id="presetPaypalBtn" class="preset-btn">ปลอม PayPal</button>
+            <button type="button" id="presetGoogleBtn" class="preset-btn">ปลอม Google TOS</button>
+            <button type="button" id="presetLegitBtn" class="preset-btn">ใบเสร็จจริง</button>
+          </div>
+        </div>
+
+        <div id="quickModePanel">
+          <div class="ctrl-grid">
+            <div class="ctrl-box">
+              <label for="efDisplayName">ชื่อที่แสดง</label>
+              <input id="efDisplayName" type="text" class="text-input" placeholder="เช่น ความปลอดภัยบัญชี PayPal">
+            </div>
+            <div class="ctrl-box">
+              <label for="efFromEmail">ที่อยู่อีเมลผู้ส่ง</label>
+              <input id="efFromEmail" type="text" class="text-input" placeholder="เช่น service@paypa1-secure-billing.com">
+            </div>
+            <div class="ctrl-box">
+              <label for="efReplyTo">ที่อยู่อีเมลสำหรับตอบกลับ (ไม่บังคับ)</label>
+              <input id="efReplyTo" type="text" class="text-input" placeholder="เช่น support-desk@gmail.com">
+            </div>
+          </div>
+          <div class="ctrl-box" style="margin-bottom:10px;">
+            <label for="efSubject">หัวข้ออีเมล</label>
+            <input id="efSubject" type="text" class="text-input" placeholder="เช่น URGENT: บัญชีของคุณถูกจำกัดภายใน 24 ชั่วโมง">
+          </div>
+          <div class="ctrl-box">
+            <label for="efBody">ข้อความเนื้อหาอีเมลหรือลิงก์ HTML</label>
+            <textarea id="efBody" class="text-area" rows="4" placeholder="วางข้อความอีเมลที่น่าสงสัย ลิงก์การชำระเงิน หรือตัวอย่างลิงก์ HTML ที่นี่..."></textarea>
+          </div>
+        </div>
+
+        <div id="rawModePanel" hidden>
+          <div class="ctrl-box">
+            <label for="efRawInput">ส่วนหัวอีเมลแบบเต็มหรือที่มาของไฟล์ .eml (แสดงต้นฉบับ)</label>
+            <textarea id="efRawInput" class="text-area" rows="7" placeholder="วาง Authentication-Results, การส่งต่อ Received, From, Return-Path, DKIM-Signature และเนื้อหาข้อความ..."></textarea>
+          </div>
+        </div>
+
+        <div class="action-row" style="margin-top:12px;">
+          <button type="button" id="efAnalyzeBtn" class="btn btn-primary">วิเคราะห์อีเมล</button>
+          <button type="button" id="efClearBtn" class="btn btn-secondary">ล้าง</button>
+          <button type="button" id="efCopyReportBtn" class="btn btn-secondary">คัดลอกรายงานนิติวิทยาศาสตร์</button>
+        </div>
+
+        <div class="verdict-row">
+          <div class="verdict-left">
+            <span id="efVerdictOrb" class="status-orb" aria-hidden="true"></span>
+            <div>
+              <h2 id="efVerdictTitle" class="verdict-title">วางอีเมล หัวข้อข้อความ หรือเลือกชุดตัวอย่าง</h2>
+              <p id="efVerdictDetail" class="verdict-detail">ทำงาน 100% ภายในเบราว์เซอร์ของคุณ ไม่มีการอัปโหลดไปยังเซิร์ฟเวอร์ใดๆ</p>
+            </div>
+          </div>
+        </div>
+
+        <div class="score-meter">
+          <div class="score-meter-head">
+            <span>คะแนนความเสี่ยงการฟิชชิงรวม</span>
+            <span id="efRiskScoreVal">0 / 100</span>
+          </div>
+          <div class="score-bar" aria-hidden="true">
+            <div id="efRiskBarFill" class="score-fill"></div>
+          </div>
+        </div>
+
+        <div class="kpi-grid">
+          <div id="efKpiScoreCard" class="kpi-card">
+            <div class="kpi-label">คะแนนความเสี่ยง</div>
+            <div id="efKpiScoreVal" class="kpi-val">Ready</div>
+            <div id="efKpiScoreSub" class="kpi-sub">0 to 100 scale</div>
+          </div>
+          <div id="efKpiIdentityCard" class="kpi-card">
+            <div class="kpi-label">ตัวตนผู้ส่ง</div>
+            <div id="efKpiIdentityVal" class="kpi-val">Ready</div>
+            <div id="efKpiIdentitySub" class="kpi-sub">Display vs From</div>
+          </div>
+          <div id="efKpiAuthCard" class="kpi-card">
+            <div class="kpi-label">การตรวจสอบส่วนหัวและ DNS</div>
+            <div id="efKpiAuthVal" class="kpi-val">Ready</div>
+            <div id="efKpiAuthSub" class="kpi-sub">SPF, DKIM, DMARC</div>
+          </div>
+          <div id="efKpiLinksCard" class="kpi-card">
+            <div class="kpi-label">ลิงก์และสัญญาณการฟิชชิง</div>
+            <div id="efKpiLinksVal" class="kpi-val">Ready</div>
+            <div id="efKpiLinksSub" class="kpi-sub">URLs and phrasing</div>
+          </div>
+        </div>
+
+        <div class="forensic-panels">
+          <div class="forensic-box">
+            <h3>สัญญาณนิติวิทยาศาสตร์และธงแดง</h3>
+            <div id="efFindingsList" class="finding-list"></div>
+          </div>
+          <div class="forensic-box">
+            <h3>DNS โดเมนผู้ส่งแบบเรียลไทม์ 1.1.1.1</h3>
+            <div id="efDnsCheckBox"></div>
+            <h3 style="margin-top:16px;">การตรวจสอบลิงก์ที่สกัดออกมา</h3>
+            <div id="efLinksBox" class="link-list"></div>
+          </div>
+        </div>
+
+        <div class="forensic-box" style="margin-top:14px;">
+          <h3>สรุปการจำแนกความเร่งด่วนที่คัดลอกได้</h3>
+          <pre id="efReportPre" class="code-box">เรียกใช้การวิเคราะห์หรือคลิกการตั้งค่าทดสอบด้านบนเพื่อสร้างรายงานนิติวิทยาศาสตร์ที่คัดลอกได้</pre>
+        </div>
+
+        <p class="privacy-sla">ทำงาน 100% ภายในแท็บเบราว์เซอร์ของคุณ โดยใช้การแยกวิเคราะห์ในเครื่องและการค้นหา DoH ของ Cloudflare 1.1.1.1 เฉพาะโดเมนเท่านั้น ไม่มีการอัปโหลดไฟล์ .eml ไม่มีการบันทึกเซิร์ฟเวอร์ และไม่มี CAPTCHA</p>
+      </section>
+      <div class="ad-reserve" aria-label="Advertisement slot reserve"><span>Ad-Safe Forensic Workspace</span></div>
+
+      <section class="content-card">
+        <p>เมื่อข้อความเร่งด่วนอ้างว่าบัญชีธนาคารของคุณถูกล็อก ใบแจ้งหนี้ PayPal เรียกเก็บเงินทันที หรือการแจ้งเตือนข้อกำหนดการใช้บริการของ Google ขู่ว่าจะยุติการละเมิดลิขสิทธิ์ การพิมพ์ว่า is this email fake หรือการค้นหาเครื่องมือตรวจสอบอีเมลหลอกลวงมักนำคุณไปยังเครื่องมือตรวจสอบการส่งอีเมลจำนวนมากแบบ B2B โดยตรง ผลการค้นหาส่วนใหญ่เพียงทดสอบว่ากล่องจดหมายมีอยู่หรือไม่สำหรับการติดต่อทางการขาย หรือเรียกร้องให้คุณอัปโหลดไฟล์ .eml ดิบและส่งจดหมายธนาคารหรือการแพทย์ส่วนตัวไปยังเซิร์ฟเวอร์ของบุคคลที่สาม IsThisEmailFake พลิกโมเดลที่เสียหายนี้ด้วยการเรียกใช้การนิติวิทยาศาสตร์อีเมลฟิชชิงทั้งหมดภายในแท็บเบราว์เซอร์ของคุณ โดยไม่มีการอัปโหลดเซิร์ฟเวอร์ ไม่มีที่อยู่อีเมลสำหรับส่งต่อ และไม่มีกำแพง CAPTCHA</p>
+      </section>
+
+      <article class="content-card">
+        <h2>การทำงานของฟิชชิงฝั่งเบราว์เซอร์และนิติวิทยาศาสตร์อีเมลปลอม</h2>
+        <p>การตรวจจับอีเมลปลอมต้องตรวจสอบมากกว่าข้อผิดพลาดด้านการสะกดคำ ชุดฟิชชิงสมัยใหม่ผ่านการตรวจสอบไวยากรณ์ได้อย่างง่ายดาย ในขณะที่ปลอมแปลงโดเมนที่คล้ายกัน ใช้ฟิลด์ Reply-To ของเว็บเมลฟรีในทางที่ผิด และซ่อนพอร์ทัลข้อมูลเข้าสู่ระบบไว้เบื้องหลังป้ายกำกับลิงก์ที่ทำให้เข้าใจผิด</p>
+
+        <h3>เมทริกซ์นิติวิทยาศาสตร์อีเมลหกชั้น (เอนทิตี แอตทริบิวต์ ค่า หลักฐาน)</h3>
+        <p>แทนที่จะเดาจากเบาะแสผิวเผินเพียงอย่างเดียว เครื่องมือวิเคราะห์ของเราจะประเมินตัวตนผู้ส่ง กลเม็ด Unicode homograph ตราประทับการตรวจสอบส่วนหัว บันทึก DNS แบบเรียลไทม์ ความสมบูรณ์ของลิงก์ และตัวกระตุ้นการบีบบังคับทางจิตวิทยาพร้อมกัน ตารางอ้างอิงด้านล่างนี้ระบุ Entity, Attribute, Value ที่ถูกต้อง และลายเซ็นหลักฐานการโจมตีแบบฟิชชิงแต่ละรายการ</p>
+        <div class="table-wrap">
+          <table>
+            <thead>
+              <tr>
+                <th>เอนทิตีทางนิติวิทยาศาสตร์</th>
+                <th>แอตทริบิวต์ที่ตรวจสอบ</th>
+                <th>ค่าที่ถูกต้องตามกฎหมาย</th>
+                <th>หลักฐานปลอม / ฟิชชิง</th>
+              </tr>
+            </thead>
+            <tbody>
+              <tr><td><strong>ชื่อที่แสดงเทียบกับส่วนหัว From</strong></td><td>ความสอดคล้องของแบรนด์และการเทียบเท่าของโดเมน Reply-To</td><td>แบรนด์ที่แสดงตรงกับโดเมนองค์กรทางการและโฮสต์ Reply-To</td><td>ชื่อ PayPal หรือ CEO คู่กับ @gmail.com หรือเว็บเมลฟรีใน Reply-To</td></tr>
+              <tr><td><strong>การสะกดโดเมนและ Punycode</strong></td><td>การแทนที่อักขระ ASCII (1/l, 0/o, rn/m) และป้ายกำกับ IDN xn,</td><td>โดเมนที่จดทะเบียนได้อย่างถูกต้อง (paypal.com, google.com, chase.com)</td><td>โดเมนปลอมเช่น paypa1-secure.com, goog1e.xyz หรืออักขระไซริลลิก а/о/е</td></tr>
+              <tr><td><strong>ส่วนหัวการตรวจสอบสิทธิ์ (RFC 8601)</strong></td><td>Authentication-Results SPF, DKIM d= tag, และคำวินิจฉัย DMARC</td><td>spf=pass, dkim=pass จัดตำแหน่งกับ From, dmarc=pass (p=reject)</td><td>spf=fail, softfail, dkim=none หรือการไม่ตรงกันของการจัดตำแหน่ง DMARC</td></tr>
+              <tr><td><strong>DNS ผู้ส่งแบบเรียลไทม์ (DoH 1.1.1.1)</strong></td><td>เซิร์ฟเวอร์ MX ที่เผยแพร่, TXT v=spf1 และนโยบาย TXT _dmarc</td><td>เซิร์ฟเวอร์ MX ที่ใช้งานอยู่, SPF ที่เข้มงวด (-all) และ DMARC ที่บังคับใช้</td><td>โดเมนตาย NXDOMAIN, ไม่มีระเบียน MX หรือไม่มีการป้องกัน DMARC</td></tr>
+              <tr><td><strong>ลิงก์ที่ฝังและการเปลี่ยนเส้นทาง</strong></td><td>ข้อความลิงก์ที่มองเห็นเทียบกับโฮสต์ href จริง, IP ลิเทอรัล, และบริการย่อลิงก์</td><td>ลิงก์ HTTPS ที่ชี้ไปยังโดเมนหลักของแบรนด์โดยตรง</td><td>ข้อความลิงก์แสดง paypal.com แต่ href ชี้ไปยัง IP แบบดิบหรือกับดัก bit.ly</td></tr>
+              <tr><td><strong>การบีบบังคับและการหลอกลวงทางสังคม</strong></td><td>ตัวจับเวลาระงับบัญชี การขอ OTP หรือวลีเมล็ดพันธุ์ การล่อลวงด้วยบัตรของขวัญ</td><td>ใบเสร็จที่เป็นกลางหรือการเตือนให้ลงชื่อเข้าใช้พอร์ทัลโดยไม่มีการขอข้อมูลลับ</td><td>ขู่ระงับการใช้งานภายใน 24 ชั่วโมง การละเมิดข้อกำหนดการใช้งานปลอม หรือกับดักโทรกลับ 1-800</td></tr>
+            </tbody>
+          </table>
+        </div>
+
+        <h3>เหตุใดเครื่องมือตรวจสอบอีเมลที่อัปโหลดไปยังเซิร์ฟเวอร์และเครื่องมือยืนยันตัวตน B2B จึงล้มเหลวกับผู้บริโภค</h3>
+        <p>เครื่องมือวิเคราะห์หัวข้อแบบดั้งเดิม เช่น MxToolbox ต้องส่งหัวข้ออีเมลดิบผ่าน HTTP ไปยังเซิร์ฟเวอร์ระยะไกล และพอร์ทัลฟิชชิงสำหรับผู้บริโภคจำนวนมากขอให้ผู้ใช้ส่งต่อข้อความที่น่าสงสัยไปยังกล่องจดหมายภายนอก การส่งต่ออีเมลจะลบหรือเขียนทับ Return-Path และผล SPF เดิม ทำให้การวินิจฉัยที่แท้จริงกลายเป็นข้อมูลรบกวน ในขณะเดียวกันก็เปิดเผยใบแจ้งหนี้ที่ละเอียดอ่อน โทเค็นรีเซ็ตรหัสผ่าน ที่อยู่บ้าน และสัญญาของบริษัทไปยังบันทึกการเก็บรักษาภายนอก ในขณะเดียวกัน ตัวตรวจสอบรายชื่อการตลาดเช่น Hunter หรือ Verifalia กำหนดโควตารายวัน แสดงประตูการยืนยัน และทดสอบเฉพาะการมีอยู่ของกล่องจดหมาย SMTP แทนที่จะทดสอบว่าผู้ส่งกำลังปลอมตัวเป็น Microsoft, Amazon หรือผู้อำนวยการฝ่ายบัญชีเงินเดือนของคุณหรือไม่</p>
+        <p>ด้วยการดำเนินการพับส่วนหัว RFC822 การให้คะแนนระยะห่างของแบรนด์ Levenshtein การตรวจสอบสคริปต์ Unicode และการแยกวิเคราะห์ลิงก์ HTML ทั้งหมดภายใน JavaScript ในเครื่อง IsThisEmailFake จะไม่ทิ้งร่องรอยใด ๆ ของการติดต่อส่วนตัวของคุณ คำขอเครือข่ายขาออกเพียงคำขอเดียวที่ส่งคือคำขอ DNS-over-HTTPS ขั้นต่ำไปยัง Cloudflare 1.1.1.1 สำหรับบันทึก MX, TXT และ DMARC สาธารณะของโดเมนผู้ส่ง ไม่ใช่เนื้อหาอีเมล ที่อยู่ผู้รับ หรือบรรทัดหัวเรื่อง</p>
+
+        <h3>ตัวอย่างการทำงาน: วิเคราะห์ใบแจ้งหนี้ PayPal ปลอมและการปลอมแปลงโฮโมกราฟ</h3>
+        <p>พิจารณาหนึ่งในกลโกงที่พบบ่อยที่สุดซึ่งโจมตีทั้งกล่องจดหมายส่วนตัวและธุรกิจ คือการแจ้งเตือนการเรียกเก็บเงินเร่งด่วนที่อ้างว่ามีกิจกรรมบัญชีที่ไม่ได้รับอนุญาต คลิก PayPal Spoof test preset ในคอนโซลด้านบนเพื่อดูว่าเครื่องมือวิเคราะห์ของเราแยกวิเคราะห์การปลอมแปลงหลายชั้นภายในมิลลิวินาทีได้อย่างไร ภายนอก กล่องจดหมายแสดงชื่อผู้ส่ง &quot;PayPal Account Security&quot; พร้อมหัวข้อข้อความเร่งด่วนที่เตือนว่าบัญชีของคุณจะถูกจำกัดภายใน 24 ชั่วโมง แอปอีเมลบนมือถือหลายตัวซ่อนที่อยู่อีเมลจริงไว้เบื้องหลังป้ายชื่อที่เป็นมิตร ทำให้ผู้อ่านที่รีบเร่งเชื่อถือข้อความเพียงแค่เห็น</p>
+        <p>เมื่อคอนโซลตรวจสอบเมตาดาต้า ความล้มเหลวด้านนิติวิทยาศาสตร์ห้าประการจะปรากฏขึ้นทันที ประการแรก โดเมนผู้ส่งคือ paypa1-secure-billing.com ซึ่งแทนที่ตัวเลข 1 แทนตัวอักษร l ตัวพิมพ์เล็ก ทำให้ดูผ่านสายตาแวบแรก ในรูปแบบยูนิโค้ด ผู้โจมตีไปไกลยิ่งขึ้นด้วยป้าย Punycode เช่น xn,pypal-1qa.com หรืออักขระลอกเลียนแบบซีริลลิก เช่น а (U+0430) และ о (U+043E) ที่ดูเหมือนตัวอักษรละตินในฟอนต์แบบ sans-serif ประการที่สอง หัวข้อ Reply-To เปลี่ยนเส้นทางการตอบกลับไปยังกล่องจดหมายฟรี @gmail.com แทนที่จะเป็น @paypal.com ซึ่งเป็นลักษณะเด่นคลาสสิกของมิจฉาชีพขโมยรหัสผ่านและหลอกลวงใบแจ้งหนี้ที่ไม่มีการกำหนดเส้นทางขาเข้าในโดเมนปลอม ประการที่สาม การตรวจสอบ DNS แบบเรียลไทม์ที่ 1.1.1.1 เผยให้เห็นนโยบายการตรวจสอบสิทธิ์ที่อ่อนแอหรือไม่มีอยู่จริงบนโดเมนลอกเลียนแบบแบบใช้แล้วทิ้ง ประการที่สี่ เนื้อหาข้อความซ่อนที่อยู่ URL แบบ IP ดิบ (http://198.51.100.42/webscr/login?redirect=https://paypal.com) ไว้ภายใต้ข้อความลิงก์ที่ดูสะอาดตาซึ่งอ่านว่า paypal.com สุดท้าย ข้อความซ้อนทับวลีบีบบังคับกดดันสูง เช่น &quot;ภายใน 24 ชั่วโมง&quot;, &quot;การล็อกอินที่ไม่ได้รับอนุญาต&quot; และ &quot;กรอกรหัสรักษาความปลอดภัยของคุณ&quot; เพื่อบังคับให้คลิกอย่างใจร้อน เมื่อรวมกันแล้ว สัญญาณเหล่านี้ผลักคะแนนความเสี่ยงรวมเข้าสู่โซนสีแดง LIKELY FAKE / PHISHING</p>
+
+        <h3>การทำความเข้าใจ SPF, DKIM, DMARC และการจัดตำแหน่ง Return-Path</h3>
+        <p>การอ่านส่วนหัวอีเมลดิบอาจดูน่ากลัวในตอนแรก แต่สามมาตรฐานด้านการเข้ารหัสและ DNS อธิบายการโจมตีปลอมแปลงเกือบทั้งหมดได้ Sender Policy Framework (SPF) เป็นบันทึก TXT ที่เจ้าของโดเมนเผยแพร่เพื่อระบุที่อยู่ IP ของเซิร์ฟเวอร์อีเมลที่ได้รับอนุญาตให้ส่งอีเมลแทน DomainKeys Identified Mail (DKIM) แนบลายเซ็นการเข้ารหัส (DKIM-Signature พร้อม d= โดเมนผู้ลงนาม) เพื่อยืนยันว่าข้อความในเนื้อหาและส่วนหัวสำคัญไม่ถูกแทรกแซงระหว่างการส่ง Domain-based Message Authentication, Reporting, and Conformance (DMARC) เชื่อมโยงการตรวจสอบทั้งสองเข้าด้วยกันโดยกำหนดให้ SPF หรือ DKIM ต้องสอดคล้องกับโดเมน From ที่มองเห็นได้ซึ่งแสดงให้ผู้รับเห็น และบอกเซิร์ฟเวอร์อีเมลผู้รับว่าควรปฏิเสธ กักกัน หรือเพียงแค่ตรวจสอบความล้มเหลวหรือไม่</p>
+        <p>จดหมายข่าวที่ถูกกฎหมายและแพลตฟอร์มการเรียกเก็บเงินมักใช้โครงสร้างพื้นฐานการส่งของบุคคลที่สาม เช่น SendGrid, Amazon SES หรือ Postmark ซึ่งทำให้ Return-Path ของซองจดหมายที่ซ่อนอยู่แตกต่างจากที่อยู่ From ที่มองเห็นได้ ความไม่ตรงกันเพียงอย่างนั้นเป็นเรื่องปกติเมื่อ DKIM ผ่านด้วยลายเซ็น d= ที่ตรงกับโดเมนแบรนด์ที่มองเห็นได้ และ DMARC ประเมินผลเป็น pass ในทางตรงกันข้าม เมื่อผู้โจมตีปลอมแปลง From: orders@amazon.com โดยไม่มีคีย์ส่วนตัว DKIM ของ Amazon หรือที่อยู่ IP ออกบอนด์ที่ได้รับอนุญาต Authentication-Results จะบันทึก spf=fail และ dmarc=fail ทำให้ Email Header Analyzer ของเราสามารถระบุการปลอมแปลงได้อย่างชัดเจน</p>
+
+        <h3>การตรวจจับการบุกรุกอีเมลทางธุรกิจ การปลอมแปลงชื่อผู้แสดง และกลโกงอีเมลเว็บฟรี</h3>
+        <p>ไม่ใช่ทุกการโจมตีฟิชชิงที่อาศัยบันทึก DNS ที่เสียหาย ในการโจมธุรกิจทางอีเมล (BEC) และการหลอกลวงบัตรของขวัญระดับผู้บริหาร ผู้โจมตีจะลงทะเบียนบัญชี @gmail.com หรือ @outlook.com ที่สะอาดสมบูรณ์ซึ่งผ่านการตรวจสอบ SPF และ DKIM ของ Google หรือ Microsoft ตามธรรมชาติ จากนั้นเปลี่ยนชื่อที่แสดง (Display Name) ที่มองเห็นให้ตรงกับซีอีโอ ผู้อำนวยการฝ่ายทรัพยากรบุคคล หรือผู้ขายเงินเดือนของบริษัทคุณ เนื่องจากแอปอีเมลบนมือถือมักซ่อนที่อยู่อีเมลที่แท้จริงและแสดงเฉพาะชื่อที่เป็นมิตร พนักงานที่รีบร้อนจึงเข้าใจผิดว่าข้อความเป็นคำขอภายใน IsThisEmailFake จับกลยุทธ์นี้ได้ทันทีโดยเปรียบเทียบสัญญาณแบรนด์และผู้บริหารภายในชื่อที่แสดงกับผู้ให้บริการเว็บเมลฟรี และแจ้งเตือนความไม่ตรงกันของ Reply-To ที่คำตอบจะถูกส่งไปยังกล่องรับของผู้โจมตีอย่างเงียบๆ</p>
+        <p>คุณยังสามารถรวมการตรวจสอบนี้กับยูทิลิตีเฉพาะทางของเราเมื่อมีภัยคุกคามเฉพาะเจาะจงที่โดดเด่น หากคุณคัดลอกข้อความต้นฉบับทั้งหมดผ่าน Gmail &quot;Show Original&quot; หรือ Outlook &quot;View Message Source&quot; ให้เปิด Email Header Analyzer ของเราเพื่อสร้างทุกรอบการส่งต่อ Received จากล่างขึ้นบนและตรวจสอบการจัดเรียงส่วนหัว เมื่อข้อความหรืออีเมลมีลิงก์ที่น่าสงสัยเพียงลิงก์เดียว ให้ทดสอบอย่างปลอดภัยภายใน Phishing Link Checker เพื่อเปิดเผย Punycode, การปกปิดข้อมูลผู้ใช้ด้วย @, ตัวย่อ URL และความไม่ตรงกันของแอนคอร์โดยไม่ต้องเข้าชมหน้าปลายทาง ต้องการตรวจสอบว่าโดเมนของผู้ขายบังคับใช้กฎป้องกันการปลอมแปลงจริงหรือไม่ หรือตรวจสอบว่าอีเมลที่อยู่เป็นจริงในระดับโดเมนหรือไม่? เรียกใช้การตรวจสอบ Cloudflare 1.1.1.1 DoH แบบเรียลไทม์ใน Sender Domain SPF &amp; DMARC Lookup, คัดกรองการสมัครใช้งานแบบใช้แล้วทิ้งใน Disposable Email Checker, ตรวจสอบเนื้อหาส่งเสริมการขายใน Spam Score Checker, หรือศึกษาเหยื่อปลอม paypa1, Google TOS, Microsoft 365 MFA และ DHL customs แบบเรียลไทม์ในห้องทดลอง Fake Email Examples ของเรา</p>
+
+        <h3>สิ่งที่ควรทำหลังจากยืนยันว่าอีเมลเป็นของปลอมหรือการหลอกลวง</h3>
+        <p>เมื่อเครื่องมือตรวจสอบอีเมลฟิชชิงของเรายืนยันการปลอมแปลง การหลอกลวงด้วยอักขระคล้ายกัน หรือการโจรกรรมข้อมูลเข้าสู่ระบบ ให้หลีกเลี่ยงการตอบกลับผู้ส่งหรือคลิกปุ่มยกเลิกการสมัคร ซึ่งเป็นเพียงการยืนยันว่ากล่องจดหมายของคุณถูกตรวจสอบอย่างต่อเนื่อง ให้ทำเครื่องหมายข้อความว่าเป็นฟิชชิงภายใน Gmail, Outlook หรือ Apple Mail เพื่อให้ตัวกรองของผู้ให้บริการบล็อกโครงสร้างพื้นฐานต้นทางสำหรับผู้รับรายอื่น หากคุณคลิกลิงก์ที่น่าสงสัยแล้วหรือพิมพ์รหัสผ่าน ให้เปลี่ยนรหัสผ่านบัญชีนั้นทันทีจากแท็บเบราว์เซอร์ที่สะอาดแยกต่างหาก เพิกถอนเซสชันที่ใช้งานอยู่ เปิดใช้งานการตรวจสอบสิทธิ์หลายปัจจัยแบบฮาร์ดแวร์หรือแอปผู้ตรวจสอบ และแจ้งธนาคารของคุณหากมีการป้อนรายละเอียดการชำระเงิน สุดท้าย ให้เก็บรายงานนิติวิทยาศาสตร์ที่คัดลอกได้ไว้ และส่งรายงานอย่างเป็นทางการไปยังแผนกรับเรื่องร้องทุกข์ของบริษัทที่ถูกปลอมแปลง คณะกรรมการการค้าแห่งสหรัฐอเมริกาที่ ReportFraud.ftc.gov หรือหน่วยงานอาชญากรรมไซเบอร์ในท้องถิ่นของคุณ</p>
+        <p>แอปอีเมลบนมือถือควรระมัดระวังเป็นพิเศษ เพราะหน้าจอที่แคบมักย่อหัวข้อผู้ส่งทั้งหมดเหลือเพียงชื่อที่แสดง (Display Name) อย่างเดียว ก่อนเชื่อถือการแจ้งเตือนการชำระเงินที่ไม่คาดคิด พัสดุถูกระงับการจัดส่ง หรือแจ้งเตือนด้านภาษีบน iOS หรือ Android ให้แตะที่ชื่อผู้ส่งเพื่อเปิดเผยที่อยู่อีเมลเต็ม ตรวจสอบโดเมนหลังเครื่องหมาย @ ว่ามีการสลับตัวเลขเล็กน้อยหรือมีนามสกุลที่ไม่คุ้นเคย เช่น .xyz และ .top หรือไม่ และตรวจสอบข้อความอ้างอิงใดๆ โดยการเข้าไปยังเว็บไซต์ทางการหรือแอปธนาคารด้วยตนเองในแท็บเบราว์เซอร์แยกต่างหาก</p>
+      </article>
+
+      <section class="content-card">
+        <h2>ความสามารถด้านนิติวิทยาศาสตร์ที่สำคัญ</h2>
+        <div class="grid-2">
+          <div><h3>ความเป็นส่วนตัวของเบราว์เซอร์แบบไม่ต้องอัปโหลด</h3><p>แยกวิเคราะห์ส่วนหัว ข้อความเนื้อหา และลิงก์ภายใน JavaScript บนเครื่องเท่านั้น โดยไม่มีการจัดเก็บหรือส่งต่อไปยังเซิร์ฟเวอร์</p></div>
+          <div><h3>การตรวจจับ Punycode และ Homograph</h3><p>ตรวจจับการปลอมแปลงระหว่างประเทศแบบ xn, ตัวอักษรไซริลลิกที่คล้ายกัน และการแทนที่ด้วยตัวเลข เช่น paypa1 หรือ rnicrosoft</p></div>
+          <div><h3>การตรวจสอบ DNS แบบเรียลไทม์ผ่าน 1.1.1.1 DoH</h3><p>สอบถามนโยบาย MX, SPF และ DMARC ของโดเมนผู้ส่งใดๆ แบบเรียลไทม์ภายในครึ่งวินาที</p></div>
+          <div><h3>หลักฐานการคัดแยกที่คัดลอกได้</h3><p>สร้างรายงานที่มีโครงสร้างชัดเจนพร้อมแชร์กับทีมรักษาความปลอดภัยด้านไอที ธนาคาร หรือแผนกรายงานการฉ้อโกง</p></div>
+        </div>
+      </section>
+
+      <section class="content-card">
+        <h2>วิธีตรวจสอบว่าอีเมลปลอมหรือจริงในสามขั้นตอน</h2>
+        <ol>
+          <li>วางชื่อผู้แสดงของผู้ส่ง อีเมล From, Reply-To หัวเรื่อง และข้อความเนื้อหาลงใน Quick Check หรือเปลี่ยนไปใช้ Raw Header / .eml Paste สำหรับส่วนหัวต้นฉบับของ Gmail หรือ Outlook แบบเต็ม</li>
+          <li>คลิก Analyze Email เพื่อตรวจสอบความสอดคล้องของตัวตน Homograph แบบ Punycode Authentication-Results บันทึก DNS SPF/DMARC แบบเรียลไทม์จาก 1.1.1.1 และปลายทางลิงก์ที่แยกออกมาพร้อมกัน</li>
+          <li>ตรวจสอบคะแนนความเสี่ยง 0 ถึง 100 และธงแดงรายการ แล้วคัดลอกรายงานนิติวิทยาศาสตร์เพื่อส่งต่อให้แผนกไอที หรือรายงานการโจมตีฟิชชิงที่ยืนยันแล้ว โดยไม่คลิกลิงก์น่าสงสัยเด็ดขาด</li>
+        </ol>
+      </section>
+
+      <section class="content-card">
+        <h2>เหตุใดนักวิเคราะห์ด้านความปลอดภัยและผู้ใช้ทั่วไปจึงเลือก IsThisEmailFake</h2>
+        <ul>
+          <li>ไม่มีการอัปโหลดไฟล์ .eml ไม่มีขีดจำกัดการตรวจสอบ 5 ครั้งต่อวัน และไม่มีอุปสรรค Turnstile เมื่อตรวจสอบข้อความเร่งด่วน</li>
+          <li>รวมการตรวจสอบ DNS/หัวข้อทางเทคนิคเข้ากับคำอธิบายที่เข้าใจง่ายเกี่ยวกับการปลอมชื่อผู้แสดง ความไม่ตรงกันของจุดยึด และการหลอกลวงทางสังคม</li>
+          <li>พัฒนาโดย Akshay Pimple เป็นเครื่องมือด้านความปลอดภัยที่รวดเร็ว เข้าถึงได้ง่าย รองรับ 72 ภาษา ออกแบบสำหรับการคัดกรองบนเดสก์ท็อปและการตรวจสอบเว็บเมลบนมือถือ</li>
+        </ul>
+        <div class="trust-strip">
+          <div class="trust-item">เขียนและดูแลโดย Akshay Pimple, นักพัฒนาระบบและเครื่องมือด้านความปลอดภัย</div>
+          <div class="trust-item">ตรวจสอบและอัปเดตล่าสุด: 11 ธันวาคม 2569</div>
+          <div class="trust-item">การวิเคราะห์ RFC 822 + DoH 1.1.1.1 บนฝั่งไคลเอ็นต์อย่างโปร่งใส โดยไม่มีการบันทึกอีเมล</div>
+        </div>
+      </section>
+
+      <article id="faq" class="faq-card">
+        <h2>คำถามที่พบบ่อยเกี่ยวกับอีเมลปลอมและการตรวจสอบฟิชชิง</h2>
+        <div class="faq-item"><h3>ฉันจะบอกได้อย่างไรว่าอีเมลเป็นอีเมลปลอมหรือถูกต้องตามกฎหมาย</h3><p>ตรวจสอบรายละเอียดห้าประการก่อนคลิกสิ่งใด: ยืนยันว่าชื่อโดเมนจริงในส่วน From หลังเครื่องหมาย @ ตรงกับเว็บไซต์ทางการของบริษัท ไม่ใช่ชื่อที่คล้ายกันเช่น paypa1.com หรืออีเมล @gmail.com ตรวจสอบว่า Reply-T ส่งไปที่อื่นหรือไม่ วางลิงก์หรือนำลิงก์ไปวางในเครื่องมือตรวจสอบลิงก์เพื่อยืนยันโฮสต์ปลายทางจริง มองหาผลการตรวจสอบ SPF/DKIM/DMARC ในส่วนหัวดิบ และถือว่าขู่ว่าจะล็อกบัญชีภายใน 24 ชั่วโมงหรือขอ OTP เป็นสัญญาณอันตรายสำคัญ</p></div>
+        <div class="faq-item"><h3>คุณจะถูกหลอกลวงได้เพียงแค่เปิดอีเมลหรือไม่?</h3><p>การเปิดอีเมลธรรมดาใน Gmail, Outlook หรือ Apple Mail สมัยใหม่โดยทั่วไปจะไม่ทำให้อุปกรณ์ของคุณติดเชื้อเพียงแค่เปิดดู การหลอกลวงจะสำเร็จเมื่อคุณคลิกลิงก์ปลอมเพื่อกรอกรหัสผ่านหรือหมายเลขบัตร เปิดไฟล์แนบที่เป็นอันตราย เช่น เอกสาร .html หรือเอกสารที่มีมาโคร โหลดพิกเซลติดตามระยะไกลที่ยืนยันว่าอีเมลของคุณใช้งานอยู่ หรือโทรหาเบอร์โทรศัพท์ฟรีปลอมที่ระบุไว้ภายในข้อความ</p></div>
+        <div class="faq-item"><h3>ฉันจะบอกได้อย่างไรว่าอีเมลจาก PayPal หรือ Google เป็นของจริง?</h3><p>อีเมล PayPal ที่แท้จริงมาจาก @paypal.com (หรือโดเมนย่อยภูมิภาคที่ยืนยันแล้ว) เท่านั้น และจะไม่ขอให้คุณยืนยันรหัสผ่านหรือบัตรเครดิตผ่านลิงก์ภายนอก ในขณะที่การแจ้งเตือนด้านความปลอดภัยของ Google ที่แท้จริงมาจาก @google.com หรือ @accounts.google.com แทนที่จะเป็นโดเมน .xyz หรือพอร์ทัลการแจ้งเตือนข้อกำหนดการใช้งานปลอม วางข้อความหรือส่วนหัวลงในคอนโซลของเราเพื่อตรวจสอบการสะกดโดเมน การจัดเรียง DKIM และปลายทางลิงก์โดยอัตโนมัติ</p></div>
+        <div class="faq-item"><h3>หัวข้ออีเมลสามารถปลอมแปลงได้หรือไม่ และอีเมลที่ปลอมแปลงหมายความว่าฉันถูกแฮกหรือไม่?</h3><p>ใช่ หัวข้อ From แบบแสดงผลพื้นฐานและฟิลด์ซองจดหมายที่ไม่ผ่านการตรวจสอบสิทธิ์สามารถปลอมแปลงได้หากโดเมนไม่มีการบังคับใช้ SPF และ DMARC p=reject อย่างเคร่งครัด แต่การได้รับอีเมลปลอมไม่ได้หมายความว่ากล่องจดหมายของคุณถูกแฮ็ก ผู้โจมตีเพียงปลอมแปลงป้ายกำกับผู้ส่งเพื่อแอบอ้างเป็นแบรนด์หรือแม้แต่ที่อยู่อีเมลของคุณเอง การตรวจสอบจุดต่อส่ง Received และ Authentication-Results จะแสดงที่อยู่ IP ของเซิร์ฟเวอร์ต้นทางที่แท้จริง</p></div>
+        <div class="faq-item"><h3>ฉันจะตรวจสอบบันทึก SPF, DKIM และ DMARC ของโดเมนผู้ส่งได้อย่างไร?</h3><p>ใส่โดเมนหรือที่อยู่อีเมลใดๆ ลงใน Sender Domain SPF &amp; DMARC Lookup หรือเครื่องมือวิเคราะห์หลักของเรา เครื่องมือจะรันคำขอ DNS-over-HTTPS แบบเรียลไทม์กับ Cloudflare 1.1.1.1 เพื่อตรวจสอบเซิร์ฟเวอร์อีเมล MX ที่เผยแพร่ สตริงการให้สิทธิ์ v=spf1 นโยบาย _dmarc (p=reject, quarantine, หรือ none) และบันทึกตัวเลือก DKIM ที่พบบ่อยภายในไม่กี่วินาที</p></div>
+        <div class="faq-item"><h3>ที่อยู่อีเมลแบบใช้แล้วทิ้งหรือเบิร์นเนอร์คืออะไร และสามารถติดตามได้หรือไม่?</h3><p>อีเมลแบบใช้แล้วทิ้งหรือเบิร์นเนอร์คือกล่องจดหมายชั่วคราวอายุสั้นที่สร้างบนโดเมนเช่น mailinator.com, guerrillamail.com หรือ 10minutemail.com เพื่อรับการสมัครใช้งานครั้งเดียวโดยไม่เปิดเผยที่อยู่อีเมลจริง ตัวตรวจสอบอีเมลแบบใช้แล้วทิ้งของเราจะตรวจจับโดเมนเบิร์นเนอร์และรีเลย์ส่วนบุคคล 300+ แห่งได้ทันที แม้ว่าผู้ให้บริการชั่วคราวส่วนใหญ่จะลบข้อความโดยอัตโนมัติและไม่สามารถติดตามย้อนกลับไปยังบุคคลได้อย่างน่าเชื่อถือหากไม่มีบันทึกจากผู้ให้บริการหรือหน่วยงานบังคับใช้กฎหมาย</p></div>
+        <div class="faq-item"><h3>IsThisEmailFake ปกป้องความเป็นส่วนตัวของฉันเมื่อเทียบกับ MxToolbox หรือ Mail-Tester อย่างไร?</h3><p>เครื่องมือฝั่งเซิร์ฟเวอร์จำเป็นต้องอัปโหลดส่วนหัวอีเมลดิบหรือส่งต่อข้อความที่น่าสงสัยไปยังกล่องจดหมายภายนอก ซึ่งเปิดเผยข้อมูล PII ด้านการเงิน ส่วนตัว หรือองค์กรที่ละเอียดอ่อน และเปลี่ยนเส้นทาง SPF/Return-Path เดิม IsThisEmailFake วิเคราะห์ส่วนหัว ข้อความเนื้อหา และไฮเปอร์ลิงก์อย่างเคร่งครัดภายในแท็บเบราว์เซอร์ของคุณ โดยส่งเฉพาะการค้นหา DNS ระดับโดเมนไปยัง 1.1.1.1</p></div>
+        <div class="faq-item"><h3>ฉันจะรายงานที่อยู่อีเมลหลอกลวงหรือฟิชชิงได้อย่างไร?</h3><p>อย่าตอบกลับผู้ส่งหรือคลิกลิงก์ยกเลิกการสมัครในอีเมลที่สงสัยว่าเป็นฟิชชิง ก่อนอื่นให้ใช้ Report Phishing หรือ Report Spam ใน Gmail หรือ Outlook ส่งต่อข้อความต้นฉบับเป็นไฟล์แนบไปยังฝ่ายรับเรื่องการละเมิดของบริษัทที่ถูกปลอมแปลง (เช่น phishing@paypal.com) และแจ้งความฉ้อโกงอย่างเป็นทางการกับคณะกรรมการการค้าแห่งสหรัฐอเมริกาที่ ReportFraud.ftc.gov, ศูนย์ความมั่นคงไซเบอร์แห่งสหราชอาณาจักรที่ report@phishing.gov.uk หรือพอร์ทัลอาชญากรรมไซเบอร์แห่งชาติของคุณ</p></div>
+      </article>
+  </main>
+  <footer class="footer">
+    <div class="footer-inner">
+      <div class="footer-links">
+        <a href="/">Home</a>
+        <a href="/tools/">All Tools</a>
+        <a href="/about/">About Us</a>
+        <a href="/contact/">Contact Us</a>
+        <a href="/privacy-policy/">Privacy Policy</a>
+        <a href="/disclaimer/">Disclaimer</a>
+        <a href="/terms/">Terms &amp; Conditions</a>
+      </div>
+      <div>&copy; 2026 IsThisEmailFake. Developed by <a href="https://akshaypimple8805.github.io/" target="_blank" rel="noopener">Akshay Pimple</a>. Support: <a href="mailto:marathijosh143@gmail.com">marathijosh143@gmail.com</a>.</div>
+    </div>
+  </footer>
+  <script src="/assets/js/i18n-ui.js" defer></script>
+  <script src="/assets/js/email-engine.js" defer></script>
+  <script src="/assets/js/email-modes.js" defer></script>
+</body>
+</html>

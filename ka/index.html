@@ -1,0 +1,431 @@
+<!doctype html>
+<html lang="ka" dir="ltr" data-theme="day">
+<head>
+  <meta charset="utf-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <meta name="google-site-verification" content="oMStCj0zk7dWoqtt4HiTJuTRxqi1zZ3og45bGlebfhA">
+  <title>ეს ელ-ფოსტა ნაკლია? სანამი, სკამი და ჰედერის სანამი შემოწმებელი</title>
+  <meta name="description" content="შეამოწმეთ სანამ, რომ ელ-ფოსტა ნაკლია, სპოიფთია თუ ფಿಶინგი, თქვენს ბრაუზერში სანამ. გადამწვედლის ჰედერების, SPF/DMARC-ის, პუნიკოდის მსგავსი სახელების და რისკული ბმულების შემოწმება ნულ სერვერზე ატვირთვის გარეშე.">
+  <link rel="canonical" href="https://isthisemailfake.maharashtraboardsolutions.net/ka/">
+  <link rel="alternate" hreflang="x-default" href="https://isthisemailfake.maharashtraboardsolutions.net/">
+  <link rel="alternate" hreflang="en" href="https://isthisemailfake.maharashtraboardsolutions.net/">
+  <link rel="alternate" hreflang="es" href="https://isthisemailfake.maharashtraboardsolutions.net/es/">
+  <link rel="alternate" hreflang="pt" href="https://isthisemailfake.maharashtraboardsolutions.net/pt/">
+  <link rel="alternate" hreflang="fr" href="https://isthisemailfake.maharashtraboardsolutions.net/fr/">
+  <link rel="alternate" hreflang="de" href="https://isthisemailfake.maharashtraboardsolutions.net/de/">
+  <link rel="alternate" hreflang="it" href="https://isthisemailfake.maharashtraboardsolutions.net/it/">
+  <link rel="alternate" hreflang="nl" href="https://isthisemailfake.maharashtraboardsolutions.net/nl/">
+  <link rel="alternate" hreflang="pl" href="https://isthisemailfake.maharashtraboardsolutions.net/pl/">
+  <link rel="alternate" hreflang="ro" href="https://isthisemailfake.maharashtraboardsolutions.net/ro/">
+  <link rel="alternate" hreflang="cs" href="https://isthisemailfake.maharashtraboardsolutions.net/cs/">
+  <link rel="alternate" hreflang="hu" href="https://isthisemailfake.maharashtraboardsolutions.net/hu/">
+  <link rel="alternate" hreflang="el" href="https://isthisemailfake.maharashtraboardsolutions.net/el/">
+  <link rel="alternate" hreflang="sv" href="https://isthisemailfake.maharashtraboardsolutions.net/sv/">
+  <link rel="alternate" hreflang="da" href="https://isthisemailfake.maharashtraboardsolutions.net/da/">
+  <link rel="alternate" hreflang="fi" href="https://isthisemailfake.maharashtraboardsolutions.net/fi/">
+  <link rel="alternate" hreflang="no" href="https://isthisemailfake.maharashtraboardsolutions.net/no/">
+  <link rel="alternate" hreflang="sk" href="https://isthisemailfake.maharashtraboardsolutions.net/sk/">
+  <link rel="alternate" hreflang="bg" href="https://isthisemailfake.maharashtraboardsolutions.net/bg/">
+  <link rel="alternate" hreflang="hr" href="https://isthisemailfake.maharashtraboardsolutions.net/hr/">
+  <link rel="alternate" hreflang="sr" href="https://isthisemailfake.maharashtraboardsolutions.net/sr/">
+  <link rel="alternate" hreflang="uk" href="https://isthisemailfake.maharashtraboardsolutions.net/uk/">
+  <link rel="alternate" hreflang="ru" href="https://isthisemailfake.maharashtraboardsolutions.net/ru/">
+  <link rel="alternate" hreflang="zh" href="https://isthisemailfake.maharashtraboardsolutions.net/zh/">
+  <link rel="alternate" hreflang="ja" href="https://isthisemailfake.maharashtraboardsolutions.net/ja/">
+  <link rel="alternate" hreflang="ko" href="https://isthisemailfake.maharashtraboardsolutions.net/ko/">
+  <link rel="alternate" hreflang="vi" href="https://isthisemailfake.maharashtraboardsolutions.net/vi/">
+  <link rel="alternate" hreflang="th" href="https://isthisemailfake.maharashtraboardsolutions.net/th/">
+  <link rel="alternate" hreflang="id" href="https://isthisemailfake.maharashtraboardsolutions.net/id/">
+  <link rel="alternate" hreflang="ms" href="https://isthisemailfake.maharashtraboardsolutions.net/ms/">
+  <link rel="alternate" hreflang="tl" href="https://isthisemailfake.maharashtraboardsolutions.net/tl/">
+  <link rel="alternate" hreflang="ar" href="https://isthisemailfake.maharashtraboardsolutions.net/ar/">
+  <link rel="alternate" hreflang="fa" href="https://isthisemailfake.maharashtraboardsolutions.net/fa/">
+  <link rel="alternate" hreflang="tr" href="https://isthisemailfake.maharashtraboardsolutions.net/tr/">
+  <link rel="alternate" hreflang="he" href="https://isthisemailfake.maharashtraboardsolutions.net/he/">
+  <link rel="alternate" hreflang="ku" href="https://isthisemailfake.maharashtraboardsolutions.net/ku/">
+  <link rel="alternate" hreflang="sw" href="https://isthisemailfake.maharashtraboardsolutions.net/sw/">
+  <link rel="alternate" hreflang="af" href="https://isthisemailfake.maharashtraboardsolutions.net/af/">
+  <link rel="alternate" hreflang="am" href="https://isthisemailfake.maharashtraboardsolutions.net/am/">
+  <link rel="alternate" hreflang="az" href="https://isthisemailfake.maharashtraboardsolutions.net/az/">
+  <link rel="alternate" hreflang="sl" href="https://isthisemailfake.maharashtraboardsolutions.net/sl/">
+  <link rel="alternate" hreflang="lt" href="https://isthisemailfake.maharashtraboardsolutions.net/lt/">
+  <link rel="alternate" hreflang="lv" href="https://isthisemailfake.maharashtraboardsolutions.net/lv/">
+  <link rel="alternate" hreflang="et" href="https://isthisemailfake.maharashtraboardsolutions.net/et/">
+  <link rel="alternate" hreflang="ur" href="https://isthisemailfake.maharashtraboardsolutions.net/ur/">
+  <link rel="alternate" hreflang="bn" href="https://isthisemailfake.maharashtraboardsolutions.net/bn/">
+  <link rel="alternate" hreflang="my" href="https://isthisemailfake.maharashtraboardsolutions.net/my/">
+  <link rel="alternate" hreflang="km" href="https://isthisemailfake.maharashtraboardsolutions.net/km/">
+  <link rel="alternate" hreflang="lo" href="https://isthisemailfake.maharashtraboardsolutions.net/lo/">
+  <link rel="alternate" hreflang="kk" href="https://isthisemailfake.maharashtraboardsolutions.net/kk/">
+  <link rel="alternate" hreflang="uz" href="https://isthisemailfake.maharashtraboardsolutions.net/uz/">
+  <link rel="alternate" hreflang="ps" href="https://isthisemailfake.maharashtraboardsolutions.net/ps/">
+  <link rel="alternate" hreflang="si" href="https://isthisemailfake.maharashtraboardsolutions.net/si/">
+  <link rel="alternate" hreflang="zu" href="https://isthisemailfake.maharashtraboardsolutions.net/zu/">
+  <link rel="alternate" hreflang="yo" href="https://isthisemailfake.maharashtraboardsolutions.net/yo/">
+  <link rel="alternate" hreflang="ha" href="https://isthisemailfake.maharashtraboardsolutions.net/ha/">
+  <link rel="alternate" hreflang="ig" href="https://isthisemailfake.maharashtraboardsolutions.net/ig/">
+  <link rel="alternate" hreflang="so" href="https://isthisemailfake.maharashtraboardsolutions.net/so/">
+  <link rel="alternate" hreflang="is" href="https://isthisemailfake.maharashtraboardsolutions.net/is/">
+  <link rel="alternate" hreflang="ca" href="https://isthisemailfake.maharashtraboardsolutions.net/ca/">
+  <link rel="alternate" hreflang="eu" href="https://isthisemailfake.maharashtraboardsolutions.net/eu/">
+  <link rel="alternate" hreflang="gl" href="https://isthisemailfake.maharashtraboardsolutions.net/gl/">
+  <link rel="alternate" hreflang="cy" href="https://isthisemailfake.maharashtraboardsolutions.net/cy/">
+  <link rel="alternate" hreflang="ga" href="https://isthisemailfake.maharashtraboardsolutions.net/ga/">
+  <link rel="alternate" hreflang="ka" href="https://isthisemailfake.maharashtraboardsolutions.net/ka/">
+  <link rel="alternate" hreflang="hy" href="https://isthisemailfake.maharashtraboardsolutions.net/hy/">
+  <link rel="alternate" hreflang="mn" href="https://isthisemailfake.maharashtraboardsolutions.net/mn/">
+  <link rel="alternate" hreflang="bs" href="https://isthisemailfake.maharashtraboardsolutions.net/bs/">
+  <link rel="alternate" hreflang="mk" href="https://isthisemailfake.maharashtraboardsolutions.net/mk/">
+  <link rel="alternate" hreflang="sq" href="https://isthisemailfake.maharashtraboardsolutions.net/sq/">
+  <link rel="alternate" hreflang="be" href="https://isthisemailfake.maharashtraboardsolutions.net/be/">
+  <link rel="alternate" hreflang="xh" href="https://isthisemailfake.maharashtraboardsolutions.net/xh/">
+  <link rel="alternate" hreflang="rw" href="https://isthisemailfake.maharashtraboardsolutions.net/rw/">
+  <meta property="og:type" content="website">
+  <meta property="og:title" content="ეს ელ-ფოსტა ნაკლია? სანამი, სკამი და ჰედერის სანამი შემოწმებელი">
+  <meta property="og:description" content="შეამოწმეთ სანამ, რომ ელ-ფოსტა ნაკლია, სპოიფთია თუ ფಿಶინგი, თქვენს ბრაუზერში სანამ. გადამწვედლის ჰედერების, SPF/DMARC-ის, პუნიკოდის მსგავსი სახელების და რისკული ბმულების შემოწმება ნულ სერვერზე ატვირთვის გარეშე.">
+  <meta property="og:url" content="https://isthisemailfake.maharashtraboardsolutions.net/ka/">
+  <meta property="og:image" content="https://isthisemailfake.maharashtraboardsolutions.net/assets/og-image.png">
+  <meta name="twitter:card" content="summary_large_image">
+  <link rel="icon" type="image/svg+xml" href="/assets/favicon.svg">
+  <link rel="manifest" href="/manifest.webmanifest">
+  <meta name="theme-color" content="#312e81">
+  <link rel="stylesheet" href="/assets/css/styles.css">
+  <script>window.EMAIL_UI = {"themeLight": "დაბლა režimi", "themeDark": "გადაერთე მუქ რეჟიმზე", "copied": "კოპირებული!", "readyTitle": "ჩასვიეთ ელფოსტა, სათაური ან აირჩიეთ წინასწარ დაყენებული ვარიანტი", "readyDetail": "სრულად თქვენს ბრაუზერში მუშაობს. ნულოვი ატვირთვა რაც სერვერზე.", "verdictLegit": "შესაძლოა ნამდვილია", "detailLegit": "გამგზავრის დომენი, DNS მდგომარეობა, ბმულები და შეტყოვინის ფორმულირება აჩვენებს ფიშინგის მოკლე რისკს.", "verdictFake": "შეიძლება სალამანურო / ფಿಶინგი", "detailFake": "აღმოჩენილია რამდენიმე მაღალი სერიოზულობის დონის სპუფინგი, ჰომოგრაფი, ბმულის შეუსაბამობა ან ავთენტიფიკაციის წარუმატებლობა.", "verdictSuspicious": "საეჭვო / სიფრთხილით", "detailSuspicious": "სიფრთხილით გამოიყენეთ: დაჭირთეთ მიმღებას გამომგზავნის შესაბამისად, დაკარგული DNS პოლიტიკებისა თუ დაუყოვნებლობის მინიშნებების შესახებ, სანამ დააჭირებთ."};</script>
+  <script type="application/ld+json">{"@context": "https://schema.org", "@graph": [{"@type": "WebSite", "@id": "https://isthisemailfake.maharashtraboardsolutions.net/#website", "name": "IsThisEmailFake", "url": "https://isthisemailfake.maharashtraboardsolutions.net/", "inLanguage": "ka"}, {"@type": "ImageObject", "@id": "https://isthisemailfake.maharashtraboardsolutions.net/#ogimage", "url": "https://isthisemailfake.maharashtraboardsolutions.net/assets/og-image.png", "width": 1200, "height": 630}, {"@type": "WebPage", "@id": "https://isthisemailfake.maharashtraboardsolutions.net/ka/#webpage", "url": "https://isthisemailfake.maharashtraboardsolutions.net/ka/", "name": "ეს ელ-ფოსტა ნაკლია? სანამი, სკამი და ჰედერის სანამი შემოწმებელი", "inLanguage": "ka", "isPartOf": {"@id": "https://isthisemailfake.maharashtraboardsolutions.net/#website"}, "primaryImageOfPage": {"@id": "https://isthisemailfake.maharashtraboardsolutions.net/#ogimage"}, "datePublished": "2026-12-11", "dateModified": "2026-12-11", "description": "შეამოწმეთ სანამ, რომ ელ-ფოსტა ნაკლია, სპოიფთია თუ ფಿಶინგი, თქვენს ბრაუზერში სანამ. გადამწვედლის ჰედერების, SPF/DMARC-ის, პუნიკოდის მსგავსი სახელების და რისკული ბმულების შემოწმება ნულ სერვერზე ატვირთვის გარეშე."}, {"@type": "BreadcrumbList", "@id": "https://isthisemailfake.maharashtraboardsolutions.net/ka/#breadcrumb", "itemListElement": [{"@type": "ListItem", "position": 1, "name": "მთავარი", "item": "https://isthisemailfake.maharashtraboardsolutions.net/ka/"}]}, {"@type": "WebApplication", "@id": "https://isthisemailfake.maharashtraboardsolutions.net/ka/#app", "name": "ეს ელ-ფოსტა ნაკლია? კლაიენტ-საიდის სანამი და სკამის ანალიზატორი", "url": "https://isthisemailfake.maharashtraboardsolutions.net/ka/", "inLanguage": "ka", "applicationCategory": "SecurityApplication", "operatingSystem": "All", "featureList": ["100% client-side fake email and phishing analyzer", "RFC 822 header, SPF, DKIM, and DMARC parser", "Punycode (xn--) and Cyrillic homograph spoofing detector", "Live Cloudflare 1.1.1.1 DoH sender domain DNS check"], "offers": {"@type": "Offer", "price": "0", "priceCurrency": "USD"}, "description": "შეამოწმეთ სანამ, რომ ელ-ფოსტა ნაკლია, სპოიფთია თუ ფಿಶინგი, თქვენს ბრაუზერში სანამ. გადამწვედლის ჰედერების, SPF/DMARC-ის, პუნიკოდის მსგავსი სახელების და რისკული ბმულების შემოწმება ნულ სერვერზე ატვირთვის გარეშე."}, {"@type": "HowTo", "@id": "https://isthisemailfake.maharashtraboardsolutions.net/ka/#howto", "name": "როგი შეამოწმეთ, რომ ელ-ფოსტა ნაკლია თუ ნამდვილია, სამ ეტაპში", "step": [{"@type": "HowToStep", "position": 1, "name": "1", "text": "გაგზავნილის სახელი, From ელ-ფოსტა, Reply-To, თემა და სხეულის ტექსტი ჩასვით Quick Check-ში ან გადადით Raw Header / .eml Paste-ზე სრული Gmail ან Outlook სათაურებისთვის."}, {"@type": "HowToStep", "position": 2, "name": "2", "text": "კლიკეთით Analyze Email, რომ შეამოწმეთ იდენტიტეტის სინქრონიზაცია, პუნიკოდის ჰომოგრაფები, Authentication-Results, ლაივ 1.1.1.1 SPF/DMARC DNS რეკორდები და ამოწმებული ბმულების მისამართები ერთდროულად."}, {"@type": "HowToStep", "position": 3, "name": "3", "text": "შეამოწმეთ 0-დან 100-მდე რისკის სკორი და ელემენტური წითელი ფლაგები, შემდეგ კოპირეთ forenული ანგარიში IT-ის ესკალაციისთვის ან დაუკვეთით ფಿಶინგს შეუძლieli ბმულებზე კლიკების გარეშე."}]}, {"@type": "FAQPage", "@id": "https://isthisemailfake.maharashtraboardsolutions.net/ka/#faq", "mainEntity": [{"@type": "Question", "name": "როგორ მოვ distingვი ფალს ან ლეგიტიმ ელ-ფოსტს?", "acceptedAnswer": {"@type": "Answer", "text": "ნაკლებობით ხუთი დეტალი შეამოწმეთ ნებისმიერ ბმულზე დაჭერამდე: დაადასტურეთ, რომ @ სიმბოლოს შემდეგ მოთხოვლილი დომენი ემსურს ოფიციალურ კომპანიის ვებსაიტს და არა მსგავს სახელის დომენს, როგორიცაა paypa1.com, ან @gmail.com მისამართს; შეამოწმეთ, ხომ Reply-To სხვა მისამართს არ მიუთითებს; გადაიტანეთ კურსორი ბმულები ლინკის შემოწმებელზე ან მიაწვედით მათ მასზე, რათა დაადასტურეთ რეალური დანიშნულობის ჰოსტი; ნედასურების სათაურებში მოძებნეთ SPF/DKIM/DMARC-ის დადასტურება; და 24-საათიანი ბლოკირების მუქამთა ან OTP-ის მოთხოვნა მნიშვნელოვან საეჭდო ნიშნებად ჩათვალეთ."}}, {"@type": "Question", "name": "შეგიძლიათ თუ არა დაბეჭდული გავიდეთ მხოლოდ ელ-ფოსტის გახსნით?", "acceptedAnswer": {"@type": "Answer", "text": "მოდერნურ Gmail-, Outlook- ან Apple Mail-ში ჩვეულებრივი ელ ფოსტის ჩამოყალიბება საკუთარ თავად თქვენს მოწყობილობის ინფექციას არ გამოიწვევს. ყალბი წარმატებით, როცა თქვენ უშვებთ ყალბ ბმულს პაროლისა და ბარათის ნომრების შესაყვანედ, ხოლო ან გახსნით მავნოვან დანართებს, როგორიცაა .html ან მაკროდოკუმენტები, ტვირთავთ რემოტ სამეთვალყურეო პიქსელებს, რომლებიც ადასტურებს თქვენს აქტიურ მისამართს, ან ურეკავთ ყალბ უფასო დასაფრანტო ნომერს, რომელიც ჩასმულია შეტყობინებაში."}}, {"@type": "Question", "name": "როგორ მივარცნი, რომ PayPal ან Google-დან მიღებული ელ-ფოსტა ნამდვილია?", "acceptedAnswer": {"@type": "Answer", "text": "ავთენტური PayPal-ის ელოფოსტები მოდის მხოლოდ @paypal.com-იდან (ან დადასტურებული რეგიონალური ქვედომეტებიდან) და არასოდეს ითხოვენ პაროლის ან საკრედიტო ბარათის დადასტურებას გარეგნო ბმულით, ხოლო ნამდვილი Google-ის უსაფრთხოების შეტყობინებები წყაროს @google.com-ი ან @accounts.google.com-ი, და არა .xyz დომენები ან ყალბი მომსახურების პირობების დარღვევის პორტალები. შეიყვანეთ შეტყობინება ან ჰედერები ჩვენი კონსოლში დომენის სწორების, DKIM-ის სინქრონიზაციის და ბმულების მისამართების ავტომატური შემოწმებისთვის."}}, {"@type": "Question", "name": "შეგიძლიათ თუ არა ელ-ფოსტის ჰედერების სპოიფინგი, და ნიშნავს თუ არა სპოიფიცირებული ელ-ფოსტა იმას, რომ ჩემი აკაური გავიცე?", "acceptedAnswer": {"@type": "Answer", "text": "დიახ, ძირითადი From დისპლეი ჰედერები და ურთიერთადამოწმებული ენველოპის ველები შეიძლება ფალსificatie-დან გავიდეს, თუ დომენს არ აქვს კატეგორიული SPF და DMARC p=reject შეწევა, თუმცა ფალსificatie-დან გავიდა ელ-ფოსტის მიღება არ ნიშნავს, რომ თქვენი ინბოქსი ჰაკი-edა. დამსახურებლები მხოლოდ გაგზავნილის ლეიბლს ფალსificatie-დან გავიდეს, რათა დაამსახურებენ ბრენდს ან თქვენს საკუთარ მისამართს; Received რელეის ჰოპებისა და Authentication-Results შემოწმება აჩვენებს ნამდვილ წყაროს სერვერის IP-ს."}}, {"@type": "Question", "name": "როგორ შემოწმებ გაგზავნი დომენის SPF, DKIM და DMARC რეკორდებს?", "acceptedAnswer": {"@type": "Answer", "text": "შეიყვანეთ ნებისმიერი დომენი ან ელ-ფოსტის მისამართი ჩვენს Sender Domain SPF & DMARC Lookup ან ძირითადი ანალიზატორში. ინსტრუმენტი ცოცადად DNS-over-HTTPS მოთხოვნებს გაუშვებს Cloudflare 1.1.1.1-ზე, რათა გავარკვიოს გამოქვეყნებული MX ფოსტის სერვერები, v=spf1 ავტორიზაციის სტრიქონები, _dmarc პოლიტიკა (p=reject, quarantine, ან none) და სავარაუდო DKIM სელექტორის რეკორდები წამinzად."}}, {"@type": "Question", "name": "რა არის დამოწვევადი ან ბერნერ ელ-ფოსტის მისამართი, და შეგიძლიათ თუ არა მისი გასანახადი?", "acceptedAnswer": {"@type": "Answer", "text": "დროებითი ან ერთჯერადი გამოსაყენებელი ელფოსტა მოკლე ვადის გამოცხობილი სამბოსყურყურებია, რომელიც შექმნილია mailinator.com, guerrillamail.com ან 10minutemail.com-ის მსგავს დომენებზე და გამოიყენება ერთჯერადი რეგისტრაციისთვის რეალური მისამართის გამოსავლენ გამოცხობილად. ჩვენი ერთჯაროვანი ელფოსტის შემოწმების ინსტრუმენტი დაუყოვნებლივ აფიგურებს 300-ზე მეტ უთვალავად გამოსაყენებელ დომენსა და კონფიდენციალურობის რელეებს, თუმცა უმეტესობა დროებითი ელფოსტის პროვაიდერები ავტომატურად შლის შეტყობინებებს და მათი დაბრუნება კონკრეტულ პირთან უშუალოდ, პროვაიდერის ან სამართლის დაცვის ორგანების ჩანაწერების გარეშე, სანდოდ შეუძლებელია."}}, {"@type": "Question", "name": "როგორ დაცავს IsThisEmailFake ჩემი პირადი ცხოვრება MxToolbox ან Mail-Tester-ის შედარებით?", "acceptedAnswer": {"@type": "Answer", "text": "სერვერული ინსტრუმენტების გამოყენება საჭიროებს ელფოსტის სათაურების ნედა მონაცემების ატვირთვას ან საეჭვო შეტყობინებების გადაგზავნას გარედარი საფოსტო ყურადღებაზე, რაც გამოკვეთს მგრძნობიარე ფინანსურ, პერსონალურ ან კორპორატიულ პირადი ინფორმაციას და ცვლის თავდაპირველ SPF/Return-Path მარშრუტიზაციას. IsThisEmailFake ჰედერებს, სურათს და ჰიპერცელბურებს თქვენს ბრაუზერის ტაბში ანალიზებს, გაგზავნით მხოლოდ დომენის დნს ძიებებს 1.1.1.1-ზე."}}, {"@type": "Question", "name": "როგორ შევიაროთ სკამი ან ფಿಶინგის ელ-ფოსტის მისამართი?", "acceptedAnswer": {"@type": "Answer", "text": "შეასრულეთ გაგზავნილს პასუხის გაგზავნა ან ფიშინგის შეჯანმრთელებული ლეტრებში არსებული „გაუქმების“ ბმულზე კლიკი. პირველ ყოვლივ, გამოიყენეთ Gmail-ის ან Outlook-ის Report Phishing ან Report Spam ფუნქცია, გადაეგზავნეთ ორიგინალური შეტყობინება ფაილად დანართულად კომპანიის დამომხმარე სამსახურზე, რომელიც ყალბად არის წარმოდგენი (მაგალითად, phishing@paypal.com), და დაიდევით ოფიციალური სათანგშვილო ჩანაწერი ამერიკის შეერთებულ შტატებში. აშშ-ის სავაჭრო კომისია ReportFraud.ftc.gov-ზე, ბრიტანიის NCSC report@phishing.gov.uk-ზე ან თქვენი ქვეყნის კიბერდერსიმის პორტალზე."}}]}]}</script>
+</head>
+<body>
+  <header class="topbar">
+    <div class="topbar-inner">
+      <a href="/ka/" class="brand"><svg class="brand-icon" viewBox="0 0 64 64" fill="none" aria-hidden="true"><rect width="64" height="64" rx="16" fill="#312e81"/><path d="M32 10L50 17V31C50 42.5 42.2 50.8 32 54C21.8 50.8 14 42.5 14 31V17L32 10Z" fill="#4338ca" stroke="#faf9f5" stroke-width="2.5"/><rect x="20" y="23" width="24" height="17" rx="3" fill="#faf9f5"/><path d="M21 24.5L32 33L43 24.5" stroke="#312e81" stroke-width="2.6" stroke-linecap="round" stroke-linejoin="round"/><circle cx="44" cy="42" r="8" fill="#047857" stroke="#faf9f5" stroke-width="2"/><path d="M40.5 42L43 44.5L47.8 39.5" stroke="#ffffff" stroke-width="2.2" stroke-linecap="round" stroke-linejoin="round"/></svg><span>IsThisEmailFake</span></a>
+      <nav id="mainNav" class="nav-links" aria-label="Primary navigation">
+        <a href="/ka/" aria-current="page">მთავარი</a>
+        <a href="/tools/">ინსტრუმენტები</a>
+        <a href="/email-header-analyzer/">ჰედერები</a>
+        <a href="/phishing-link-checker/">ბმულის შემოწმება</a>
+        <a href="/contact/">კონტაქტი</a>
+      </nav>
+      <div class="topbar-controls">
+        <label class="sr-only" for="langSelect">ენა</label><select id="langSelect" class="lang-select" aria-label="ენა"><option value="en">English</option>
+            <option value="es">Español</option>
+            <option value="pt">Português</option>
+            <option value="fr">Français</option>
+            <option value="de">Deutsch</option>
+            <option value="it">Italiano</option>
+            <option value="nl">Nederlands</option>
+            <option value="pl">Polski</option>
+            <option value="ro">Română</option>
+            <option value="cs">Čeština</option>
+            <option value="hu">Magyar</option>
+            <option value="el">Ελληνικά</option>
+            <option value="sv">Svenska</option>
+            <option value="da">Dansk</option>
+            <option value="fi">Suomi</option>
+            <option value="no">Norsk</option>
+            <option value="sk">Slovenčina</option>
+            <option value="bg">Български</option>
+            <option value="hr">Hrvatski</option>
+            <option value="sr">Српски</option>
+            <option value="uk">Українська</option>
+            <option value="ru">Русский</option>
+            <option value="zh">中文</option>
+            <option value="ja">日本語</option>
+            <option value="ko">한국어</option>
+            <option value="vi">Tiếng Việt</option>
+            <option value="th">ภาษาไทย</option>
+            <option value="id">Bahasa Indonesia</option>
+            <option value="ms">Bahasa Melayu</option>
+            <option value="tl">Filipino</option>
+            <option value="ar">العربية</option>
+            <option value="fa">فارسی</option>
+            <option value="tr">Türkçe</option>
+            <option value="he">עברית</option>
+            <option value="ku">Kurdî</option>
+            <option value="sw">Kiswahili</option>
+            <option value="af">Afrikaans</option>
+            <option value="am">አማርኛ</option>
+            <option value="az">Azərbaycanca</option>
+            <option value="sl">Slovenščina</option>
+            <option value="lt">Lietuvių</option>
+            <option value="lv">Latviešu</option>
+            <option value="et">Eesti</option>
+            <option value="ur">اردو</option>
+            <option value="bn">বাংলা</option>
+            <option value="my">မြန်မာ</option>
+            <option value="km">ខ្មែរ</option>
+            <option value="lo">ລາວ</option>
+            <option value="kk">Қазақша</option>
+            <option value="uz">Oʻzbekcha</option>
+            <option value="ps">پښتو</option>
+            <option value="si">සිංහල</option>
+            <option value="zu">isiZulu</option>
+            <option value="yo">Yorùbá</option>
+            <option value="ha">Hausa</option>
+            <option value="ig">Igbo</option>
+            <option value="so">Soomaali</option>
+            <option value="is">Íslenska</option>
+            <option value="ca">Català</option>
+            <option value="eu">Euskara</option>
+            <option value="gl">Galego</option>
+            <option value="cy">Cymraeg</option>
+            <option value="ga">Gaeilge</option>
+            <option value="ka" selected>ქართული</option>
+            <option value="hy">Հայերեն</option>
+            <option value="mn">Монгол</option>
+            <option value="bs">Bosanski</option>
+            <option value="mk">Македонски</option>
+            <option value="sq">Shqip</option>
+            <option value="be">Беларуская</option>
+            <option value="xh">isiXhosa</option>
+            <option value="rw">Kinyarwanda</option></select>
+        <button type="button" id="themeBtn" class="icon-btn" aria-label="გადაერთე მუქ რეჟიმზე"><svg id="sunIcon" width="18" height="18" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" hidden aria-hidden="true"><circle cx="12" cy="12" r="4"/><path d="M12 2v2m0 16v2M4.93 4.93l1.41 1.41m11.32 11.32l1.41 1.41M2 12h2m16 0h2M4.93 19.07l1.41-1.41m11.32-11.32l1.41-1.41"/></svg><svg id="moonIcon" width="18" height="18" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="M21 12.79A9 9 0 1 1 11.21 3 7 7 0 0 0 21 12.79z"/></svg></button>
+        <button type="button" id="navToggle" class="icon-btn nav-toggle" aria-expanded="false" aria-controls="mainNav" aria-label="Toggle menu">&#9776;</button>
+      </div>
+    </div>
+  </header>
+  <main class="container">
+    <header class="hero-compact">
+      <h1>ეს ელ-ფოსტა ნაკლია? კლაიენტ-საიდის სანამი და სკამის ანალიზატორი</h1>
+      <p class="hero-sub">გაგზავნილის იდენტიტეტის ვერიფიკაცია, SPF/DKIM/DMARC ჰედერები, პუნი კოდის ჰომოგრაფები და დამალული ბმულები ლოკალურად თქვენს ბრაუზერში, პირადი ელ-ფოსტების ატვირთვის გარეშე.</p>
+    </header>
+      <nav class="mode-pills" aria-label="Email forensic tools">
+        <a href="/" class="pill-link active" aria-current="page">ნაკლე ელ-ფოსტის შემოწმებელი</a>
+        <a href="/email-header-analyzer/" class="pill-link">ელ-ფოსტის ჰედერის ანალიზატორი</a>
+        <a href="/phishing-link-checker/" class="pill-link">სანამის ბმულის შემოწმებელი</a>
+        <a href="/sender-domain-spf-dmarc-check/" class="pill-link">SPF &amp; DMARC მოძებნა</a>
+        <a href="/disposable-email-checker/" class="pill-link">გამოყენებისას გასაგზავნო ფოსტის შემოწმება</a>
+        <a href="/fake-email-examples/" class="pill-link">ფალული ფოსტის მაგალითები</a>
+        <a href="/spam-score-checker/" class="pill-link">სპამის შეფასების შემოწმებელი</a>
+      </nav>
+      <section id="emailConsole" class="email-console" aria-live="polite">
+        <div class="console-toolbar">
+          <div class="mode-tabs" role="tablist" aria-label="ანალიზის შეყვანის რეჟიმი">
+            <button type="button" id="quickModeBtn" class="tab-btn active" role="tab" aria-selected="true" aria-controls="quickModePanel">სწრაფი შემოწმება</button>
+            <button type="button" id="rawModeBtn" class="tab-btn" role="tab" aria-selected="false" aria-controls="rawModePanel">სირო ჰედერი / .eml ჩასმა</button>
+          </div>
+          <div class="preset-bar">
+            <span class="preset-label">ტესტის პრე სეტი:</span>
+            <button type="button" id="presetPaypalBtn" class="preset-btn">PayPal სპოიფი</button>
+            <button type="button" id="presetGoogleBtn" class="preset-btn">ფალული Google TOS</button>
+            <button type="button" id="presetLegitBtn" class="preset-btn">ლეგიტიმი ჩეკი</button>
+          </div>
+        </div>
+
+        <div id="quickModePanel">
+          <div class="ctrl-grid">
+            <div class="ctrl-box">
+              <label for="efDisplayName">გამოსახვის სახელი</label>
+              <input id="efDisplayName" type="text" class="text-input" placeholder="მაგ: PayPal ანგარიშის უსაფრთხოება">
+            </div>
+            <div class="ctrl-box">
+              <label for="efFromEmail">გამოგზავნი ელ-ფოსტა</label>
+              <input id="efFromEmail" type="text" class="text-input" placeholder="მაგ: service@paypa1-secure-billing.com">
+            </div>
+            <div class="ctrl-box">
+              <label for="efReplyTo">პასუხის მისამართი (არასავალდებულო)</label>
+              <input id="efReplyTo" type="text" class="text-input" placeholder="მაგ: support-desk@gmail.com">
+            </div>
+          </div>
+          <div class="ctrl-box" style="margin-bottom:10px;">
+            <label for="efSubject">ელ-ფოსტის სათაური</label>
+            <input id="efSubject" type="text" class="text-input" placeholder="მაგ: URGENT: თქვენი ანგარიში 24 საათის განმავლობაში შეზღუდულია">
+          </div>
+          <div class="ctrl-box">
+            <label for="efBody">ელ-ფოსტის სხეული ან HTML ბმულები</label>
+            <textarea id="efBody" class="text-area" rows="4" placeholder="შეიტანეთ შეურაცხყოფანი ელ-ფოსტის ნასხი, გადახდის ბმულები ან HTML ანკორის ნაკლები აქ..."></textarea>
+          </div>
+        </div>
+
+        <div id="rawModePanel" hidden>
+          <div class="ctrl-box">
+            <label for="efRawInput">მთელი ნედლი ელ-ფოსტის ჰედერები ან .ემლ წყარო (შეიქმნა ორიგინალი)</label>
+            <textarea id="efRawInput" class="text-area" rows="7" placeholder="შეიტანეთ Authentication-Results, Received ჰოპები, From, Return-Path, DKIM-Signature და შეტყობინების სხეული..."></textarea>
+          </div>
+        </div>
+
+        <div class="action-row" style="margin-top:12px;">
+          <button type="button" id="efAnalyzeBtn" class="btn btn-primary">ელ-ფოსტის ანალიზი</button>
+          <button type="button" id="efClearBtn" class="btn btn-secondary">გასუფთავება</button>
+          <button type="button" id="efCopyReportBtn" class="btn btn-secondary">ფორენსიური ანგარიშის კოპირება</button>
+        </div>
+
+        <div class="verdict-row">
+          <div class="verdict-left">
+            <span id="efVerdictOrb" class="status-orb" aria-hidden="true"></span>
+            <div>
+              <h2 id="efVerdictTitle" class="verdict-title">ჩასვიეთ ელფოსტა, სათაური ან აირჩიეთ წინასწარ დაყენებული ვარიანტი</h2>
+              <p id="efVerdictDetail" class="verdict-detail">სრულად თქვენს ბრაუზერში მუშაობს. ნულოვი ატვირთვა რაც სერვერზე.</p>
+            </div>
+          </div>
+        </div>
+
+        <div class="score-meter">
+          <div class="score-meter-head">
+            <span>კომპოზიტური ფიშინგის რისკის სკორი</span>
+            <span id="efRiskScoreVal">0 / 100</span>
+          </div>
+          <div class="score-bar" aria-hidden="true">
+            <div id="efRiskBarFill" class="score-fill"></div>
+          </div>
+        </div>
+
+        <div class="kpi-grid">
+          <div id="efKpiScoreCard" class="kpi-card">
+            <div class="kpi-label">რისკის სკორი</div>
+            <div id="efKpiScoreVal" class="kpi-val">Ready</div>
+            <div id="efKpiScoreSub" class="kpi-sub">0 to 100 scale</div>
+          </div>
+          <div id="efKpiIdentityCard" class="kpi-card">
+            <div class="kpi-label">გაგზავნილის იდენტიტეტი</div>
+            <div id="efKpiIdentityVal" class="kpi-val">Ready</div>
+            <div id="efKpiIdentitySub" class="kpi-sub">Display vs From</div>
+          </div>
+          <div id="efKpiAuthCard" class="kpi-card">
+            <div class="kpi-label">ჰედერისა და DNS ავტორიზაცია</div>
+            <div id="efKpiAuthVal" class="kpi-val">Ready</div>
+            <div id="efKpiAuthSub" class="kpi-sub">SPF, DKIM, DMARC</div>
+          </div>
+          <div id="efKpiLinksCard" class="kpi-card">
+            <div class="kpi-label">ლინკები და ფიშინგის ნიშნები</div>
+            <div id="efKpiLinksVal" class="kpi-val">Ready</div>
+            <div id="efKpiLinksSub" class="kpi-sub">URLs and phrasing</div>
+          </div>
+        </div>
+
+        <div class="forensic-panels">
+          <div class="forensic-box">
+            <h3>ფორენსიური სიგნალები და წინასწარ შეტყობინებები</h3>
+            <div id="efFindingsList" class="finding-list"></div>
+          </div>
+          <div class="forensic-box">
+            <h3>ცოცადული 1.1.1.1 გაგზავნილის დომენის DNS</h3>
+            <div id="efDnsCheckBox"></div>
+            <h3 style="margin-top:16px;">გამოწმებული ლინკების ინსპექცია</h3>
+            <div id="efLinksBox" class="link-list"></div>
+          </div>
+        </div>
+
+        <div class="forensic-box" style="margin-top:14px;">
+          <h3>კოპირებადი ტრიჯის შეჯამება</h3>
+          <pre id="efReportPre" class="code-box">შეასრულეთ ანალიზი ან დააჭირეთ ტესტის პრე-სეტს მുകളედ, რომ გენერირებთ კოპირებად ფორენსიური ანგარიშს.</pre>
+        </div>
+
+        <p class="privacy-sla">მუშაობს 100% თქვენს ბრაუზერის ტაბში, ლოკალური ანალიზისა და დომენის მხოლოდ Cloudflare 1.1.1.1 DoH მოძებნებების გამოყენებით. ნულ .eml ატვირთვა, ნულ სერვერის ლოგირება, ნულ CAPTCHAs.</p>
+      </section>
+      <div class="ad-reserve" aria-label="Advertisement slot reserve"><span>Ad-Safe Forensic Workspace</span></div>
+
+      <section class="content-card">
+        <p>როცე სასწრაფო შეტყობინება გაცხადებს, რომ თქვენი საბანკო ანგარიში დაბლოკილია, PayPal-ის საფაქტურა მოითხოვს დაუყოვნებლივ გადახდას, ან Google-ის მომსახურების პირობების შეტყობინება იმუთის უფლების შეწყვეტას გამოცხადებს, ელფოსტის ყალბად დადასტურების ან თაღმრიშველობის შემოწმების ძიება ხშირად პირდაპირ B2B ნაწილობრივი გაგზავნის გამოცხადების სერვისებზე მიგიყვანს. მსუბუქი ძიების შედეგების დიდი ნაწილი მხოლოდ ფოსტის კუთხის არსებობის შემოწმება გაუწევს გასაყიდი შეტყობინებებისთვის, ან თქვენს ნახევარ .eml ფაილების ატვირთვისა და პირადი ბანკური ან მედიკურის წერილების მესამე სერვერებზე გაგზავნის მოთხოვნას აწვევს. IsThisEmailFake გადაფრგლებს ამ დაზიანებულ მოდელს სრული ფიშინგ-ელფოსტის ფორენზიკის ანალიზით თქვენი ბრაუზერის ჩანაწერში, სერვერზე ატვირთვის გარეშე, გადამისამართების მისამართების გარეშე და CAPTCHA-ბარიერების გარეშე.</p>
+      </section>
+
+      <article class="content-card">
+        <h2>ბრაუზერული ფიშინგი და სალტერო ელ-ფოსტის ფორენსიკის მუშაობა</h2>
+        <p>ფიცი ელ. წერილის ამოჩენა მოითხოვს მეტის შემოწმებას, ვიდრე მხოლოდ chính tả შეცდომები. თანამედროვე ფიშინგის კომპლექტები გრამატიკულ შემოწმებებს უშუალოდ გადის, იმით რომ მოსგანძლობენ მსგავსი დომენებს, უკანასკნელ ვებფოსტას Reply-To ველებს საბანოთ იყენებენ და მონსაღართების პორტალებს შეცდომითი ღიანბუჩების სახელწოდებების უკან მალავებენ.</p>
+
+        <h3>მეოთხე-ფენოვანი ელ.ფოსტის ფორენზიკული მატრიცა (მონაცემი, ატრიბუტი, მნიშვნელობა, დამტკიცება)</h3>
+        <p>ერთი ზედმეტობითი მინიშნების გამოცნობის ნაცვლებად, ჩვენი ანალიზატორი პარალელურად აფასებს გამგზავრის იდენტობას, Unicode-ის ჰომოგრაფული ხელბრულებებს, სათაურის ავთენტიფიკაციის შტემპებს, ცოცხალ DNS ჩანაწერებს, ბმულების სიმთხოვნესა და ფსიქოლოგიური შებრუნების ტრიგერებს. მოთხოვნილი ცხრილი ქვემოთ აღწერს თითოეულ Entity-ს, Attribute-ს, ლეგიტიმურ Value-ს და ფიშინგის Evidence signature-ს:</p>
+        <div class="table-wrap">
+          <table>
+            <thead>
+              <tr>
+                <th>ფორენსიური ენტიტეტი</th>
+                <th>შემოწმებული ატრიბუტი</th>
+                <th>ლეგიტიმური მნიშვნელობა</th>
+                <th>სალტერი / ფიშინგის დადასტურება</th>
+              </tr>
+            </thead>
+            <tbody>
+              <tr><td><strong>დisplay სახელი vs From ჰედერი</strong></td><td>ბრენდის შეთანხმება და Reply-To დომენის თანასწორობა</td><td>გამოშვებული ბრენდი ემთხვევა ოფიციალურ კორპორატიული დომენს და Reply-To ჰოსტს</td><td>PayPal ან CEO-ის სახელი @gmail.com ან უფასო ვებმეილ Reply-To-თან</td></tr>
+              <tr><td><strong>დომენის წარწერა და Punycode</strong></td><td>ASCII შეცვლილებები (1/l, 0/o, rn/m) და xn, IDN ლაბელები</td><td>დასახელების სრული დომენი (paypal.com, google.com, chase.com)</td><td>გამოჩენილი მსგავსი დომენები: paypa1-secure.com, goog1e.xyz ან სირილური a/o/e</td></tr>
+              <tr><td><strong>ჰედერის ავტორიზაცია (RFC 8601)</strong></td><td>Authentication-Results SPF, DKIM d= თეგი და DMARC ვერდიქტი</td><td>spf=pass, dkim=pass From-თან სინქრონიზებულია, dmarc=pass (p=reject)</td><td>spf=fail, softfail, dkim=none ან DMARC სინქრონიზაციის შეცდომა</td></tr>
+              <tr><td><strong>ცოცხალი გაგზავნილის DNS (DoH 1.1.1.1)</strong></td><td>გამოქვეყნებული MX ექსჩენჯერები, v=spf1 TXT და _dmarc TXT პოლიტიკა</td><td>აქტიური MX სერვერები, კატეგორიული SPF (-all) და შეწყვიტული DMARC</td><td>NXDOMAIN გaulebuli დომენი, MX რეკორდის გარეშე ან DMARC დაცვის გარეშე</td></tr>
+              <tr><td><strong>შესული ბმულები და რედირექტები</strong></td><td>ხელოვნური ანკორის ტექსტი და ნედლი href ჰოსტი, IP ლიტერალები, შტორინერები</td><td>HTTPS ბმული, რომელიც პირდაპირ ბრენდის ძირითად დომენზე მიუთითებს</td><td>ანკორი paypal.com-ს აჩვენებს, ხოლო href სურათი გაუმართული IP ან bit.ly თამაშზე მიუთითებს</td></tr>
+              <tr><td><strong>შეწევა და სოციალური ინჟინერია</strong></td><td>ანგარიშის გაუქმების ტაიმერები, OTP/სიადის სიტყვის მოთხოვნები, გასამართი სინათლეები</td><td>ნეიტრალური კვიტანციები ან პორტალის შესვლის შეხსენებები გარეშე საიდუმლო მოთხოვნების</td><td>24 საათის ბლოკირების bedrohungen, ფალსი TOS სტრაიკები ან 1-800 დაბრუნების თამაშები</td></tr>
+            </tbody>
+          </table>
+        </div>
+
+        <h3>რატომ ვერ მომხმართებს მომხმარებელს Server-Upload Email Checkers და B2B ვერიფიკატორები</h3>
+        <p>ტრადიციული სათაურის ანალიზატორები, როგორიცაა MxToolbox, საჭიროებს ელფოსტის სათაურების ნელა HTTP-ის საშუალებით გადცემას დistant სერვერზე, ხოლო მრავალი სამომხმარებლო ფიშინგის პორტალი მომხმარებლებს უთხოვს, ეჭვოვანი შეტყობინებები გარეგან საფოსტო ყურისთვის გადამისართონ. ელოსტრის გაგზავნისას ორიგინალური Return-Path და SPF-ის შედეგები იხში ეწერა ან გადაწერილი ხდება, რაც ნამდვილ დიაგნოსტიკურ ინფორმაციას ურყველობს და მგრძნობას არევს, ხოლო სენსიტიური სკალები, პაროლის გადასწერის ტოკენები, საცხოვრებლო მისამართები და კორპორაციული ხელშეკრულებები გარეგნული შენახვის ჟურნალებში ხდება მისავლნი. მაგრამ მარკეტინგის სიების ვალიდატორები, როგორიცაა Hunter ან Verifalia, აკრძალავენ დღიურ კვოტებს, გამოჩნდებიან ვერიფიკაციის გეითები და მხოლოდ SMTP-მეილბოქსის არსებობას ამოწმებენ, არამედ იმას, არის თუ არა გამოგზავნელი იმპერსონირებული Microsoft, Amazon ან თქვენი ხელფასის დირექტორი.</p>
+        <p>RFC 822 სათაურების გაშლის, Levenshtein-ის ბრენდის დისტანციის შეფასების, Unicode-ის სკრიპტის შემოწმებისა და HTML-ის ღუზების გაპარსების სრულად ლოკალურ JavaScript-ის შიგთავსში შესრულების გზით IsThisEmailFake თქვენი პირადი წერილების ნუში საერთოდ არ ტოვებს. ერთადერთი გაგზავნილი გარეგნო ქსელის მოთხოვნა ყოველთვის მინიმალური DNS-over-HTTPS მოთხოვნაა Cloudflare 1.1.1.1-ზე გამგზავნის დომენის საჯარო MX, TXT და DMARC ჩანაწერების გამოსავლენად, და არასოდეს ელფოსტის ტექსტი, მიმღების მისამართი ან სათაურის ხაზი.</p>
+
+        <h3>მსუბუქი მაგალითი: ფალსი PayPal ინვოისის და ჰომოგრაფის სპოიფის ანალიზი</h3>
+        <p>განიხილეთ პირად და ბიზნესის საფორთოებში გავრცელებული ერთ-ერთი ყველაზე გავრცელებული თაღმწერი: სასწრაფო გადახადის შეტყობინება, რომელიც ამტკიცებს ანგარიშზე უნებართვაყოფილი აქტივობის შესახებ. კონსოლის ზემოთ PayPal სპოიფ ტესტის პრე სეტზე დააკლიკეთ, რათა ჩვენი ანალიზატორი მილiseconds-ში მალტ-სტრატურის იპersonაციის kísérლის ანალიზს გაუკეთებ. ზედაპირველი ხედვით, შესაბამის ყურებლის ჩანაწერში ნაჩვენებია სახელის ჩვენება „PayPal Account Security“ და სასწრაფო სათაური, რომელიც გაფრთხილებს, თუ შენი ანგარიში შეზღუდული იქნება 24 საათის განმავლობაში. ბევრი მობილური ფოსტის აპლიკაცია ნამდვილ ელფოსტის მისამართს იმ მოსახერხებელი სახელის უკან მალავს, რაც დაჩქარებულ მკითხველს იცნობის დროს შეცდომით უხვდება შეტყობის სრული არსებობის ნდობა.</p>
+        <p>კონსოლის მეთადატაის შეფასებისას სინათლე ხუთი განსაკუთრებული forenziuri შეცდომა გასვლის. პირველი, გამომგზავნის დომენია paypa1-secure-billing.com, სადაც პატარა ასო l შეცვლილია ციფრით 1-ით, რომ სწრაფი დათქლას გაიაროს. Unicode ვარიანტებში, მოსაგრებლები კიდევ უფრო შორში მიდიან , ისეთი Punycode სათაურებით, როგორიცაა xn,pypal-1qa.com, ან კირილიკური მსგავსი სიმბოლოებით, მაგალითად а (U+0430) და о (U+043E), რომლებიც უნიფორმის შრიფტებში ლათინურ ასოებს ჰგვანავს. მეორე, Reply-To ჰედერი პასუხები გასაგზავნებს უფასო @gmail.com ფოსტის კუთხეში, არა @paypal.com-ში, რაც სპამირებული დომენის შემოსული გზის გარეშე გასამართულ სკამერების და ინვოის სკამერების კლასიკური ნიშანია. მესამე, 1.1.1.1 DNS შემოწმებები გასამართი ან ანგარიშის გარეშე დომენის სუსტ ან არასრულად განმარტებული ავტორიზაციის პოლიტიკებს აჩვენებს. მეოთხე, შეტყობინების ტანაში დამალულია „მშვიდი“ IP-მისამართის URL (http://198.51.100.42/webscr/login?redirect=https://paypal.com) სუფთა სახის ლინკის ტექსტის ქვეშ, რომელზეც წერია paypal.com. ბოლოს, ტექსტი აკრეფს მაღალი წნევის შეძლებულობას, როგორიცაა &quot;24 საათის განმავლობაში&quot;, &quot;აუცილებელი შესვლა&quot; და &quot;შეიყვანეთ თქვენი უსაფრთხოების კოდი&quot;, იმპულსიური კლიკისთვის. შემთხვევითი სიგნალების კომბინაცია კომპლექსური რისკის სკორს LIKELY FAKE / PHISHING წითელ ზონაში ატანს.</p>
+
+        <h3>SPF, DKIM, DMARC და Return-Path ალაინმენტის გასაგები</h3>
+        <p>ნესტორი ელფოსტის სათაურების წაკითხვა თავდაპირველად იშვიათად მოგჩნდება, თუმცა სპოფინგის თითქმის ყველა შეტყობის სათითქმას სამი კრიპტოგრაფიული და DNS სტანდარტი ხსნის. Sender Policy Framework (SPF) არის TXT ჩანაწერი, რომელსაც დომენის მფლობელი აქვეყნებს და რომელიც განსაზღვრავს, თუ რომელი ფოსტის სერვერების IP მისამართებს შეუძლია მის სახელიდან წერილების გაგზავნა. DomainKeys Identified Mail (DKIM) მატებს კრიპტოგრაფიულ ხანსმჭედლობას (DKIM-Signature, სადაც d= ველი ხანსმჭედლობის დომენია), რომელიც ადასტურებს, რომ შეტყობინის სხეული და გასაღები სათაურები გზაში კონცერტრირებული არ ყოფილა. DMARC (Domain-based Message Authentication, Reporting, and Conformance) ორივე შემოწმებას ერთმანეთს აკავშირებს, რათა SPF ან DKIM გათვალისწინებული From დომენის გასამართად იყოს, და მიღებელი ფოსტის სერვერებს აკითხებს, თუ როგორ უნდა გასაკეთებინათ შეცდომები – უარყოს, იზოლიროს ან მხოლოდ გაფასუროს.</p>
+        <p>სამუშაო ნიუსლეტერები და საფასურის პლატფორმები ხშირად იყენებს მესამე პარტიის გაგზავნის ინფრასტრუქტურას, მაგალითად SendGrid, Amazon SES ან Postmark, რაც იწვევს იმას, რომ დამალული ყოვლისსაფრთხო Return-Path განსხვავდება ხილული From მისამართიდან. ეს შეცდომა საკუთარადია, თუ DKIM გადახდება d= სიგნურით, რომელიც სანახადო დომენს ემთხვევა, და DMARC pass-ად არის შეფასებული. სამისგვერდო, თუ შემტეხველი ყალბად აწყობს From: orders@amazon.com-ს Amazon-ის DKIM პირადი გასაღების ან გაგზავნის უფლებად დამოკდებული IP-ების მფლობელობის გამო, Authentication-Results ფიქსირებს spf=fail და dmarc=fail, რაც საშუალებას გვაძლევს ჩვენი Email Header Analyzer-ს ყალბის ერთნაირად აღმოჩენისა.</p>
+
+        <h3>ბიზნეს ელფოსტის კომპრომის, სახელის გაყალბებისა და უფასო ვებ-ფოსტის მალხანების აღმოჩენა</h3>
+        <p>როგორც არ ყოველი ფიშინგის kísérილება გასხადებული DNS ჩანაწereienზე სığავს. ბიზნეს ელ-ფოსტის დანაშაულის (BEC) და ექsekutივის გაფტურების სქემებში, დამარჯვებები სრულად სუფთა @gmail.com ან @outlook.com ანგარიშს რეგისტრირებენ, რომელიც ბუნებრივად გავლის გუგლის ან მიკროსოფტის SPF და DKIM შემოწმებას, შემდეგ ჩანაწერის ჩვენადი დისპლეი სახელი შეცვლის თქვენი კომპანიის გენერალ დირექტორის, HR დირექტორის ან პეიროლი ვენდორის სახელით. რადგან მობილური ფოსტის კლიენტები ხშირად აშშირებს ფუნდამენტურ ელ-ფოსტის მისამართს და აჩვენებს მხოლოდ მეგობრული სახელი, სწრაფი თანამშრომლები შეტყობინებას შიდა მოთხოვნად ვერადიად გაუწერებენ. IsThisEmailFake ამ ტაქტიკას დადასტურებს დისპლეი სახელის ბრენდისა და ექsekutივის ნიშნების შევსება უფასო ვებმეილ პროვაიდერების წინააღმდეგ და რეპლა-ტუ უშუალებების გაფლავება, სადაც პასუხები შეჩენილია დამარჯვების კონტროლირებული დროპბოქსში.</p>
+        <p>ამ შემოწმების განხოლოც შეგიძლიათ გაერთიანოთ ჩვენი სპეციალიზებული ინსტრუმენტებთან, როცეს კონკრეტული საფრთხე გამოჩნდება. თუ სრული შეტყობნის წყაროს გასამართი გაქვთ Gmail-ში „შეტყობნის წყაროს ჩვენება“ ან Outlook-ში „შეტყობნის წყაროს ჩვენება“ ფუნქციის მეშვეობით, გახსენით ჩვენი ელ-ფოსტის ჰედერის ანალიზატორი, რომ გასამართოთ ყოველი მიღებული რელეის ნაბიჯი ქვედანიდან ზემოთ და აუდიტირებთ ჰედერის სინქრონიზაციას. თუ ტექსტური შეტყობინება ან ელ-ფოსტა შეიცავს ერთ შფერდად შეხსენებული ჰიპერცეილანსს, შegiამოწმეთ ის უსაფრთხოდ Phishing Link Checker-ში, რომ გავხსნათ Punycode, სერტიფიკატის @-userinfo მასკირება, URL შტრინგის მოკლე ვერსიები და ანკორის შეუშვება, გვერდის მონახულების გარეშე. გჭირდება შემოწმება, თუ მაღარი დომენი ნამდვილად ახლენს სპუფინგის საწინააღმდეგო წესებს, თუ უნდა შემოწმდეს, რთულია ელფოსტის მისამართი დომენის დონეზე? განახორციელი Cloudflare 1.1.1.1 DoH შემოწმება გამოიყენეთ Sender Domain SPF &amp; DMARC Lookup-ში, ერთჯერადი რეგისტრაციების გამოსავლენად გამოიყენეთ Disposable Email Checker, რეკლამური ტექსტის აუდიტი გამოიყენეთ Spam Score Checker-ში, ხოლო paypa1, Google TOS, Microsoft 365 MFA და DHL საბაჟო მოზილებების შესასწავლად ცოცხალი მაგალითები იხილეთ Fake Email Examples ლაბორატორიაში.</p>
+
+        <h3>რა უნდა façა ფალსი ან სკამ ელ-ფოსტის დადასტურების შემდეგ</h3>
+        <p>ჩვენი ფიშინგის ელ-ფოსტის შემოწმებელი IsThisEmailFake, როდესაც დადასტურებს სპოიფინგს, ჰომოგრაფის ტრიკს ან პაროლის შეგროვებას, გაუქმეთ გასაგზავნილს პასუხის გაგზავნა ან „გაუქმების“ ღილაკზე კლიკი, რადგან ეს მხოლოდ აჩვენებს, რომ თქვენი ინბოქსი აქტიურად გასამართია. Authentication-Results, SPF, DKIM, DMARC, MX, RFC822, Punycode, IDN, DoH, HTTPS, URL, IP, OTP, .eml, 1.1.1.1, 8.8.8.8, PayPal, Google, Cloudflare, Akshay Pimple. მონიშვნა წერილი ფიშინგის სახით Gmail-ში, Outlook-ში ან Apple Mail-ში, რათა პროვაიდერის ფილტრებმა დანარჩენი მიმღებლებისთვის დაბლოკო წყაროს ინფრასტრუქტურა. თუ უკვე დაგიჭირიები საეჭვო ბმული ან პაროლი აკრიფა, დაუყოვნებლივ შეცვალე იმ ანგარიშის პაროლი ცალკე სუფთა ბრაუზერის ჩანაწერში, გააუქმე აქტიური სესიები, ჩართე მრავალფაქტორიანი ავთენტიფიკაცია ჰარდვარის ან ავთენტიფიკატორის აპის საშუალებით და შეატყობინე მაღადგებულ ბანკს, თუ გადახდის მონაცემები შეიყვანე. საბოლოოდ, შეინარჩუნეთ კოპირებადი ფორენზიული რეპორტი და გამოაგზავნეთ ოფიციალური რეპორტი დასაწარმოებული კომპანიის უკვეთავობის განყოფილობას, ამერიკის შეერთებულ შტატებს. სახელმწიფო სავაჭრო კომისია ReportFraud.ftc.gov-ზე ან თქვენი ლოკალური კიბერდემიის უფლებამწიფო ორგანოში.</p>
+        <p>მობილური ფოსტის აპები მოიცავს გადამეტებითი სიფრთხილით, რადგან ვიწრო ეკრანები ხშირად აკნიკნევენ გამგზავრის სრულ სათაურებს მხოლოდ მეგობრივ სახელწოდებამდე. უკვე მოსალოდნელი გადახადის შეტყობინებას, პარკეტის მიწოდების შეჩერების შეტყობინებას ან საგადოს შეტყობინებას iOS-აზე ან Android-აზე სნობის წინ, შეეხეთ გამგზავრის სახელს და გამოაშკავთ სრული ელფოსტის მისამართი, შეამოწმეთ @ სიმბოლოს შემდეგი დომენი დაფინობითი ციფრების ცვლილებებისა და უცნობი .xyz და .top გაფართოებების არსებობის გამო, და შეამოწმეთ ნებისმიერი დამოკლებული განცხადება ხელით გადახვედით ოფიციალურ ვებსაიტზე ან საბანკო აპში ცალკე ბრაუზერის ჩანთავში.</p>
+      </article>
+
+      <section class="content-card">
+        <h2>ძირითადი ფორენსიური შესაძლებლობები</h2>
+        <div class="grid-2">
+          <div><h3>ნულ- ატვირთვის ბრაუზერის პრაივატობა</h3><p>სინტაქსის ანალიზი, სხეულის ტექსტი და ბმულები ლოკალურ ჯავასკრიპტში სრულად, სერვერის შენახვის ან გადაცემის გარეშე.</p></div>
+          <div><h3>პუნიკოდი და ჰომოგრაფის შეფასება</h3><p>შეამოწმებს xn, საერთაშორისო დანახსნადი სპამს, სირილურის მსგავსი სიმბოლოებსა და ციფრების შეცვლას, მაგალითად paypa1 ან rnicrosoft.</p></div>
+          <div><h3>ლაივ 1.1.1.1 DoH DNS აუდიტი</h3><p>მოწმებს რეალ-ტაიმ MX, SPF და DMARC პოლიტიკებს ნებისმიერი გაგზავნი დომენისთვის ნახევარ წამს ნაკლიერად.</p></div>
+          <div><h3>კოპირებადი ტრიაჟის დასახელება</h3><p>შექმნის გასასწორ სტრუქტურირებულ ანგარიშს, რომელიც გასამართება IT სექტურის გუნდებს, ბანკებს ან სამსახურის დაფრენის დესკს.</p></div>
+        </div>
+      </section>
+
+      <section class="content-card">
+        <h2>როგი შეამოწმეთ, რომ ელ-ფოსტა ნაკლია თუ ნამდვილია, სამ ეტაპში</h2>
+        <ol>
+          <li>გაგზავნილის სახელი, From ელ-ფოსტა, Reply-To, თემა და სხეულის ტექსტი ჩასვით Quick Check-ში ან გადადით Raw Header / .eml Paste-ზე სრული Gmail ან Outlook სათაურებისთვის.</li>
+          <li>კლიკეთით Analyze Email, რომ შეამოწმეთ იდენტიტეტის სინქრონიზაცია, პუნიკოდის ჰომოგრაფები, Authentication-Results, ლაივ 1.1.1.1 SPF/DMARC DNS რეკორდები და ამოწმებული ბმულების მისამართები ერთდროულად.</li>
+          <li>შეამოწმეთ 0-დან 100-მდე რისკის სკორი და ელემენტური წითელი ფლაგები, შემდეგ კოპირეთ forenული ანგარიში IT-ის ესკალაციისთვის ან დაუკვეთით ფಿಶინგს შეუძლieli ბმულებზე კლიკების გარეშე.</li>
+        </ol>
+      </section>
+
+      <section class="content-card">
+        <h2>რატომ ირჩევს უსაფრთხოების ანალიტიკოსები და ყოველდღიური მომხმარებლები IsThisEmailFake-ს</h2>
+        <ul>
+          <li>ნულის ტოლი .eml ფაილის ატვირთვა, ნულის ტოლი 5 შემოწმების დღიური ლიმიტი და ნულის ტოლი Turnstile ბლოკირება დაუჭირო შეტყობინებების შემოწმებისას.</li>
+          <li>აერთიანებს ტექნიკურ DNS/სათაურის გადამოწმებას და ადამიანისთვის გასაგებ განსაბობებს საჩვენებლის სახელის გაყალბების, ღუზების შეუსაბამობისა და სოციალური ინჟინერიის შესახებ.</li>
+          <li>Akshay Pimple-ის შექმნილი, სწრაფი და ხელმისაწვდომი, 72 ენაზე მოქმედებული უსაფთხოების ინსტრუმენტი, რომელიც შექმნილია როგორც სამუშაო კომპიუტერზე საწრაფო შეფასებისთვის, ასევე მობილური ვებ-ფოსტის შესამოწმებლად.</li>
+        </ul>
+        <div class="trust-strip">
+          <div class="trust-item">ავტორი და სუპერვიზორი: Akshay Pimple, სისტემებისა და სეკურიტი ინსტრუმენტების დეველოპერი</div>
+          <div class="trust-item">ბოლო აუდიტი და განახლება: დეკემბერი 11, 2026</div>
+          <div class="trust-item">პარადისო კლაიენტ-საიდი RFC 822 + DoH 1.1.1.1 ანალიზი ნულის ტოლი ელ-ფოსტის ლოგირების გარეშე</div>
+        </div>
+      </section>
+
+      <article id="faq" class="faq-card">
+        <h2>სიხშირად დასმული კითხვები ფალს ელ-ფოსტებისა და ფಿಶინგის შემოწმების შესახებ</h2>
+        <div class="faq-item"><h3>როგორ მოვ distingვი ფალს ან ლეგიტიმ ელ-ფოსტს?</h3><p>ნაკლებობით ხუთი დეტალი შეამოწმეთ ნებისმიერ ბმულზე დაჭერამდე: დაადასტურეთ, რომ @ სიმბოლოს შემდეგ მოთხოვლილი დომენი ემსურს ოფიციალურ კომპანიის ვებსაიტს და არა მსგავს სახელის დომენს, როგორიცაა paypa1.com, ან @gmail.com მისამართს; შეამოწმეთ, ხომ Reply-To სხვა მისამართს არ მიუთითებს; გადაიტანეთ კურსორი ბმულები ლინკის შემოწმებელზე ან მიაწვედით მათ მასზე, რათა დაადასტურეთ რეალური დანიშნულობის ჰოსტი; ნედასურების სათაურებში მოძებნეთ SPF/DKIM/DMARC-ის დადასტურება; და 24-საათიანი ბლოკირების მუქამთა ან OTP-ის მოთხოვნა მნიშვნელოვან საეჭდო ნიშნებად ჩათვალეთ.</p></div>
+        <div class="faq-item"><h3>შეგიძლიათ თუ არა დაბეჭდული გავიდეთ მხოლოდ ელ-ფოსტის გახსნით?</h3><p>მოდერნურ Gmail-, Outlook- ან Apple Mail-ში ჩვეულებრივი ელ ფოსტის ჩამოყალიბება საკუთარ თავად თქვენს მოწყობილობის ინფექციას არ გამოიწვევს. ყალბი წარმატებით, როცა თქვენ უშვებთ ყალბ ბმულს პაროლისა და ბარათის ნომრების შესაყვანედ, ხოლო ან გახსნით მავნოვან დანართებს, როგორიცაა .html ან მაკროდოკუმენტები, ტვირთავთ რემოტ სამეთვალყურეო პიქსელებს, რომლებიც ადასტურებს თქვენს აქტიურ მისამართს, ან ურეკავთ ყალბ უფასო დასაფრანტო ნომერს, რომელიც ჩასმულია შეტყობინებაში.</p></div>
+        <div class="faq-item"><h3>როგორ მივარცნი, რომ PayPal ან Google-დან მიღებული ელ-ფოსტა ნამდვილია?</h3><p>ავთენტური PayPal-ის ელოფოსტები მოდის მხოლოდ @paypal.com-იდან (ან დადასტურებული რეგიონალური ქვედომეტებიდან) და არასოდეს ითხოვენ პაროლის ან საკრედიტო ბარათის დადასტურებას გარეგნო ბმულით, ხოლო ნამდვილი Google-ის უსაფრთხოების შეტყობინებები წყაროს @google.com-ი ან @accounts.google.com-ი, და არა .xyz დომენები ან ყალბი მომსახურების პირობების დარღვევის პორტალები. შეიყვანეთ შეტყობინება ან ჰედერები ჩვენი კონსოლში დომენის სწორების, DKIM-ის სინქრონიზაციის და ბმულების მისამართების ავტომატური შემოწმებისთვის.</p></div>
+        <div class="faq-item"><h3>შეგიძლიათ თუ არა ელ-ფოსტის ჰედერების სპოიფინგი, და ნიშნავს თუ არა სპოიფიცირებული ელ-ფოსტა იმას, რომ ჩემი აკაური გავიცე?</h3><p>დიახ, ძირითადი From დისპლეი ჰედერები და ურთიერთადამოწმებული ენველოპის ველები შეიძლება ფალსificatie-დან გავიდეს, თუ დომენს არ აქვს კატეგორიული SPF და DMARC p=reject შეწევა, თუმცა ფალსificatie-დან გავიდა ელ-ფოსტის მიღება არ ნიშნავს, რომ თქვენი ინბოქსი ჰაკი-edა. დამსახურებლები მხოლოდ გაგზავნილის ლეიბლს ფალსificatie-დან გავიდეს, რათა დაამსახურებენ ბრენდს ან თქვენს საკუთარ მისამართს; Received რელეის ჰოპებისა და Authentication-Results შემოწმება აჩვენებს ნამდვილ წყაროს სერვერის IP-ს.</p></div>
+        <div class="faq-item"><h3>როგორ შემოწმებ გაგზავნი დომენის SPF, DKIM და DMARC რეკორდებს?</h3><p>შეიყვანეთ ნებისმიერი დომენი ან ელ-ფოსტის მისამართი ჩვენს Sender Domain SPF &amp; DMARC Lookup ან ძირითადი ანალიზატორში. ინსტრუმენტი ცოცადად DNS-over-HTTPS მოთხოვნებს გაუშვებს Cloudflare 1.1.1.1-ზე, რათა გავარკვიოს გამოქვეყნებული MX ფოსტის სერვერები, v=spf1 ავტორიზაციის სტრიქონები, _dmarc პოლიტიკა (p=reject, quarantine, ან none) და სავარაუდო DKIM სელექტორის რეკორდები წამinzად.</p></div>
+        <div class="faq-item"><h3>რა არის დამოწვევადი ან ბერნერ ელ-ფოსტის მისამართი, და შეგიძლიათ თუ არა მისი გასანახადი?</h3><p>დროებითი ან ერთჯერადი გამოსაყენებელი ელფოსტა მოკლე ვადის გამოცხობილი სამბოსყურყურებია, რომელიც შექმნილია mailinator.com, guerrillamail.com ან 10minutemail.com-ის მსგავს დომენებზე და გამოიყენება ერთჯერადი რეგისტრაციისთვის რეალური მისამართის გამოსავლენ გამოცხობილად. ჩვენი ერთჯაროვანი ელფოსტის შემოწმების ინსტრუმენტი დაუყოვნებლივ აფიგურებს 300-ზე მეტ უთვალავად გამოსაყენებელ დომენსა და კონფიდენციალურობის რელეებს, თუმცა უმეტესობა დროებითი ელფოსტის პროვაიდერები ავტომატურად შლის შეტყობინებებს და მათი დაბრუნება კონკრეტულ პირთან უშუალოდ, პროვაიდერის ან სამართლის დაცვის ორგანების ჩანაწერების გარეშე, სანდოდ შეუძლებელია.</p></div>
+        <div class="faq-item"><h3>როგორ დაცავს IsThisEmailFake ჩემი პირადი ცხოვრება MxToolbox ან Mail-Tester-ის შედარებით?</h3><p>სერვერული ინსტრუმენტების გამოყენება საჭიროებს ელფოსტის სათაურების ნედა მონაცემების ატვირთვას ან საეჭვო შეტყობინებების გადაგზავნას გარედარი საფოსტო ყურადღებაზე, რაც გამოკვეთს მგრძნობიარე ფინანსურ, პერსონალურ ან კორპორატიულ პირადი ინფორმაციას და ცვლის თავდაპირველ SPF/Return-Path მარშრუტიზაციას. IsThisEmailFake ჰედერებს, სურათს და ჰიპერცელბურებს თქვენს ბრაუზერის ტაბში ანალიზებს, გაგზავნით მხოლოდ დომენის დნს ძიებებს 1.1.1.1-ზე.</p></div>
+        <div class="faq-item"><h3>როგორ შევიაროთ სკამი ან ფಿಶინგის ელ-ფოსტის მისამართი?</h3><p>შეასრულეთ გაგზავნილს პასუხის გაგზავნა ან ფიშინგის შეჯანმრთელებული ლეტრებში არსებული „გაუქმების“ ბმულზე კლიკი. პირველ ყოვლივ, გამოიყენეთ Gmail-ის ან Outlook-ის Report Phishing ან Report Spam ფუნქცია, გადაეგზავნეთ ორიგინალური შეტყობინება ფაილად დანართულად კომპანიის დამომხმარე სამსახურზე, რომელიც ყალბად არის წარმოდგენი (მაგალითად, phishing@paypal.com), და დაიდევით ოფიციალური სათანგშვილო ჩანაწერი ამერიკის შეერთებულ შტატებში. აშშ-ის სავაჭრო კომისია ReportFraud.ftc.gov-ზე, ბრიტანიის NCSC report@phishing.gov.uk-ზე ან თქვენი ქვეყნის კიბერდერსიმის პორტალზე.</p></div>
+      </article>
+  </main>
+  <footer class="footer">
+    <div class="footer-inner">
+      <div class="footer-links">
+        <a href="/">Home</a>
+        <a href="/tools/">All Tools</a>
+        <a href="/about/">About Us</a>
+        <a href="/contact/">Contact Us</a>
+        <a href="/privacy-policy/">Privacy Policy</a>
+        <a href="/disclaimer/">Disclaimer</a>
+        <a href="/terms/">Terms &amp; Conditions</a>
+      </div>
+      <div>&copy; 2026 IsThisEmailFake. Developed by <a href="https://akshaypimple8805.github.io/" target="_blank" rel="noopener">Akshay Pimple</a>. Support: <a href="mailto:marathijosh143@gmail.com">marathijosh143@gmail.com</a>.</div>
+    </div>
+  </footer>
+  <script src="/assets/js/i18n-ui.js" defer></script>
+  <script src="/assets/js/email-engine.js" defer></script>
+  <script src="/assets/js/email-modes.js" defer></script>
+</body>
+</html>

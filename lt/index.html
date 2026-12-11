@@ -1,0 +1,431 @@
+<!doctype html>
+<html lang="lt" dir="ltr" data-theme="day">
+<head>
+  <meta charset="utf-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <meta name="google-site-verification" content="oMStCj0zk7dWoqtt4HiTJuTRxqi1zZ3og45bGlebfhA">
+  <title>Ar šis el. paštas nebejokas? Instančių phishingo ir skamba patikrinimas</title>
+  <meta name="description" content="Išsiaiškink išsiaiškiai, ar el. paštas yra nebejimas, spoofingas arba phishingas įsivaizduojant naršyklėje. Peržiūrink siuntėjo antraštės, SPF/DMARC, Punycode panašumus ir pavojingus nuostolius be serverio įkelių.">
+  <link rel="canonical" href="https://isthisemailfake.maharashtraboardsolutions.net/lt/">
+  <link rel="alternate" hreflang="x-default" href="https://isthisemailfake.maharashtraboardsolutions.net/">
+  <link rel="alternate" hreflang="en" href="https://isthisemailfake.maharashtraboardsolutions.net/">
+  <link rel="alternate" hreflang="es" href="https://isthisemailfake.maharashtraboardsolutions.net/es/">
+  <link rel="alternate" hreflang="pt" href="https://isthisemailfake.maharashtraboardsolutions.net/pt/">
+  <link rel="alternate" hreflang="fr" href="https://isthisemailfake.maharashtraboardsolutions.net/fr/">
+  <link rel="alternate" hreflang="de" href="https://isthisemailfake.maharashtraboardsolutions.net/de/">
+  <link rel="alternate" hreflang="it" href="https://isthisemailfake.maharashtraboardsolutions.net/it/">
+  <link rel="alternate" hreflang="nl" href="https://isthisemailfake.maharashtraboardsolutions.net/nl/">
+  <link rel="alternate" hreflang="pl" href="https://isthisemailfake.maharashtraboardsolutions.net/pl/">
+  <link rel="alternate" hreflang="ro" href="https://isthisemailfake.maharashtraboardsolutions.net/ro/">
+  <link rel="alternate" hreflang="cs" href="https://isthisemailfake.maharashtraboardsolutions.net/cs/">
+  <link rel="alternate" hreflang="hu" href="https://isthisemailfake.maharashtraboardsolutions.net/hu/">
+  <link rel="alternate" hreflang="el" href="https://isthisemailfake.maharashtraboardsolutions.net/el/">
+  <link rel="alternate" hreflang="sv" href="https://isthisemailfake.maharashtraboardsolutions.net/sv/">
+  <link rel="alternate" hreflang="da" href="https://isthisemailfake.maharashtraboardsolutions.net/da/">
+  <link rel="alternate" hreflang="fi" href="https://isthisemailfake.maharashtraboardsolutions.net/fi/">
+  <link rel="alternate" hreflang="no" href="https://isthisemailfake.maharashtraboardsolutions.net/no/">
+  <link rel="alternate" hreflang="sk" href="https://isthisemailfake.maharashtraboardsolutions.net/sk/">
+  <link rel="alternate" hreflang="bg" href="https://isthisemailfake.maharashtraboardsolutions.net/bg/">
+  <link rel="alternate" hreflang="hr" href="https://isthisemailfake.maharashtraboardsolutions.net/hr/">
+  <link rel="alternate" hreflang="sr" href="https://isthisemailfake.maharashtraboardsolutions.net/sr/">
+  <link rel="alternate" hreflang="uk" href="https://isthisemailfake.maharashtraboardsolutions.net/uk/">
+  <link rel="alternate" hreflang="ru" href="https://isthisemailfake.maharashtraboardsolutions.net/ru/">
+  <link rel="alternate" hreflang="zh" href="https://isthisemailfake.maharashtraboardsolutions.net/zh/">
+  <link rel="alternate" hreflang="ja" href="https://isthisemailfake.maharashtraboardsolutions.net/ja/">
+  <link rel="alternate" hreflang="ko" href="https://isthisemailfake.maharashtraboardsolutions.net/ko/">
+  <link rel="alternate" hreflang="vi" href="https://isthisemailfake.maharashtraboardsolutions.net/vi/">
+  <link rel="alternate" hreflang="th" href="https://isthisemailfake.maharashtraboardsolutions.net/th/">
+  <link rel="alternate" hreflang="id" href="https://isthisemailfake.maharashtraboardsolutions.net/id/">
+  <link rel="alternate" hreflang="ms" href="https://isthisemailfake.maharashtraboardsolutions.net/ms/">
+  <link rel="alternate" hreflang="tl" href="https://isthisemailfake.maharashtraboardsolutions.net/tl/">
+  <link rel="alternate" hreflang="ar" href="https://isthisemailfake.maharashtraboardsolutions.net/ar/">
+  <link rel="alternate" hreflang="fa" href="https://isthisemailfake.maharashtraboardsolutions.net/fa/">
+  <link rel="alternate" hreflang="tr" href="https://isthisemailfake.maharashtraboardsolutions.net/tr/">
+  <link rel="alternate" hreflang="he" href="https://isthisemailfake.maharashtraboardsolutions.net/he/">
+  <link rel="alternate" hreflang="ku" href="https://isthisemailfake.maharashtraboardsolutions.net/ku/">
+  <link rel="alternate" hreflang="sw" href="https://isthisemailfake.maharashtraboardsolutions.net/sw/">
+  <link rel="alternate" hreflang="af" href="https://isthisemailfake.maharashtraboardsolutions.net/af/">
+  <link rel="alternate" hreflang="am" href="https://isthisemailfake.maharashtraboardsolutions.net/am/">
+  <link rel="alternate" hreflang="az" href="https://isthisemailfake.maharashtraboardsolutions.net/az/">
+  <link rel="alternate" hreflang="sl" href="https://isthisemailfake.maharashtraboardsolutions.net/sl/">
+  <link rel="alternate" hreflang="lt" href="https://isthisemailfake.maharashtraboardsolutions.net/lt/">
+  <link rel="alternate" hreflang="lv" href="https://isthisemailfake.maharashtraboardsolutions.net/lv/">
+  <link rel="alternate" hreflang="et" href="https://isthisemailfake.maharashtraboardsolutions.net/et/">
+  <link rel="alternate" hreflang="ur" href="https://isthisemailfake.maharashtraboardsolutions.net/ur/">
+  <link rel="alternate" hreflang="bn" href="https://isthisemailfake.maharashtraboardsolutions.net/bn/">
+  <link rel="alternate" hreflang="my" href="https://isthisemailfake.maharashtraboardsolutions.net/my/">
+  <link rel="alternate" hreflang="km" href="https://isthisemailfake.maharashtraboardsolutions.net/km/">
+  <link rel="alternate" hreflang="lo" href="https://isthisemailfake.maharashtraboardsolutions.net/lo/">
+  <link rel="alternate" hreflang="kk" href="https://isthisemailfake.maharashtraboardsolutions.net/kk/">
+  <link rel="alternate" hreflang="uz" href="https://isthisemailfake.maharashtraboardsolutions.net/uz/">
+  <link rel="alternate" hreflang="ps" href="https://isthisemailfake.maharashtraboardsolutions.net/ps/">
+  <link rel="alternate" hreflang="si" href="https://isthisemailfake.maharashtraboardsolutions.net/si/">
+  <link rel="alternate" hreflang="zu" href="https://isthisemailfake.maharashtraboardsolutions.net/zu/">
+  <link rel="alternate" hreflang="yo" href="https://isthisemailfake.maharashtraboardsolutions.net/yo/">
+  <link rel="alternate" hreflang="ha" href="https://isthisemailfake.maharashtraboardsolutions.net/ha/">
+  <link rel="alternate" hreflang="ig" href="https://isthisemailfake.maharashtraboardsolutions.net/ig/">
+  <link rel="alternate" hreflang="so" href="https://isthisemailfake.maharashtraboardsolutions.net/so/">
+  <link rel="alternate" hreflang="is" href="https://isthisemailfake.maharashtraboardsolutions.net/is/">
+  <link rel="alternate" hreflang="ca" href="https://isthisemailfake.maharashtraboardsolutions.net/ca/">
+  <link rel="alternate" hreflang="eu" href="https://isthisemailfake.maharashtraboardsolutions.net/eu/">
+  <link rel="alternate" hreflang="gl" href="https://isthisemailfake.maharashtraboardsolutions.net/gl/">
+  <link rel="alternate" hreflang="cy" href="https://isthisemailfake.maharashtraboardsolutions.net/cy/">
+  <link rel="alternate" hreflang="ga" href="https://isthisemailfake.maharashtraboardsolutions.net/ga/">
+  <link rel="alternate" hreflang="ka" href="https://isthisemailfake.maharashtraboardsolutions.net/ka/">
+  <link rel="alternate" hreflang="hy" href="https://isthisemailfake.maharashtraboardsolutions.net/hy/">
+  <link rel="alternate" hreflang="mn" href="https://isthisemailfake.maharashtraboardsolutions.net/mn/">
+  <link rel="alternate" hreflang="bs" href="https://isthisemailfake.maharashtraboardsolutions.net/bs/">
+  <link rel="alternate" hreflang="mk" href="https://isthisemailfake.maharashtraboardsolutions.net/mk/">
+  <link rel="alternate" hreflang="sq" href="https://isthisemailfake.maharashtraboardsolutions.net/sq/">
+  <link rel="alternate" hreflang="be" href="https://isthisemailfake.maharashtraboardsolutions.net/be/">
+  <link rel="alternate" hreflang="xh" href="https://isthisemailfake.maharashtraboardsolutions.net/xh/">
+  <link rel="alternate" hreflang="rw" href="https://isthisemailfake.maharashtraboardsolutions.net/rw/">
+  <meta property="og:type" content="website">
+  <meta property="og:title" content="Ar šis el. paštas nebejokas? Instančių phishingo ir skamba patikrinimas">
+  <meta property="og:description" content="Išsiaiškink išsiaiškiai, ar el. paštas yra nebejimas, spoofingas arba phishingas įsivaizduojant naršyklėje. Peržiūrink siuntėjo antraštės, SPF/DMARC, Punycode panašumus ir pavojingus nuostolius be serverio įkelių.">
+  <meta property="og:url" content="https://isthisemailfake.maharashtraboardsolutions.net/lt/">
+  <meta property="og:image" content="https://isthisemailfake.maharashtraboardsolutions.net/assets/og-image.png">
+  <meta name="twitter:card" content="summary_large_image">
+  <link rel="icon" type="image/svg+xml" href="/assets/favicon.svg">
+  <link rel="manifest" href="/manifest.webmanifest">
+  <meta name="theme-color" content="#312e81">
+  <link rel="stylesheet" href="/assets/css/styles.css">
+  <script>window.EMAIL_UI = {"themeLight": "Pakeisti į žalias režimą", "themeDark": "Pakeisti į tamsų režimą", "copied": "Skelbta!", "readyTitle": "Įveskite el. paštą, antraštę arba pasirinkite standartinį scenarijų", "readyDetail": "Vykdo 100% jūsų naršyklėje. Nuliestus įkaitinimus į bet kurį serverį.", "verdictLegit": "VERITABLESIAI GERAS", "detailLegit": "Siuntėjo domenas, DNS būklė, nuorodos ir žodžiai rodo žemesnį phishing riziką.", "verdictFake": "VERITABLESIAI PALŠVENTIS / PHISHING", "detailFake": "Atlikti kelios svorio palšinimo, homografinis, nuorodos nesutrumpimas arba autentifikavimo nepavykusiai įvykdytos problemas.", "verdictSuspicious": "SUSIŽINOJAMAS / PAŽINTIS", "detailSuspicious": "Pastaba: rekomenduojama peržiūrėti siuntėjo susijimą, trūkstančius DNS politikus arba spėjimo ženklus prieš spaudant mygtuką."};</script>
+  <script type="application/ld+json">{"@context": "https://schema.org", "@graph": [{"@type": "WebSite", "@id": "https://isthisemailfake.maharashtraboardsolutions.net/#website", "name": "IsThisEmailFake", "url": "https://isthisemailfake.maharashtraboardsolutions.net/", "inLanguage": "lt"}, {"@type": "ImageObject", "@id": "https://isthisemailfake.maharashtraboardsolutions.net/#ogimage", "url": "https://isthisemailfake.maharashtraboardsolutions.net/assets/og-image.png", "width": 1200, "height": 630}, {"@type": "WebPage", "@id": "https://isthisemailfake.maharashtraboardsolutions.net/lt/#webpage", "url": "https://isthisemailfake.maharashtraboardsolutions.net/lt/", "name": "Ar šis el. paštas nebejokas? Instančių phishingo ir skamba patikrinimas", "inLanguage": "lt", "isPartOf": {"@id": "https://isthisemailfake.maharashtraboardsolutions.net/#website"}, "primaryImageOfPage": {"@id": "https://isthisemailfake.maharashtraboardsolutions.net/#ogimage"}, "datePublished": "2026-12-11", "dateModified": "2026-12-11", "description": "Išsiaiškink išsiaiškiai, ar el. paštas yra nebejimas, spoofingas arba phishingas įsivaizduojant naršyklėje. Peržiūrink siuntėjo antraštės, SPF/DMARC, Punycode panašumus ir pavojingus nuostolius be serverio įkelių."}, {"@type": "BreadcrumbList", "@id": "https://isthisemailfake.maharashtraboardsolutions.net/lt/#breadcrumb", "itemListElement": [{"@type": "ListItem", "position": 1, "name": "Pradinis", "item": "https://isthisemailfake.maharashtraboardsolutions.net/lt/"}]}, {"@type": "WebApplication", "@id": "https://isthisemailfake.maharashtraboardsolutions.net/lt/#app", "name": "Ar šis el. paštas nebejokas? Kliento pusėje phishingo ir skamba analizė", "url": "https://isthisemailfake.maharashtraboardsolutions.net/lt/", "inLanguage": "lt", "applicationCategory": "SecurityApplication", "operatingSystem": "All", "featureList": ["100% client-side fake email and phishing analyzer", "RFC 822 header, SPF, DKIM, and DMARC parser", "Punycode (xn--) and Cyrillic homograph spoofing detector", "Live Cloudflare 1.1.1.1 DoH sender domain DNS check"], "offers": {"@type": "Offer", "price": "0", "priceCurrency": "USD"}, "description": "Išsiaiškink išsiaiškiai, ar el. paštas yra nebejimas, spoofingas arba phishingas įsivaizduojant naršyklėje. Peržiūrink siuntėjo antraštės, SPF/DMARC, Punycode panašumus ir pavojingus nuostolius be serverio įkelių."}, {"@type": "HowTo", "@id": "https://isthisemailfake.maharashtraboardsolutions.net/lt/#howto", "name": "Kaip Patikrinti, Ar El. Paštas yra Valstomas arba Valstybinis per Trys Žingsnius", "step": [{"@type": "HowToStep", "position": 1, "name": "1", "text": "Įveskite siuntėjo parodytinę vardą, From el. paštą, Reply-To, tėtikles ir laiško kūną į Quick Check, arba perkelti į Raw Header / .eml Paste norėdami parodyti Gmail ar Outlook šaltinio antraštės įrašus."}, {"@type": "HowToStep", "position": 2, "name": "2", "text": "Spustelėkite Analyze Email, kad peržiūrėtumėte identiteto sutelkimą, Punycode homografijas, Authentication-Results, gyvenuos 1.1.1.1 SPF/DMARC DNS įrašus ir išsiaiškintų nuorodų destinacijas vienu metu."}, {"@type": "HowToStep", "position": 3, "name": "3", "text": "Peržiūrėkite 0 iki 100 rizikos balą ir žymimus raudonios žymės, tada kopijuokite forenzinį ataskaitą IT papildymui arba praneškite parengtos phishing bez kiekvieno šaknies nuolatinio spąstiaus."}]}, {"@type": "FAQPage", "@id": "https://isthisemailfake.maharashtraboardsolutions.net/lt/#faq", "mainEntity": [{"@type": "Question", "name": "Kaip išsiaiškinti, ar el. laiškas yra valstybinis arba phishing?", "acceptedAnswer": {"@type": "Answer", "text": "Patikrink penkias detales prieš spaudžiamas mygtuką: patikrink, ar teisingas From domenas po @ simbolio atitinka oficialios įmonės svetainės, o ne panašų kaip paypa1.com arba @gmail.com adresą, patikrink, ar Reply-To nurodo kitą vietą, paspaudykite arba praleiskite per nuorodos patikrinimo įrankį, patikrink SPF/DKIM/DMARC atitikusius viršutiniuose antrašte ir laikykite 24-valandos užrakimo anciau ar OTP užklausų kaip didelių žalingosios ženklų."}}, {"@type": "Question", "name": "Ar galite išmokoti tiksiant tik atsidarius laišką?", "acceptedAnswer": {"@type": "Answer", "text": "Paprastai atidarydamas paprastą laišką modernioje Gmail, Outlook arba Apple Mail sistemoje, jūsų įrenginys paprastai neįsijungiamas į inficiją patį. Skambėjimai sėkmingi, kai paspaudžiate šaltelį, skirtą paslaugų arba kartų numatyti slaptažodžius arba kortelės numerus, atidariate nusikankstinius prietaisymus, tokius kaip .html arba makro dokumentus, įkeliate atstumos sekmėjų pikselius, patvirtinant jūsų aktyvų adresą, arba skambinamate į valstybinį neįgalią skambinimo numerį, nurodytą laiškyje."}}, {"@type": "Question", "name": "Kaip išsiaiškinti, ar PayPal arba Google laiškas yra patikimas?", "acceptedAnswer": {"@type": "Answer", "text": "Autentiškos PayPal laiškai atsiranda tikrai iš @paypal.com (arba patvirtinamos regioninės subdomenos) ir niekada jūsų neprasaujame slaptažodžių arba kreditinių kortelių iš išorės nuorodos, o tikrai Google saugumo pranešimai atsiranda iš @google.com arba @accounts.google.com, o ne .xyz domenų arba valstybinio taisyklės strike portalų. Įklijuokite žinutę arba antraštės įmokes į mūsų konsolę, kad automatiškai patikrintumėte domeno raštingumą, DKIM susiejimą ir nuorodų pasiekimus."}}, {"@type": "Question", "name": "Ar laiškų antraškai gali būti pateikti nepakankamai, ir ar pateikto nepakankamai laiško reiškia, kad aš buvau iššūkstęs?", "acceptedAnswer": {"@type": "Answer", "text": "Taip, bazinės From parodybos antraštės ir netvirtintos įgaliojimo laukai gali būti išsiaiškinti, jei domenas neturi šūkstamos SPF ir DMARC p=reject įgaliojimo, tačiau gaudinė poškaitiška laiška ne reiškia, kad jūsų įvesties laukelis buvo išpirštintos. Atakėjai tik išsiaiškino siuntėjo etiketę, kad pamirštų brendą arba ir jūsų savęs; patikrinkite Received relay žingsnius ir Authentication-Results, kad parodytų teisingą pradedantį serverio IP."}}, {"@type": "Question", "name": "Kaip patikrinti SPF, DKIM ir DMARC įrašus siuntėjo domenui?", "acceptedAnswer": {"@type": "Answer", "text": "Įveskite bet kurią domeną arba el. pašto adresą į mūsų Siuntėjo domeno SPF & DMARC tyrimo arba pagrindinį analizės įrankį. Alatą paleidžia gyvenu DNS-over-HTTPS užklausos priešingai Cloudflare 1.1.1.1, kad peržiūrėtų išdėstytus MX el. pašto serverius, v=spf1 autorizacijos eilutes, _dmarc politikas (p=reject, quarantine arba none) ir paprastos DKIM pasirinkimo įrašų įrašus sekundėms."}}, {"@type": "Question", "name": "Kas yra išmokamos arba „burner“ (nuošalios) el. pašto adresai, ir ar jie gali būti atžvilgiuivami?", "acceptedAnswer": {"@type": "Answer", "text": "Vartojimo arba laikino pašto dėžė yra trumpalaikė laikina pašto dėžė, kuriama domenuose, pavyzdžiui, mailinator.com, guerrillamail.com arba 10minutemail.com, kad būtų galima gauti vienkartinį registracijos laišką, nesireikalingi atskleisti tikro adresu. Mūsų vienkartinio el. pašto tikrinimas iškviečia 300+ vienkartinių domenų ir privatumo relėjų sąrašą iškart, nors daugina laikinų teikėjų automatiškai trina žinutes ir negali būti patikimai atvesta iki asmens be teikėjo ar įstatymo tvarkos įstaigų įrašų."}}, {"@type": "Question", "name": "Kaip IsThisEmailFake apsaugo mano privatumą atitikmenčiai MxToolbox ar Mail-Tester?", "acceptedAnswer": {"@type": "Answer", "text": "Serverio įrenginiai reikalaujamos kietos el. pašto antraštės įkėlimas arba šaknįsiant įdomius laiškus į išorės el. pašto dėžutę, išskleidžiant sensitifinę finansines, asmens arba korporacines PII duomenis ir pakeičiant originalaus SPF/Return-Path maršrutą. IsThisEmailFake išsiaiškinia antraštės, teksto ir hiperlentelių struktūrą tiesiogiai jūsų naršyklės lange, siunčiant tik domeno lygmens DNS tyrimus į 1.1.1.1."}}, {"@type": "Question", "name": "Kaip pranešti apie scam ar phishing el. pašto adresą?", "acceptedAnswer": {"@type": "Answer", "text": "Neatsakyk siuntėjai ir nepaspaudok nušalinkimo nuorų pašalinktos el. pašto pranešimus, suspected phishing. Pirmiausia naudokite „Report Phishing“ ar „Report Spam“ Gmail ar Outlook įrankis, nukopijuokte originalų laišką kaip prietachą ir siųskite į impersonuojančios įmonės tinklo paštą (pvz., phishing@paypal.com), o taip pat užpildykite oficialų scam ataskaitą U.S. Federal Trade Commission at ReportFraud.ftc.gov, UK NCSC at report@phishing.gov.uk arba savo šalies siberkriminalumo portalį."}}]}]}</script>
+</head>
+<body>
+  <header class="topbar">
+    <div class="topbar-inner">
+      <a href="/lt/" class="brand"><svg class="brand-icon" viewBox="0 0 64 64" fill="none" aria-hidden="true"><rect width="64" height="64" rx="16" fill="#312e81"/><path d="M32 10L50 17V31C50 42.5 42.2 50.8 32 54C21.8 50.8 14 42.5 14 31V17L32 10Z" fill="#4338ca" stroke="#faf9f5" stroke-width="2.5"/><rect x="20" y="23" width="24" height="17" rx="3" fill="#faf9f5"/><path d="M21 24.5L32 33L43 24.5" stroke="#312e81" stroke-width="2.6" stroke-linecap="round" stroke-linejoin="round"/><circle cx="44" cy="42" r="8" fill="#047857" stroke="#faf9f5" stroke-width="2"/><path d="M40.5 42L43 44.5L47.8 39.5" stroke="#ffffff" stroke-width="2.2" stroke-linecap="round" stroke-linejoin="round"/></svg><span>IsThisEmailFake</span></a>
+      <nav id="mainNav" class="nav-links" aria-label="Primary navigation">
+        <a href="/lt/" aria-current="page">Pradinis</a>
+        <a href="/tools/">Alatų</a>
+        <a href="/email-header-analyzer/">Antraštės</a>
+        <a href="/phishing-link-checker/">Nuorodos patikrinimas</a>
+        <a href="/contact/">Kontaktai</a>
+      </nav>
+      <div class="topbar-controls">
+        <label class="sr-only" for="langSelect">Kalba</label><select id="langSelect" class="lang-select" aria-label="Kalba"><option value="en">English</option>
+            <option value="es">Español</option>
+            <option value="pt">Português</option>
+            <option value="fr">Français</option>
+            <option value="de">Deutsch</option>
+            <option value="it">Italiano</option>
+            <option value="nl">Nederlands</option>
+            <option value="pl">Polski</option>
+            <option value="ro">Română</option>
+            <option value="cs">Čeština</option>
+            <option value="hu">Magyar</option>
+            <option value="el">Ελληνικά</option>
+            <option value="sv">Svenska</option>
+            <option value="da">Dansk</option>
+            <option value="fi">Suomi</option>
+            <option value="no">Norsk</option>
+            <option value="sk">Slovenčina</option>
+            <option value="bg">Български</option>
+            <option value="hr">Hrvatski</option>
+            <option value="sr">Српски</option>
+            <option value="uk">Українська</option>
+            <option value="ru">Русский</option>
+            <option value="zh">中文</option>
+            <option value="ja">日本語</option>
+            <option value="ko">한국어</option>
+            <option value="vi">Tiếng Việt</option>
+            <option value="th">ภาษาไทย</option>
+            <option value="id">Bahasa Indonesia</option>
+            <option value="ms">Bahasa Melayu</option>
+            <option value="tl">Filipino</option>
+            <option value="ar">العربية</option>
+            <option value="fa">فارسی</option>
+            <option value="tr">Türkçe</option>
+            <option value="he">עברית</option>
+            <option value="ku">Kurdî</option>
+            <option value="sw">Kiswahili</option>
+            <option value="af">Afrikaans</option>
+            <option value="am">አማርኛ</option>
+            <option value="az">Azərbaycanca</option>
+            <option value="sl">Slovenščina</option>
+            <option value="lt" selected>Lietuvių</option>
+            <option value="lv">Latviešu</option>
+            <option value="et">Eesti</option>
+            <option value="ur">اردو</option>
+            <option value="bn">বাংলা</option>
+            <option value="my">မြန်မာ</option>
+            <option value="km">ខ្មែរ</option>
+            <option value="lo">ລາວ</option>
+            <option value="kk">Қазақша</option>
+            <option value="uz">Oʻzbekcha</option>
+            <option value="ps">پښتو</option>
+            <option value="si">සිංහල</option>
+            <option value="zu">isiZulu</option>
+            <option value="yo">Yorùbá</option>
+            <option value="ha">Hausa</option>
+            <option value="ig">Igbo</option>
+            <option value="so">Soomaali</option>
+            <option value="is">Íslenska</option>
+            <option value="ca">Català</option>
+            <option value="eu">Euskara</option>
+            <option value="gl">Galego</option>
+            <option value="cy">Cymraeg</option>
+            <option value="ga">Gaeilge</option>
+            <option value="ka">ქართული</option>
+            <option value="hy">Հայերեն</option>
+            <option value="mn">Монгол</option>
+            <option value="bs">Bosanski</option>
+            <option value="mk">Македонски</option>
+            <option value="sq">Shqip</option>
+            <option value="be">Беларуская</option>
+            <option value="xh">isiXhosa</option>
+            <option value="rw">Kinyarwanda</option></select>
+        <button type="button" id="themeBtn" class="icon-btn" aria-label="Pakeisti į tamsų režimą"><svg id="sunIcon" width="18" height="18" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" hidden aria-hidden="true"><circle cx="12" cy="12" r="4"/><path d="M12 2v2m0 16v2M4.93 4.93l1.41 1.41m11.32 11.32l1.41 1.41M2 12h2m16 0h2M4.93 19.07l1.41-1.41m11.32-11.32l1.41-1.41"/></svg><svg id="moonIcon" width="18" height="18" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="M21 12.79A9 9 0 1 1 11.21 3 7 7 0 0 0 21 12.79z"/></svg></button>
+        <button type="button" id="navToggle" class="icon-btn nav-toggle" aria-expanded="false" aria-controls="mainNav" aria-label="Toggle menu">&#9776;</button>
+      </div>
+    </div>
+  </header>
+  <main class="container">
+    <header class="hero-compact">
+      <h1>Ar šis el. paštas nebejokas? Kliento pusėje phishingo ir skamba analizė</h1>
+      <p class="hero-sub">Patikrinkite siuntėjo identitetą, SPF/DKIM/DMARC antrašteles, Punycode homografus ir paslėptus nuorodas lokaaliai naršyklėje be privatumo el. pašto įkėlimo.</p>
+    </header>
+      <nav class="mode-pills" aria-label="Email forensic tools">
+        <a href="/" class="pill-link active" aria-current="page">Nebejokas el. paštas</a>
+        <a href="/email-header-analyzer/" class="pill-link">El. pašto antraštės analizė</a>
+        <a href="/phishing-link-checker/" class="pill-link">Phishing nuorodos patikrinimas</a>
+        <a href="/sender-domain-spf-dmarc-check/" class="pill-link">SPF &amp; DMARC peržiūra</a>
+        <a href="/disposable-email-checker/" class="pill-link">Pakankamasis laisumas patikrinti el. paštą</a>
+        <a href="/fake-email-examples/" class="pill-link">Palsyginamos el. pašto atvejai</a>
+        <a href="/spam-score-checker/" class="pill-link">Spam įvertinimo skaičiuoklis</a>
+      </nav>
+      <section id="emailConsole" class="email-console" aria-live="polite">
+        <div class="console-toolbar">
+          <div class="mode-tabs" role="tablist" aria-label="Analizės įvesties režimas">
+            <button type="button" id="quickModeBtn" class="tab-btn active" role="tab" aria-selected="true" aria-controls="quickModePanel">Papildoma patikra</button>
+            <button type="button" id="rawModeBtn" class="tab-btn" role="tab" aria-selected="false" aria-controls="rawModePanel">Rude / .eml įvestis</button>
+          </div>
+          <div class="preset-bar">
+            <span class="preset-label">Testinis presetas:</span>
+            <button type="button" id="presetPaypalBtn" class="preset-btn">PayPal spoofing</button>
+            <button type="button" id="presetGoogleBtn" class="preset-btn">Palsyginamas Google TOS</button>
+            <button type="button" id="presetLegitBtn" class="preset-btn">Teisus išsaugojimas</button>
+          </div>
+        </div>
+
+        <div id="quickModePanel">
+          <div class="ctrl-grid">
+            <div class="ctrl-box">
+              <label for="efDisplayName">Vardas</label>
+              <input id="efDisplayName" type="text" class="text-input" placeholder="Pvz. PayPal sągūna saugumas">
+            </div>
+            <div class="ctrl-box">
+              <label for="efFromEmail">El. pašto adresas</label>
+              <input id="efFromEmail" type="text" class="text-input" placeholder="Pvz. service@paypa1-secure-billing.com">
+            </div>
+            <div class="ctrl-box">
+              <label for="efReplyTo">Atsakymo adresas (Pasirengtis)</label>
+              <input id="efReplyTo" type="text" class="text-input" placeholder="Pvz. support-desk@gmail.com">
+            </div>
+          </div>
+          <div class="ctrl-box" style="margin-bottom:10px;">
+            <label for="efSubject">El. pašto tema</label>
+            <input id="efSubject" type="text" class="text-input" placeholder="Pvz. URGENT: Jūsų sąskaita apribojama per 24 valandas">
+          </div>
+          <div class="ctrl-box">
+            <label for="efBody">El. pašto telo arba HTML nuorodos</label>
+            <textarea id="efBody" class="text-area" rows="4" placeholder="Įklijuokite šį el. pašto kopiją, mokėjimo nuorodas ar HTML ankstesnes įrašus čia..."></textarea>
+          </div>
+        </div>
+
+        <div id="rawModePanel" hidden>
+          <div class="ctrl-box">
+            <label for="efRawInput">Visų el. pašto antraštės antraštės ar .eml šaltinio (Rodyti originalų)</label>
+            <textarea id="efRawInput" class="text-area" rows="7" placeholder="Įklijuokite Authentication-Results, Received eilutes, From, Return-Path, DKIM-Signature ir žinutę..."></textarea>
+          </div>
+        </div>
+
+        <div class="action-row" style="margin-top:12px;">
+          <button type="button" id="efAnalyzeBtn" class="btn btn-primary">Analizuoti el. paštą</button>
+          <button type="button" id="efClearBtn" class="btn btn-secondary">Išvalyti</button>
+          <button type="button" id="efCopyReportBtn" class="btn btn-secondary">Kopijuoti Forensic Reportą</button>
+        </div>
+
+        <div class="verdict-row">
+          <div class="verdict-left">
+            <span id="efVerdictOrb" class="status-orb" aria-hidden="true"></span>
+            <div>
+              <h2 id="efVerdictTitle" class="verdict-title">Įveskite el. paštą, antraštę arba pasirinkite standartinį scenarijų</h2>
+              <p id="efVerdictDetail" class="verdict-detail">Vykdo 100% jūsų naršyklėje. Nuliestus įkaitinimus į bet kurį serverį.</p>
+            </div>
+          </div>
+        </div>
+
+        <div class="score-meter">
+          <div class="score-meter-head">
+            <span>Kompozitinio Phishing Risk Score</span>
+            <span id="efRiskScoreVal">0 / 100</span>
+          </div>
+          <div class="score-bar" aria-hidden="true">
+            <div id="efRiskBarFill" class="score-fill"></div>
+          </div>
+        </div>
+
+        <div class="kpi-grid">
+          <div id="efKpiScoreCard" class="kpi-card">
+            <div class="kpi-label">Risk Score</div>
+            <div id="efKpiScoreVal" class="kpi-val">Ready</div>
+            <div id="efKpiScoreSub" class="kpi-sub">0 to 100 scale</div>
+          </div>
+          <div id="efKpiIdentityCard" class="kpi-card">
+            <div class="kpi-label">Siuntėjo Identity</div>
+            <div id="efKpiIdentityVal" class="kpi-val">Ready</div>
+            <div id="efKpiIdentitySub" class="kpi-sub">Display vs From</div>
+          </div>
+          <div id="efKpiAuthCard" class="kpi-card">
+            <div class="kpi-label">Header &amp; DNS Auth</div>
+            <div id="efKpiAuthVal" class="kpi-val">Ready</div>
+            <div id="efKpiAuthSub" class="kpi-sub">SPF, DKIM, DMARC</div>
+          </div>
+          <div id="efKpiLinksCard" class="kpi-card">
+            <div class="kpi-label">Links &amp; Phishing Cues</div>
+            <div id="efKpiLinksVal" class="kpi-val">Ready</div>
+            <div id="efKpiLinksSub" class="kpi-sub">URLs and phrasing</div>
+          </div>
+        </div>
+
+        <div class="forensic-panels">
+          <div class="forensic-box">
+            <h3>Forensic Signals &amp; Red Flags</h3>
+            <div id="efFindingsList" class="finding-list"></div>
+          </div>
+          <div class="forensic-box">
+            <h3>Live 1.1.1.1 Sender Domain DNS</h3>
+            <div id="efDnsCheckBox"></div>
+            <h3 style="margin-top:16px;">Extracted Link Inspection</h3>
+            <div id="efLinksBox" class="link-list"></div>
+          </div>
+        </div>
+
+        <div class="forensic-box" style="margin-top:14px;">
+          <h3>Copyable Triage Summary</h3>
+          <pre id="efReportPre" class="code-box">Vykdyti analizę arba paspauskite testų presetą viršuje, kad sugeneruotų kopijuojamą forensicų ataskaitą.</pre>
+        </div>
+
+        <p class="privacy-sla">Vykdo 100% jūsų naršyklės lange naudojant lokalų analizę ir Cloudflare 1.1.1.1 DNS atlikimo atstovus (DoH) užklausas. Nuliestus .eml failus, nuliestus serverio įrašymą, nuliestus CAPTCHA.</p>
+      </section>
+      <div class="ad-reserve" aria-label="Advertisement slot reserve"><span>Ad-Safe Forensic Workspace</span></div>
+
+      <section class="content-card">
+        <p>Kai įgalioti pranešimas sako, kad jūsų banko sąskaita užblokuota, PayPal sąskaita užsako įsipareigojinaną mokėjimą, arba Google Terms of Service pranešimas įsipareigojina autoriškos teisės nutraukimą, įvesti ar šis el. laiškas nebeautentikas ar ieškoti scam el. laiško patikslėtojaus dažnai prasideda tiesiai iki B2B didelės poštos siuntimo patikslėtojų. Dauguma top search results tikrinia tik, ar įvestis egzistuoja pardavimų išoriniam tinklo siejimu, arba jie reikalauj įkelti raw .eml failus ir nukreipyti privatumo banko ar medicinos korrespondenciją trečiosios šios pusės serveriams. IsThisEmailFake paverčia tokių paveikslų modelį atvirkščiu, vykdant pilną phishing el. laiškų forensicų tyrimą tiesiogiai jūsų naršyklės lange su nuliu serverių nukrypimais, nuliu nukreipimais ir nuliu CAPTCHA sienų.</p>
+      </section>
+
+      <article class="content-card">
+        <h2>Kaip veikia naršyklės pusės phishing ir valstybinio el. pašto forenzikos</h2>
+        <p>Pasitikrinant nebeautentį laišką, patikrinkite daugiau nei tik rašos klaidas. Moderni phishing kitai be problemų pergalioja gramatūros patikrinimus, o atvaizduojant pažymiusius domenus, panaudojant nemokamų el. pašto Reply-To laukus ir uždavinį prisijungti prie nustatymo portale per įžeidamus nuorodas.</p>
+
+        <h3>Šešių lygio el. pašto forenzikos matrica (Subjektyvas, Atributas, Reikšmė, Atestatas)</h3>
+        <p>Iš tiesų, remdamiesi vienu švelnes nuotaiką, mūsų analizė vertiną siuntėjo identitetą, Unicode homografijos trikčių, antstelio autentifikacijos stempelus, gyvenu DNS įrašus, nuorų integritetą ir psichologinius privalijimo įsitraukimus išsiaiškinantiesiems kartais. Šios nuotaikos lentelė aprašo kiekvieną Entitetą, Atributą, teisingą Reikšmę ir phishing patarį.</p>
+        <div class="table-wrap">
+          <table>
+            <thead>
+              <tr>
+                <th>Forenzinis subjektyvas</th>
+                <th>Išspekintos atributai</th>
+                <th>Teisėtina reikšmė</th>
+                <th>Valstybinis / phishing atestatas</th>
+              </tr>
+            </thead>
+            <tbody>
+              <tr><td><strong>Vardas iš Headerio</strong></td><td>Brand aligmentas ir Reply-To domeno paritas</td><td>Vardas brandas sutampa su oficialiu korporacinės domeno ir Reply-To host</td><td>PayPal ar CEO vardas su @gmail.com arba kitais nemokamais webmailo Reply-To</td></tr>
+              <tr><td><strong>Domeno rašyba ir Punycode</strong></td><td>ASCII substitutions (1/l, 0/o, rn/m) and xn, IDN labels</td><td>Tikslus registruojamas domenas (paypal.com, google.com, chase.com)</td><td>Panašūs domenai kaip paypa1-secure.com, goog1e.xyz, arba Kyrillikos а/о/е</td></tr>
+              <tr><td><strong>Antraštės autentifikacija (RFC 8601)</strong></td><td>Authentication-Results SPF, DKIM d= tagas ir DMARC vertinimas</td><td>spf=pass, dkim=pass, sutrumpinamas nuo From, dmarc=pass (p=reject)</td><td>spf=fail, softfail, dkim=none, arba DMARC sutrumpinimo neatitikimas</td></tr>
+              <tr><td><strong>Gyvenantis siuntėjas DNS (DoH 1.1.1.1)</strong></td><td>Publikuojami MX keitėjai, v=spf1 TXT, ir _dmarc TXT politika</td><td>Aktyvi MX serveriai, šviesus SPF (-all) ir įvykdomi DMARC</td><td>NXDOMAIN neįmanomas domenas, nuliai MX įrašai arba privalomo DMARC apsaugos nėra</td></tr>
+              <tr><td><strong>Įmestos nuorodos ir nukreipimai</strong></td><td>Matomas nuorodos tekstas priešingai nei raw href hostas, IP literai, trumpinukai</td><td>HTTPS nuoroda tiesiogiai į brando pagrindinį domeną</td><td>Ankstukas rodo paypal.com, o href nukreipia į bruto IP arba bit.ly įtampos</td></tr>
+              <tr><td><strong>Paklusdėjimasis ir socialinis inžinerijavimas</strong></td><td>Sąskaitos uždaviniai, OTP/seed frazės mokesčiai, kartų pamokos lūkesčiai</td><td>Neutralios ataskaitos arba portalio prisijungimo atsiliekinimai be rahas</td><td>24-valandinis užkraunimas, valstybinio sutarties įsivylimai arba 1-800 grąžinimo įtampos</td></tr>
+            </tbody>
+          </table>
+        </div>
+
+        <h3>Nuo serverio įkeltų laiškų patikrinėjų ir B2B patikrinėjų neprivalomos vartotojams</h3>
+        <p>Tradicinės antroslapių analizės įrangos, tokios kaip MxToolbox, reikalauja siųsti brutes antroslapių HTTP protokoliu į tūkstančius atstumų serverius, o daugelis vartotojų phishingo portalų prašo nukreipti šiuo metu įdomius laukinius į išorės laukinius. Nukreipus laukį, pradinio Return-Path ir SPF rezultatai tinka arba pakeičiami, paverciant autentišką diagnostiką į gąsdinamą gąsdį, o taip pat išsparningos sąskaitos, slaptažodžių atstatymo tokenai, namo adresai ir korporatinės sutarimų įvesties į išorės saugumos įrašus. Atvirkščiai, marketingo sąrašo validatorių, tokių kaip Hunter ar Verifalia, kiekvieną dieną priskiriamos kvotai, parodyti patvirtinimo kapus ir tik patikrinti SMTP laukinio egzistenciją, o ne ar siuntėjas impersonuoja Microsoftą, Amazoną arba savo mokestinės direktorių.</p>
+        <p>Atliekant visiškai lokaliai JavaScripte RFC 822 antraštės išplėtinį, Levenshtein brando atstumą, Unicodo skripto patikrinimą ir HTML nuorodos išsiaiškinimą, IsThisEmailFake užlieka jūsų privato korrespondencijos atžiūrą. Išoriniu tinklo užklausų siunčiamas tik minimalus DNS-over-HTTPS užklausas Cloudflare 1.1.1.1 norint gauti siuntėjo domeno viešą MX, TXT ir DMARC įrašą, niekada pašto kūno, gavėjo adresą arba subjekto eilutę.</p>
+
+        <h3>Darbo pavyzdys: Palsinės PayPal faktūros ir Homograph įsivylimų analizė</h3>
+        <p>Išsiaiškinkite vieną iš dažiausių skambutių, kurie įsinaikinasi ir asmeniniuose, ir verslo paštuose: paskaitos įsipareigojimu, priverčiantis paštų dėmesį neleistina paslaugos veiksmui. Spustelėkite PayPal Spoof test presetį konsolėje viršuje, kad pamatytumėte, kaip mūsų analizė dešimtmilijonais išsiaiškina daugiažingsnį impersonavimo įsipareigojimą milisekundėms. Šioje srityje pašto laukelyje parodyta „PayPal Account Security“ Display Name pavadinimas su paskaitos temos temos, priverčianti, kad jūsų paskyba bus ribojama per 24 valandas. Dažniausiai mobiliosios paštų programas paslėpia tą paštą, išsikartojant už to patogu etiketės pavadinimą, nusivylus įgyvendinčius greitai patikrinti žinutes.</p>
+        <p>Konsolė įvertindama meta duomenis, iškart išsiskiria penki skirtingi forensinių sutrikimai. Pirmiausia siuntėjo domenas yra paypa1-secure-biling.com, kur raidė l pakeista skaitmeniu 1, kad jis greitai pažiūrėjus atrodytų tą patį. Unicode variantuose atakavėjai eina dar toliau naudodami Punycode žymes, pavyzdžiui, xn,pypal-1qa.com, arba kirilicos simbolius, tokius kaip а (U+0430) ir о (U+043E), kurie beveik identiškai atrodo kaip lotyniški rašmenys be serifų šriftuose. Antras, „Reply-To“ antraštė nukreipia atsakymus į nemokamą @gmail.com dėžę, o ne į @paypal.com, tai klasikinis kredencialų ir sąskaitų faktūrų apgauliukų, kuriems nėra įeinančio maršrutizavimo suflifuotuose domenuose, ženklas. Trečia, tiesioginiai 1.1.1.1 DNS tikrinimai atskleidžia trūkstamus arba neegzistuojantį autentifikavimo politiką vienkartinių panašų domenų atveju. Ketvirtas, žinutės kūne yra paslėptas rausio IP adreso URL (http://198.51.100.42/webscr/login?redirect=https://paypal.com) po švaraus nuorodos teksto „paypal.com“. Galiausiai tekstas apima aukštesnio slėgio įtakinančias frazes, tokias kaip „per 24 valandas“, „neįgaliojusi prisijungimo bandymas“ ir „įveskite saugos kodą“, kad sukeltų impulsinį spustelėjimą. Sutvarkyti šie signalai įveda bendrą rizikos įvertinimą į LIKELY FAKE / PHISHING raudoną zoną.</p>
+
+        <h3>Suprasti SPF, DKIM, DMARC ir Return-Path sutapinimus</h3>
+        <p>Skaityti pagrindinius el. pašto antraštės skyrius prasminga prasminga, tačiau tris kriptografinių ir DNS standartų paaiškina neredaug daugiau nei 90 % špamų ir phishingo atakų. Sender Policy Framework (SPF) yra TXT įrašas, leidžiamas domeno savininku, nurodantis, kurie el. pašto serverio IP adresai leidžiami siųsti el. paštą jo vardu. DomainKeys Identified Mail (DKIM) prideda kriptografinę parenkę (DKIM-Signature su d= signer domain), kuri patikrina, kad el. pašto kūnas ir pagrindiniai antraštės skyrius buvo nepasikeitę per translatą. Domain-based Message Authentication, Reporting, and Conformance (DMARC) jungia abiejų patikrinimus kartu, reikalaujant, kad bent vienas iš SPF ar DKIM patikslintų matomas „From“ domeną gautiems priėmėjams, ir nustato el. pašto serveriams, ar reikia atmesti, kviečiai arba tik peržiūrėti praradus.</p>
+        <p>Teisūs žinutės ir skaitmeninių mokėjimų platformos dažnai naudoja trečiosios šiosios siuntimo infrastruktūrą, tokiu atveju slaptažodžio nuoroda (Return-Path) yra paslėptas, o matomas From adresas skiriasi. Šis atitikimas yra paprastas, kai DKIM sėkmingai įeina su d= parašais, atitinkančiais matomą brendos domeną, ir DMARC vertinamas kaip sėkmingą. Atvirkščiai, kai attackeris keltas From: orders@amazon.com, neturi Amazon DKIM privato raktų arba autorizuoto išsaugojimo IP adreso, Authentication-Results įsaugoja spf=fail ir dmarc=fail, leidžiant mūsų Email Header Analyzer neįgaliai pažinti šį klaidą.</p>
+
+        <h3>Verslo el. pašto įgaliojimas, Vardas parodymas ir Free-Webmail įsivylimai</h3>
+        <p>Ne viskas phishing atemptai remiasi įkeltos DNS įrašų klaidoms. Verslės pašto kompromisu (BEC) ir eksekutivių kartų scamų atveju attackeriai registruoja pilną @gmail.com arba @outlook.com pašto laukelį, kuris naturaliai pergauna Google ar Microsoft SPF ir DKIM patikrinimus, tada keičia matomas Display Name, kad tiktų sutelkti su jūsų įmonės CEO, HR direktoriumi arba mokestų teikėju. Nes mobilios pašto klientai dažnai paslėpia pagrindinį pašto adresą ir rodo tik draugišką vardą, greitai dirbantie darbuotojai greškai miskloja žinutę į įsigalį. IsThisEmailFake greitai aptinka šį taktišką, palyginus Display Name įmonės ir eksekutivio ženklus nemokamų tinklo teikėjų ir pažįstančius Reply-To nesutrumpimus, kurie silpnai nukreipiamas į attackerio kontroliuotą dropboxą.</p>
+        <p>Galite taip pat kombinuoti šį patikrinimą su mūsų specialiuose įrankiais, kai išsaugoja konkrečios ancamos įsitikinos. Jei nusipasteigoje pilną laiško šaltinio per Gmail „Show Original“ ar Outlook „View Message Source“, atvertame mūsio Email Header Analyzer įrankį, kad rekonstruojant kiekvieną Received relėjus nuo žemiau į viršų ir audituojant šaltinio sutrumpinimą. Kai tekste ar laiškyje yra viena šnipštyklingas nuoroda, jos saugiškai patikrinkite Phishing Link Checker įrankioje, kad išsiaiškintumėte Punycode, prisijungimo @-naudotojo informaciją maskinimą, nuorodos trumpinimus ir ankerio nesutrumpinimus be nuorodos nuorodos vizito. Norite patikrinti, ar pardavėjo domenas tikrai įvykdo anti-spoofing taisykles, arba patikrinti, ar el. paštas yra realus domeno lygmeniu? Paleiskite gyvenu Cloudflare 1.1.1.1 DoH patikrinimą Sender Domain SPF &amp; DMARC Lookup įrankioje, peržiūrėkite laikinas paštų užsienio patikrinimo rezultatus, audite promosiniame kopiju Spam Score Checker įrankioje, arba tyrinėkite gyvenamus PayPal, Google TOS, Microsoft 365 MFA ir DHL customs pastabos laiškų mūsio Palsyginamo laiško laboratorijoje.</p>
+
+        <h3>Ką daryti po patikrinimo, kad patikrintai nebejautos arba scam laiškas</h3>
+        <p>Po to, kai mūsų phishing el. pašto patikrinėja patvirtina spoofing&#x27;ą, homografijos trikčių ir el. pašto žymai, arba pasiekimo duomenų gavimą, neatsakyksi siuntėjai arba nepaspaudykite nušventinimo mygtuko mygtuko, kuri tik patvirtina, kad jūsų paštas aktyviai peržiūrimas. Pažymėk žinutę kaip phishing Gmail, Outlook arba Apple Mail įskiepių, kad teikėjai blokuotų išteklių kitiems gautojams. Jei jau spustelėjote šįsus nuorodą arba įvesti slaptažodį, tą slaptažodį tinkloje išskirto lange pasikeiskite įprastai, atšaukiate aktyvius sesijas, įgalinkite įrangos arba authenticator-io multi-factor authentication ir praneškite bankui, jei įvesti buvo mokėjimo duomenys. Galutiausiai, išsaugokite kopijuojamą forensicų ataskaitą ir siųskite oficialų ataskaitą impersonuojamajam įmonės abuse desk, JAV FTC svetainėje ReportFraud.ftc.gov arba jūsų lokalioje siberkriminės įstaigoje.</p>
+        <p>Mobileios ar Androido el. pašto programas reikalauja papildomų dėmesio, nes mažos ekrano atveju pilnos siuntėjo antraštės dažnai sumažinamos į draugišką siuntėjo pavadinimą. Prieš pasitikėdami neįgėstamai mokėjimo pranešimui, paketų pristatymo laikymo ar mokesčių ataskaitai, paspauskite ant siuntėjo pavadinimo, kad parodytų pilną siuntėjo el. pašto adresą, patikrinkite domeną po @ simbolio įrodantį subtilių keitimus ar nežinomus .xyz ir .top papildinius, o privalumus patikrinkite rankiniu būdu nukreipiantis į oficinę arba banko programą atskirame naršyklės langelyje.</p>
+      </article>
+
+      <section class="content-card">
+        <h2>Pagrindinės forensicos galimybės</h2>
+        <div class="grid-2">
+          <div><h3>Zero-Upload Browser Privatas</h3><p>Parses headers, body text, and links strictly inside local JavaScript suvestinė su nuliu serverio saugojimo arba nukreipimo.</p></div>
+          <div><h3>Punycode ir Homografijos Atpažinimas</h3><p>Catches xn, internationalized spoofs, Cyrillic lookalikes, and digit substitutions like paypa1 or rnicrosoft.</p></div>
+          <div><h3>Gyvena 1.1.1.1 DoH DNS Atskaitos</h3><p>Realaus laiko MX, SPF ir DMARC politikos patikrinimas bet kurio siuntėjo domenui per mažiau nei pusę sekundės.</p></div>
+          <div><h3>Kopijuojamos Triazės Atstovybės</h3><p>Sukuriama išsami struktūruojama ataskaita, prietaisoma joti su IT saugumo komandomis, bankais arba scam atstovybėse.</p></div>
+        </div>
+      </section>
+
+      <section class="content-card">
+        <h2>Kaip Patikrinti, Ar El. Paštas yra Valstomas arba Valstybinis per Trys Žingsnius</h2>
+        <ol>
+          <li>Įveskite siuntėjo parodytinę vardą, From el. paštą, Reply-To, tėtikles ir laiško kūną į Quick Check, arba perkelti į Raw Header / .eml Paste norėdami parodyti Gmail ar Outlook šaltinio antraštės įrašus.</li>
+          <li>Spustelėkite Analyze Email, kad peržiūrėtumėte identiteto sutelkimą, Punycode homografijas, Authentication-Results, gyvenuos 1.1.1.1 SPF/DMARC DNS įrašus ir išsiaiškintų nuorodų destinacijas vienu metu.</li>
+          <li>Peržiūrėkite 0 iki 100 rizikos balą ir žymimus raudonios žymės, tada kopijuokite forenzinį ataskaitą IT papildymui arba praneškite parengtos phishing bez kiekvieno šaknies nuolatinio spąstiaus.</li>
+        </ol>
+      </section>
+
+      <section class="content-card">
+        <h2>Kodėl Security Analysts ir Kiekvienodienio vartotojai Pasirinkia IsThisEmailFake</h2>
+        <ul>
+          <li>Nuliūžamos .eml failų įkėlimas, nuliūžamos dienos 5 patikrinimo batės ir nuliūžamos Turnstile akmenys peržiūrėjus įgūdžius laiškus.</li>
+          <li>Yra kombinacija techninės DNS/pateiktojo antraštės patikrinimo su žmonės leginamajai paaiškinimu paros pažeidžiamos, ankerio nesutampiai ir socialinis inžinerijavimas.</li>
+          <li>Inžinuojamas Akshay Pimple kaip greitas, prieinamas 72 kalbų saugumo įrankis, skirtingas ir darbininkams ir mobilios el. pašto peržiūrai.</li>
+        </ul>
+        <div class="trust-strip">
+          <div class="trust-item">Autorių ir Pateiktojo Akshay Pimple, Sistemos ir Saugumo įrankio kūrėjas</div>
+          <div class="trust-item">Paskutinė auditas ir atnaujinta: 2026 m. gruodis 11</div>
+          <div class="trust-item">Atvirkštinis kliento pusėje RFC 822 + DoH 1.1.1.1 analizė su nuliūžamu el. laiškų įkėlimu</div>
+        </div>
+      </section>
+
+      <article id="faq" class="faq-card">
+        <h2>Paprastos klausimai Apie valstybinus el. laiškus ir Phishing patikrinimai</h2>
+        <div class="faq-item"><h3>Kaip išsiaiškinti, ar el. laiškas yra valstybinis arba phishing?</h3><p>Patikrink penkias detales prieš spaudžiamas mygtuką: patikrink, ar teisingas From domenas po @ simbolio atitinka oficialios įmonės svetainės, o ne panašų kaip paypa1.com arba @gmail.com adresą, patikrink, ar Reply-To nurodo kitą vietą, paspaudykite arba praleiskite per nuorodos patikrinimo įrankį, patikrink SPF/DKIM/DMARC atitikusius viršutiniuose antrašte ir laikykite 24-valandos užrakimo anciau ar OTP užklausų kaip didelių žalingosios ženklų.</p></div>
+        <div class="faq-item"><h3>Ar galite išmokoti tiksiant tik atsidarius laišką?</h3><p>Paprastai atidarydamas paprastą laišką modernioje Gmail, Outlook arba Apple Mail sistemoje, jūsų įrenginys paprastai neįsijungiamas į inficiją patį. Skambėjimai sėkmingi, kai paspaudžiate šaltelį, skirtą paslaugų arba kartų numatyti slaptažodžius arba kortelės numerus, atidariate nusikankstinius prietaisymus, tokius kaip .html arba makro dokumentus, įkeliate atstumos sekmėjų pikselius, patvirtinant jūsų aktyvų adresą, arba skambinamate į valstybinį neįgalią skambinimo numerį, nurodytą laiškyje.</p></div>
+        <div class="faq-item"><h3>Kaip išsiaiškinti, ar PayPal arba Google laiškas yra patikimas?</h3><p>Autentiškos PayPal laiškai atsiranda tikrai iš @paypal.com (arba patvirtinamos regioninės subdomenos) ir niekada jūsų neprasaujame slaptažodžių arba kreditinių kortelių iš išorės nuorodos, o tikrai Google saugumo pranešimai atsiranda iš @google.com arba @accounts.google.com, o ne .xyz domenų arba valstybinio taisyklės strike portalų. Įklijuokite žinutę arba antraštės įmokes į mūsų konsolę, kad automatiškai patikrintumėte domeno raštingumą, DKIM susiejimą ir nuorodų pasiekimus.</p></div>
+        <div class="faq-item"><h3>Ar laiškų antraškai gali būti pateikti nepakankamai, ir ar pateikto nepakankamai laiško reiškia, kad aš buvau iššūkstęs?</h3><p>Taip, bazinės From parodybos antraštės ir netvirtintos įgaliojimo laukai gali būti išsiaiškinti, jei domenas neturi šūkstamos SPF ir DMARC p=reject įgaliojimo, tačiau gaudinė poškaitiška laiška ne reiškia, kad jūsų įvesties laukelis buvo išpirštintos. Atakėjai tik išsiaiškino siuntėjo etiketę, kad pamirštų brendą arba ir jūsų savęs; patikrinkite Received relay žingsnius ir Authentication-Results, kad parodytų teisingą pradedantį serverio IP.</p></div>
+        <div class="faq-item"><h3>Kaip patikrinti SPF, DKIM ir DMARC įrašus siuntėjo domenui?</h3><p>Įveskite bet kurią domeną arba el. pašto adresą į mūsų Siuntėjo domeno SPF &amp; DMARC tyrimo arba pagrindinį analizės įrankį. Alatą paleidžia gyvenu DNS-over-HTTPS užklausos priešingai Cloudflare 1.1.1.1, kad peržiūrėtų išdėstytus MX el. pašto serverius, v=spf1 autorizacijos eilutes, _dmarc politikas (p=reject, quarantine arba none) ir paprastos DKIM pasirinkimo įrašų įrašus sekundėms.</p></div>
+        <div class="faq-item"><h3>Kas yra išmokamos arba „burner“ (nuošalios) el. pašto adresai, ir ar jie gali būti atžvilgiuivami?</h3><p>Vartojimo arba laikino pašto dėžė yra trumpalaikė laikina pašto dėžė, kuriama domenuose, pavyzdžiui, mailinator.com, guerrillamail.com arba 10minutemail.com, kad būtų galima gauti vienkartinį registracijos laišką, nesireikalingi atskleisti tikro adresu. Mūsų vienkartinio el. pašto tikrinimas iškviečia 300+ vienkartinių domenų ir privatumo relėjų sąrašą iškart, nors daugina laikinų teikėjų automatiškai trina žinutes ir negali būti patikimai atvesta iki asmens be teikėjo ar įstatymo tvarkos įstaigų įrašų.</p></div>
+        <div class="faq-item"><h3>Kaip IsThisEmailFake apsaugo mano privatumą atitikmenčiai MxToolbox ar Mail-Tester?</h3><p>Serverio įrenginiai reikalaujamos kietos el. pašto antraštės įkėlimas arba šaknįsiant įdomius laiškus į išorės el. pašto dėžutę, išskleidžiant sensitifinę finansines, asmens arba korporacines PII duomenis ir pakeičiant originalaus SPF/Return-Path maršrutą. IsThisEmailFake išsiaiškinia antraštės, teksto ir hiperlentelių struktūrą tiesiogiai jūsų naršyklės lange, siunčiant tik domeno lygmens DNS tyrimus į 1.1.1.1.</p></div>
+        <div class="faq-item"><h3>Kaip pranešti apie scam ar phishing el. pašto adresą?</h3><p>Neatsakyk siuntėjai ir nepaspaudok nušalinkimo nuorų pašalinktos el. pašto pranešimus, suspected phishing. Pirmiausia naudokite „Report Phishing“ ar „Report Spam“ Gmail ar Outlook įrankis, nukopijuokte originalų laišką kaip prietachą ir siųskite į impersonuojančios įmonės tinklo paštą (pvz., phishing@paypal.com), o taip pat užpildykite oficialų scam ataskaitą U.S. Federal Trade Commission at ReportFraud.ftc.gov, UK NCSC at report@phishing.gov.uk arba savo šalies siberkriminalumo portalį.</p></div>
+      </article>
+  </main>
+  <footer class="footer">
+    <div class="footer-inner">
+      <div class="footer-links">
+        <a href="/">Home</a>
+        <a href="/tools/">All Tools</a>
+        <a href="/about/">About Us</a>
+        <a href="/contact/">Contact Us</a>
+        <a href="/privacy-policy/">Privacy Policy</a>
+        <a href="/disclaimer/">Disclaimer</a>
+        <a href="/terms/">Terms &amp; Conditions</a>
+      </div>
+      <div>&copy; 2026 IsThisEmailFake. Developed by <a href="https://akshaypimple8805.github.io/" target="_blank" rel="noopener">Akshay Pimple</a>. Support: <a href="mailto:marathijosh143@gmail.com">marathijosh143@gmail.com</a>.</div>
+    </div>
+  </footer>
+  <script src="/assets/js/i18n-ui.js" defer></script>
+  <script src="/assets/js/email-engine.js" defer></script>
+  <script src="/assets/js/email-modes.js" defer></script>
+</body>
+</html>
