@@ -39,13 +39,30 @@
     </div>
   </header>
   <main class="container">
-    <article class="content-card">
-      <h1>Disclaimer</h1>
-      <p><strong>Last updated:</strong> December 11, 2026</p>
-      <p>IsThisEmailFake provides automated client-side email, link, header, and DNS heuristic checks strictly for educational and preliminary security triage. A low risk score does not guarantee that an email, attachment, or external website is completely safe, because zero-day compromises on legitimate third-party accounts can pass SPF, DKIM, and DMARC checks validly.</p>
-      <p>Never execute suspicious attachments, disclose passwords, share one-time passcodes, or authorize financial wire transfers based solely on an automated tool score. When in doubt about banking, tax, payroll, or account security notices, verify directly through a separately typed official website or known customer support telephone number.</p>
-      <p><strong>Non-Affiliation Notice:</strong> IsThisEmailFake is an independent utility operated by Akshay Pimple and is not affiliated with, endorsed by, or sponsored by PayPal, Google, Microsoft, Apple, Amazon, Chase, DHL, FedEx, USPS, Coinbase, DocuSign, GitHub, Cloudflare, or MxToolbox.</p>
-    </article>
+<style>
+.em-leg{padding-block:8px 18px}
+.em-chip{display:inline-block;padding:3px 10px;border-radius:6px;background:var(--ok-bg,#ecfdf5);color:var(--ok,#047857);border:1px solid var(--ok-bd,#a7f3d0);font-size:.73rem;font-weight:800;letter-spacing:.04em;text-transform:uppercase;margin-bottom:8px}
+.em-chain{display:grid;grid-template-columns:repeat(3,minmax(0,1fr));gap:12px;margin:16px 0 20px}
+.em-node{min-width:0;padding:15px;border-radius:10px;border:1px solid var(--border,#cbd5e1);background:var(--bg,#fff)}
+.em-node code{font-weight:800;color:var(--brand,#2563eb)}
+.em-2col{display:grid;grid-template-columns:repeat(2,minmax(0,1fr));gap:16px;margin:14px 0}
+.em-tbl{width:100%;overflow-x:auto;border:1px solid var(--border,#cbd5e1);border-radius:10px;margin:14px 0}
+.em-tbl table{width:100%;border-collapse:collapse;font-size:.88rem;text-align:left}
+.em-tbl th,.em-tbl td{padding:9px 12px;border-bottom:1px solid var(--border,#cbd5e1)}
+.em-field{display:flex;flex-direction:column;gap:5px;margin-bottom:10px;min-width:0}
+.em-field label{font-size:.82rem;font-weight:700;color:var(--muted,#475569)}
+.em-field input,.em-field select,.em-field textarea{width:100%;min-width:0;padding:9px 11px;border-radius:8px;border:1px solid var(--border,#cbd5e1);background:var(--bg,#fff);font:inherit}
+@media(max-width:800px){.em-chain,.em-2col{grid-template-columns:minmax(0,1fr)}}
+</style>
+<article class="content-card em-leg">
+  <span class="em-chip">Lookup Boundaries</span>
+  <h1>Disclaimer</h1>
+  <p><em>Effective Date: December 13, 2026 &bull; Last updated: December 13, 2026</em></p>
+  <div class="em-node">
+    <p>Valid syntax and an active MX record confirm that a domain routes email, not that an individual mailbox exists, belongs to an authentic sender, or guarantees fraud immunity. Always verify financial or legal emails through secondary trusted channels.</p>
+    <p style="margin-bottom:0">Built independently by Akshay Pimple; <strong>not affiliated with Google, Microsoft, Proton, Cloudflare, Mailgun, ZeroBounce, or Spamhaus</strong>.</p>
+  </div>
+</article>
   </main>
   <footer class="footer">
     <div class="footer-inner">

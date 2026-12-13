@@ -39,18 +39,33 @@
     </div>
   </header>
   <main class="container">
-    <article class="content-card">
-      <h1>About IsThisEmailFake</h1>
-      <p><strong>Last updated:</strong> December 11, 2026 | <strong>Support Coverage:</strong> Worldwide (24-48h response SLA)</p>
-      <p>IsThisEmailFake is built and maintained by <strong>Akshay Pimple</strong>, an independent web systems and security tooling developer focused on fast, browser-native diagnostics. When someone receives a suspicious invoice, security warning, or login prompt, they deserve clear forensic evidence in seconds without uploading private correspondence to third-party servers or hitting daily paywall quotas.</p>
-      <h2>Zero-Upload Client-Side Forensics &amp; Verification</h2>
-      <p>Unlike legacy analyzers that require posting raw <code>.eml</code> headers over HTTP or forwarding suspicious emails to an external mailbox, IsThisEmailFake parses RFC 822 headers, HTML anchor links, Punycode <code>xn--</code> strings, and Unicode homograph glyphs locally inside your browser tab. When domain DNS verification is needed, only the sender domain name is queried over HTTPS via Cloudflare <code>1.1.1.1</code> DNS-over-HTTPS for public MX, TXT, and DMARC records.</p>
-      <h2>Technical Scope &amp; Honest Boundaries</h2>
-      <p>Client-side JavaScript inspects visible header metadata, cryptographic authentication stamps recorded by your receiving mail server, public DNS records, and message content patterns. Because browsers cannot open raw TCP port 25 SMTP connections or access private corporate directory logs, our tools do not probe individual mailbox passwords or verify unpublished internal servers. Always pair automated triage with direct verification inside official apps or websites.</p>
-      <h2>Editorial &amp; Correction Policy</h2>
-      <p>Detection patterns, disposable domain lists, and example labs are audited regularly against emerging phishing methods. False positives, bug reports, or translation corrections sent to <a href="mailto:marathijosh143@gmail.com">marathijosh143@gmail.com</a> are reviewed worldwide with a 24-48h response SLA.</p>
-      <p>Creator profiles: <a href="https://akshaypimple8805.github.io/" target="_blank" rel="noopener">Portfolio</a> | <a href="https://github.com/akshaypimple8805" target="_blank" rel="noopener">GitHub</a></p>
-    </article>
+<style>
+.em-leg{padding-block:8px 18px}
+.em-chip{display:inline-block;padding:3px 10px;border-radius:6px;background:var(--ok-bg,#ecfdf5);color:var(--ok,#047857);border:1px solid var(--ok-bd,#a7f3d0);font-size:.73rem;font-weight:800;letter-spacing:.04em;text-transform:uppercase;margin-bottom:8px}
+.em-chain{display:grid;grid-template-columns:repeat(3,minmax(0,1fr));gap:12px;margin:16px 0 20px}
+.em-node{min-width:0;padding:15px;border-radius:10px;border:1px solid var(--border,#cbd5e1);background:var(--bg,#fff)}
+.em-node code{font-weight:800;color:var(--brand,#2563eb)}
+.em-2col{display:grid;grid-template-columns:repeat(2,minmax(0,1fr));gap:16px;margin:14px 0}
+.em-tbl{width:100%;overflow-x:auto;border:1px solid var(--border,#cbd5e1);border-radius:10px;margin:14px 0}
+.em-tbl table{width:100%;border-collapse:collapse;font-size:.88rem;text-align:left}
+.em-tbl th,.em-tbl td{padding:9px 12px;border-bottom:1px solid var(--border,#cbd5e1)}
+.em-field{display:flex;flex-direction:column;gap:5px;margin-bottom:10px;min-width:0}
+.em-field label{font-size:.82rem;font-weight:700;color:var(--muted,#475569)}
+.em-field input,.em-field select,.em-field textarea{width:100%;min-width:0;padding:9px 11px;border-radius:8px;border:1px solid var(--border,#cbd5e1);background:var(--bg,#fff);font:inherit}
+@media(max-width:800px){.em-chain,.em-2col{grid-template-columns:minmax(0,1fr)}}
+</style>
+<article class="content-card em-leg">
+  <span class="em-chip">Anti-Spoof &amp; MX Diagnostics</span>
+  <h1>How IsThisEmailFake Evaluates Address Hygiene</h1>
+  <p><em>Last updated: December 13, 2026</em></p>
+  <p>Phishing senders and burner-signup bots hide behind typosquatted lookalike domains and temporary disposable inboxes. <strong>IsThisEmailFake</strong> (<code>https://isthisemailfake.maharashtraboardsolutions.net/</code>) was created by <strong>Akshay Pimple</strong> to verify address structure and mail-exchanger routing without harvesting emails into marketing lists.</p>
+  <div class="em-chain">
+    <div class="em-node"><code>Check 01: RFC Syntax</code><h3>Structure &amp; Role Tags</h3><p>Parses local-part rules, Punycode/IDN homographs, and role prefixes inside client JavaScript.</p></div>
+    <div class="em-node"><code>Check 02: Public DNS / MX</code><h3>Mail Exchanger Routing</h3><p>Queries public DNS-over-HTTPS MX/TXT records to confirm whether the domain accepts mail.</p></div>
+    <div class="em-node"><code>Check 03: Risk Signals</code><h3>Disposable &amp; Free Domain Match</h3><p>Flags known temporary trash-mail providers cleanly without transmitting silent SMTP pings.</p></div>
+  </div>
+  <p>Free worldwide access is supported by Google AdSense. Maintainer details: <a href="/contact/">Contact Us</a>, <a href="mailto:marathijosh143@gmail.com">marathijosh143@gmail.com</a> (24 to 48h Worldwide SLA), <a href="https://akshaypimple8805.github.io/" target="_blank" rel="noopener">Portfolio</a>, <a href="https://github.com/akshaypimple8805" target="_blank" rel="noopener">GitHub</a>, <a href="https://www.instagram.com/_akshay_pimpale/?hl=en" target="_blank" rel="noopener">Instagram</a>, <a href="https://mr.quora.com/profile/Akshay-Pimpale-14" target="_blank" rel="noopener">Quora</a>.</p>
+</article>
   </main>
   <footer class="footer">
     <div class="footer-inner">

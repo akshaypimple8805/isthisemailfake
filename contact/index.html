@@ -39,33 +39,56 @@
     </div>
   </header>
   <main class="container">
-    <article class="content-card">
-      <h1>Contact IsThisEmailFake</h1>
-      <p><strong>Last updated:</strong> December 11, 2026 | <strong>Support Coverage:</strong> Worldwide (24-48h response SLA)</p>
-      <p>Spotted a new disposable email domain, a false positive on a legitimate sender, or a layout issue on mobile? Contact <strong>Akshay Pimple</strong> directly at <a href="mailto:marathijosh143@gmail.com">marathijosh143@gmail.com</a> or prepare a structured feedback message below.</p>
-      <form id="contactFeedbackForm" class="card" style="box-shadow:none;">
-        <div class="ctrl-grid">
-          <div class="ctrl-box"><label for="cfName">Your Name</label><input id="cfName" type="text" class="text-input" required placeholder="Alex Morgan"></div>
-          <div class="ctrl-box"><label for="cfEmail">Email Address</label><input id="cfEmail" type="email" class="text-input" required placeholder="you@example.com"></div>
-          <div class="ctrl-box">
-            <label for="cfTopic">Inquiry Topic</label>
-            <select id="cfTopic" class="select-input">
-              <option value="False Positive / Detection Bug">False Positive / Detection Bug</option>
-              <option value="Disposable Domain Submission">Disposable Domain Submission</option>
-              <option value="Translation / UI Feedback">Translation / UI Feedback</option>
-              <option value="General / Legal Inquiry">General / Legal Inquiry</option>
-            </select>
-          </div>
-        </div>
-        <div class="ctrl-box" style="margin-bottom:12px;">
-          <label for="cfMessage">Message Details</label>
-          <textarea id="cfMessage" rows="4" class="text-area" required placeholder="Describe the sender domain, detection bug, or suggestion (please remove private passwords before sending)..."></textarea>
-        </div>
-        <button type="submit" class="btn btn-primary">Prepare Email Feedback</button>
-        <p id="cfStatusMsg" class="verdict-detail" style="margin-top:10px;font-weight:600;color:var(--ok);"></p>
+<style>
+.em-leg{padding-block:8px 18px}
+.em-chip{display:inline-block;padding:3px 10px;border-radius:6px;background:var(--ok-bg,#ecfdf5);color:var(--ok,#047857);border:1px solid var(--ok-bd,#a7f3d0);font-size:.73rem;font-weight:800;letter-spacing:.04em;text-transform:uppercase;margin-bottom:8px}
+.em-chain{display:grid;grid-template-columns:repeat(3,minmax(0,1fr));gap:12px;margin:16px 0 20px}
+.em-node{min-width:0;padding:15px;border-radius:10px;border:1px solid var(--border,#cbd5e1);background:var(--bg,#fff)}
+.em-node code{font-weight:800;color:var(--brand,#2563eb)}
+.em-2col{display:grid;grid-template-columns:repeat(2,minmax(0,1fr));gap:16px;margin:14px 0}
+.em-tbl{width:100%;overflow-x:auto;border:1px solid var(--border,#cbd5e1);border-radius:10px;margin:14px 0}
+.em-tbl table{width:100%;border-collapse:collapse;font-size:.88rem;text-align:left}
+.em-tbl th,.em-tbl td{padding:9px 12px;border-bottom:1px solid var(--border,#cbd5e1)}
+.em-field{display:flex;flex-direction:column;gap:5px;margin-bottom:10px;min-width:0}
+.em-field label{font-size:.82rem;font-weight:700;color:var(--muted,#475569)}
+.em-field input,.em-field select,.em-field textarea{width:100%;min-width:0;padding:9px 11px;border-radius:8px;border:1px solid var(--border,#cbd5e1);background:var(--bg,#fff);font:inherit}
+@media(max-width:800px){.em-chain,.em-2col{grid-template-columns:minmax(0,1fr)}}
+</style>
+<article class="content-card em-leg">
+  <span class="em-chip">Blocklist &amp; False-Positive Desk</span>
+  <h1>Report a Disposable Domain or False Flag</h1>
+  <p><em>Last updated: December 13, 2026</em></p>
+  <div class="em-2col">
+    <div class="em-node">
+      <form id="contactFeedbackForm">
+        <div class="em-field"><label for="fbName">Your Name</label><input id="fbName" type="text" required placeholder="Your name"></div>
+        <div class="em-field"><label for="fbTopic">Report Type</label><select id="fbTopic"><option>New Disposable Email Domain</option><option>Legitimate Domain False Positive</option><option>DoH Lookup Error / Translation</option></select></div>
+        <div class="em-field"><label for="fbMsg">Domain or Feedback</label><textarea id="fbMsg" rows="4" required placeholder="Share only the domain part (e.g. tempbox.example), never private customer emails..."></textarea></div>
+        <button type="submit" class="btn-primary">Prepare Email Locally</button>
+        <div id="contactFormStatus" hidden style="margin-top:10px;font-weight:700"></div>
       </form>
-      <p>Direct email support: <a href="mailto:marathijosh143@gmail.com">marathijosh143@gmail.com</a> | <a href="https://akshaypimple8805.github.io/" target="_blank" rel="noopener">Developer Portfolio</a></p>
-    </article>
+    </div>
+    <aside class="em-node">
+      <h3>Clean Domain Submission Tips</h3>
+      <p>Share just the hostname rather than private third-party email addresses. We review blocklist additions and whitelists Worldwide within 24 to 48 hours via <a href="mailto:marathijosh143@gmail.com">marathijosh143@gmail.com</a>.</p>
+    </aside>
+  </div>
+</article><script>
+(function(){
+  var f=document.getElementById("contactFeedbackForm");
+  if(!f||f.dataset.legalBound)return;
+  f.dataset.legalBound="1";
+  f.addEventListener("submit",function(e){
+    e.preventDefault();
+    var st=document.getElementById("contactFormStatus");
+    var n=(document.getElementById("fbName")||document.querySelector("#contactFeedbackForm input[type=text]")||{}).value||"";
+    var tp=(document.getElementById("fbTopic")||document.querySelector("#contactFeedbackForm select")||{}).value||"Feedback";
+    var ms=(document.getElementById("fbMsg")||document.querySelector("#contactFeedbackForm textarea")||{}).value||"";
+    var href="mailto:marathijosh143@gmail.com?subject="+encodeURIComponent("["+document.title.split("|")[0].trim()+"] "+tp)+"&body="+encodeURIComponent("Name: "+n+"\n\n"+ms);
+    if(st){st.hidden=false;st.innerHTML='Prepared locally with zero server upload. <a href="'+href+'">Open in your email app</a> or write to marathijosh143@gmail.com.';}
+  });
+})();
+</script>
   </main>
   <footer class="footer">
     <div class="footer-inner">

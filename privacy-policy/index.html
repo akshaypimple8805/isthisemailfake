@@ -39,16 +39,37 @@
     </div>
   </header>
   <main class="container">
-    <article class="content-card">
-      <h1>Privacy Policy</h1>
-      <p><strong>Last updated:</strong> December 11, 2026</p>
-      <h2>1. Zero-Upload Client-Side Email Processing</h2>
-      <p>All fake email checks, RFC 822 header parsing, phishing link inspection, spam score audits, and disposable domain checks execute 100% locally inside your web browser. IsThisEmailFake never uploads, stores, or logs pasted email bodies, subject lines, recipient addresses, or raw <code>.eml</code> headers on any server. When live DNS verification runs, only the queried domain name is requested via Cloudflare <code>1.1.1.1</code> DNS-over-HTTPS. Browser display theme preference (Day or Night mode) is stored locally in your browser under <code>email_theme_v1</code>.</p>
-      <h2>2. Third-Party Advertising (Google AdSense &amp; DoubleClick Cookies)</h2>
-      <p>Where advertising is enabled, Google and third-party vendors use cookies (including the DoubleClick cookie) or web beacons to serve advertisements based on prior visits to IsThisEmailFake or other websites across the internet. Users can opt out of personalized advertising at any time by visiting <a href="https://www.google.com/settings/ads" target="_blank" rel="noopener">Google Ads Settings</a>. You can also review how Google processes information from partner websites at <a href="https://policies.google.com/technologies/partner-sites" target="_blank" rel="noopener">How Google uses information from sites or apps that use our services</a>.</p>
-      <h2>3. GDPR (EEA/UK), CCPA/CPRA &amp; COPPA Compliance</h2>
-      <p>Visitors located in the European Economic Area (EEA), the United Kingdom, and California (CCPA/CPRA) retain full rights to manage or withdraw cookie consent, block non-essential cookies via browser controls, or request deletion of direct support emails sent to <a href="mailto:marathijosh143@gmail.com">marathijosh143@gmail.com</a>. IsThisEmailFake does not sell personal information and is not directed at children under age 13 in compliance with COPPA, knowingly collecting zero personal data from minors.</p>
-    </article>
+<style>
+.em-leg{padding-block:8px 18px}
+.em-chip{display:inline-block;padding:3px 10px;border-radius:6px;background:var(--ok-bg,#ecfdf5);color:var(--ok,#047857);border:1px solid var(--ok-bd,#a7f3d0);font-size:.73rem;font-weight:800;letter-spacing:.04em;text-transform:uppercase;margin-bottom:8px}
+.em-chain{display:grid;grid-template-columns:repeat(3,minmax(0,1fr));gap:12px;margin:16px 0 20px}
+.em-node{min-width:0;padding:15px;border-radius:10px;border:1px solid var(--border,#cbd5e1);background:var(--bg,#fff)}
+.em-node code{font-weight:800;color:var(--brand,#2563eb)}
+.em-2col{display:grid;grid-template-columns:repeat(2,minmax(0,1fr));gap:16px;margin:14px 0}
+.em-tbl{width:100%;overflow-x:auto;border:1px solid var(--border,#cbd5e1);border-radius:10px;margin:14px 0}
+.em-tbl table{width:100%;border-collapse:collapse;font-size:.88rem;text-align:left}
+.em-tbl th,.em-tbl td{padding:9px 12px;border-bottom:1px solid var(--border,#cbd5e1)}
+.em-field{display:flex;flex-direction:column;gap:5px;margin-bottom:10px;min-width:0}
+.em-field label{font-size:.82rem;font-weight:700;color:var(--muted,#475569)}
+.em-field input,.em-field select,.em-field textarea{width:100%;min-width:0;padding:9px 11px;border-radius:8px;border:1px solid var(--border,#cbd5e1);background:var(--bg,#fff);font:inherit}
+@media(max-width:800px){.em-chain,.em-2col{grid-template-columns:minmax(0,1fr)}}
+</style>
+<article class="content-card em-leg">
+  <span class="em-chip">Zero Inbox Harvesting</span>
+  <h1>Privacy Policy</h1>
+  <p><em>Effective Date: December 13, 2026 &bull; Last updated: December 13, 2026</em></p>
+  <div class="em-tbl">
+    <table>
+      <thead><tr><th>Step</th><th>Handled Data</th><th>Storage / Logging</th></tr></thead>
+      <tbody>
+        <tr><td><strong>Local Parsing</strong></td><td>Full local-part@domain typed in box</td><td>Kept strictly inside browser JS memory; never uploaded or sold</td></tr>
+        <tr><td><strong>Public DNS MX Lookup</strong></td><td>Only the hostname portion (after @) sent to public DoH resolver</td><td>Personal username before @ is stripped prior to DNS check</td></tr>
+        <tr><td><strong>Google AdSense Cookies</strong></td><td>Standard ad delivery cookies (DoubleClick)</td><td>See <a href="https://policies.google.com/technologies/partner-sites" target="_blank" rel="noopener">Google Partner Sites</a> &amp; <a href="https://www.google.com/settings/ads" target="_blank" rel="noopener">Ads Settings</a></td></tr>
+      </tbody>
+    </table>
+  </div>
+  <p>Under GDPR (EEA/UK), CCPA/CPRA, and COPPA (&lt; 13), we collect zero user profiles, sell zero email addresses, do not knowingly target children under 13, and delete any voluntary emails sent to <a href="mailto:marathijosh143@gmail.com">marathijosh143@gmail.com</a> upon request.</p>
+</article>
   </main>
   <footer class="footer">
     <div class="footer-inner">
