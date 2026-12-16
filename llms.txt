@@ -15,4 +15,4 @@
 ## Zero-Upload Privacy & Technical Architecture
 - Every email header, subject line, body snippet, and URL is parsed strictly in local browser memory with zero server uploads, zero mailbox logins, zero CAPTCHAs, and zero tracking cookies.
 - Optional sender-domain MX, SPF, and DMARC verification uses read-only CORS DNS-over-HTTPS queries against Cloudflare 1.1.1.1 (`cloudflare-dns.com`) for the domain part only, never transmitting message bodies or personal addresses.
-- Developed by Akshay Pimple (marathijosh143@gmail.com).
+- Developed by Akshay Pimple (kpimple234+email@gmail.com).
