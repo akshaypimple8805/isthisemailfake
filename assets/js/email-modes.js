@@ -1045,11 +1045,11 @@
 
       var subject = "[IsThisEmailFake] " + topic + (name ? " - " + name : "");
       var body = "Name: " + (name || "Anonymous") + "\nReply Email: " + (email || "Not provided") + "\nTopic: " + topic + "\n\nMessage:\n" + msg;
-      var mailto = "mailto:kpimple234+email@gmail.com?subject=" + encodeURIComponent(subject) + "&body=" + encodeURIComponent(body);
+      var mailto = "mailto:marathijosh143@gmail.com?subject=" + encodeURIComponent(subject) + "&body=" + encodeURIComponent(body);
 
       if (statusMsg) {
         clearNode(statusMsg);
-        statusMsg.appendChild(document.createTextNode("Message validated locally for kpimple234+email@gmail.com. "));
+        statusMsg.appendChild(document.createTextNode("Message validated locally for marathijosh143@gmail.com. "));
         var link = el("a", "", "Open in Email App");
         link.href = mailto;
         statusMsg.appendChild(link);
